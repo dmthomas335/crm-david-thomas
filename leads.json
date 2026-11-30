@@ -16373,16 +16373,29 @@
       "phone": "",
       "social": "https://www.facebook.com/share/19Fw1rMo7a/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-09-04",
-      "nextFollowUp": "2026-11-30",
-      "notes": "David T Page ",
-      "lastModified": "2026-09-29",
+      "nextFollowUp": null,
+      "notes": "David T Page Christmas message scheduled Dec 25 via David Thomas Page",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-07-22",
-      "addedAt": "2026-07-22T16:34:30.471Z"
+      "addedAt": "2026-07-22T16:34:30.471Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b3eaf18e-79ff-4e3a-ac0d-12860cd47818",
+            "editedAt": "2026-11-30T13:28:48.948Z",
+            "fields": [
+              "status",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mrwmqgem2368v9k8j8b",
@@ -40441,5 +40454,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T13:27:32.216Z"
+  "lastUpdated": "2026-11-30T13:28:48.948Z"
 }
