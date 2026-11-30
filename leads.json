@@ -36864,18 +36864,30 @@
       "phone": "",
       "social": "https://facebook.com/kei.guinn",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-11-30",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-11-11",
       "addedAt": "2026-11-11T12:20:41.307Z",
       "prospectSourceId": "prospect-mwc34yje-0dd46g",
-      "prospectUploadedAt": "2026-11-11T12:18:29.210Z"
+      "prospectUploadedAt": "2026-11-11T12:18:29.210Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "de48ff74-1c23-4131-8ef3-57c02b320510",
+            "editedAt": "2026-11-30T13:15:19.844Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwdgyohs7snqkjn9wv8",
@@ -40357,5 +40369,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T13:11:59.606Z"
+  "lastUpdated": "2026-11-30T13:15:19.845Z"
 }
