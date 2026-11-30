@@ -7875,9 +7875,9 @@
       "temperature": "Warm",
       "lastAction": "Follow-up 5",
       "lastContact": "2026-08-25",
-      "nextFollowUp": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
       "notes": "Dave T Page still trade? ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-06-09",
       "addedAt": "2026-06-09T07:51:50.029Z",
       "muse": {
@@ -7892,6 +7892,13 @@
           {
             "idempotencyKey": "6609a598-3c48-4f74-868c-2ca96ee046ff",
             "editedAt": "2026-11-25T11:34:28.157Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "045969a3-493d-47f4-9303-92dbdfb549bd",
+            "editedAt": "2026-11-30T13:10:28.666Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -40338,5 +40345,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T13:09:51.762Z"
+  "lastUpdated": "2026-11-30T13:10:28.666Z"
 }
