@@ -13754,16 +13754,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/18ioFvESXY/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Follow-up 2",
       "lastContact": "2026-08-05",
-      "nextFollowUp": "2026-11-30",
+      "nextFollowUp": null,
       "notes": "Personal ",
-      "lastModified": "2026-09-10",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-07-05",
-      "addedAt": "2026-07-05T12:44:24.933Z"
+      "addedAt": "2026-07-05T12:44:24.933Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b3848391-2b9f-4db4-b927-4733d73e3c40",
+            "editedAt": "2026-11-30T13:27:21.442Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mr7sa1mpkf45u5qy7e",
@@ -40418,5 +40430,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T13:26:03.504Z"
+  "lastUpdated": "2026-11-30T13:27:21.442Z"
 }
