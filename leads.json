@@ -37791,18 +37791,30 @@
       "phone": "",
       "social": "https://facebook.com/steven.cook.9047",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-17",
-      "nextFollowUp": "2026-11-30",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-17",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-11-17",
       "addedAt": "2026-11-17T11:57:37.921Z",
       "prospectSourceId": "prospect-mwkn1chm-yoapvq",
-      "prospectUploadedAt": "2026-11-17T11:57:37.921Z"
+      "prospectUploadedAt": "2026-11-17T11:57:37.921Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "859ceff4-073b-469b-83bf-d8f51a7e36fe",
+            "editedAt": "2026-11-30T12:53:15.059Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwkn1gqa8lqr2uh63gb",
@@ -40275,5 +40287,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T12:52:41.262Z"
+  "lastUpdated": "2026-11-30T12:53:15.059Z"
 }
