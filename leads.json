@@ -19759,9 +19759,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-23",
-      "nextFollowUp": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
       "notes": "Personal delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-11-30",
       "dateAdded": "2026-08-10",
       "addedAt": "2026-08-10T11:19:46.014Z",
       "muse": {
@@ -19769,6 +19769,13 @@
           {
             "idempotencyKey": "c1023574-4a1a-4832-a742-93c72707f75c",
             "editedAt": "2026-11-21T11:02:10.553Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "e489e34b-816a-4f47-bc2d-39db043fa699",
+            "editedAt": "2026-11-30T13:09:19.124Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -40324,5 +40331,5 @@
       "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T12:54:39.143Z"
+  "lastUpdated": "2026-11-30T13:09:19.124Z"
 }
