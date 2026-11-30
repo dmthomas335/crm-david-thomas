@@ -805,12 +805,10 @@
       "name": "Steven Cook",
       "social": "https://facebook.com/steven.cook.9047",
       "source": "Facebook Friends Upload - 2026-11-17",
-      "status": "Converted",
+      "status": "Unprocessed",
       "uploadedDate": "2026-11-17",
       "uploadedAt": "2026-11-17T11:57:37.921Z",
-      "notes": "",
-      "convertedLeadId": "mwkn1gqapgigl337t38",
-      "convertedAt": "2026-11-17T11:57:37.921Z"
+      "notes": ""
     },
     {
       "id": "prospect-mwkn1chm-2ck87e",
@@ -2255,5 +2253,5 @@
       "convertedAt": "2026-11-30T12:19:06.288Z"
     }
   ],
-  "lastUpdated": "2026-11-30T12:19:06.288Z"
+  "lastUpdated": "2026-11-30T13:24:17.808Z"
 }
