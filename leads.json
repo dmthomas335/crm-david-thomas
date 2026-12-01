@@ -10293,14 +10293,14 @@
       "phone": "",
       "social": "https://www.facebook.com/paul.bourg.39",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 5",
       "lastContact": "2026-07-23",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-17",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-06-17",
       "addedAt": "2026-06-17T10:07:09.477Z",
       "muse": {
@@ -10317,6 +10317,14 @@
             "editedAt": "2026-11-17T12:31:37.298Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "504a8852-abe1-491c-bc0b-3f48aae9eb65",
+            "editedAt": "2026-12-01T12:41:37.046Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -40873,5 +40881,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:40:45.053Z"
+  "lastUpdated": "2026-12-01T12:41:37.046Z"
 }
