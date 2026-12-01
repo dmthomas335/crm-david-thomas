@@ -5519,7 +5519,7 @@
     {
       "id": "mptpi36ju0y38zfcphs",
       "name": "Max Jose Fernandez \"MJ\"",
-      "email": "",
+      "email": "mjfernandezz333@gmail.com",
       "phone": "",
       "social": "",
       "source": "Facebook",
@@ -5529,8 +5529,8 @@
       "lastAction": "Nurture",
       "lastContact": "2026-11-05",
       "nextFollowUp": "2026-12-01",
-      "notes": "Discord",
-      "lastModified": "2026-11-21",
+      "notes": "Discord 700729 ",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-05-31",
       "addedAt": "2026-05-31T11:38:41.947Z",
       "customerSince": "2026-11-05",
@@ -5548,6 +5548,14 @@
             "editedAt": "2026-11-21T11:06:51.326Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "1b6d0136-e163-4d9c-984a-c7be978d06ee",
+            "editedAt": "2026-12-01T12:45:48.974Z",
+            "fields": [
+              "notes",
+              "email"
             ]
           }
         ]
@@ -40956,5 +40964,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:45:26.485Z"
+  "lastUpdated": "2026-12-01T12:45:48.974Z"
 }
