@@ -23644,20 +23644,34 @@
     {
       "id": "mtcx0s63a4a7bvcm5gq",
       "name": "Suresh Subrahmanyan",
-      "email": "",
+      "email": "suresh2584@gmail.com",
       "phone": "",
       "social": "https://www.facebook.com/suresh.subrahmanyan",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-30",
-      "nextFollowUp": null,
-      "notes": "Personal ",
-      "lastModified": "2026-10-28",
+      "nextFollowUp": "2026-12-04",
+      "notes": "Personal MAM 794250 ",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-08-28",
-      "addedAt": "2026-08-28T12:15:55.803Z"
+      "addedAt": "2026-08-28T12:15:55.803Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e5914779-5a8f-4c4f-9a91-e9c012b76945",
+            "editedAt": "2026-12-01T08:15:59.819Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "notes",
+              "email"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtcx1j8mbf4t7t1l277",
@@ -40842,5 +40856,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T08:12:46.659Z"
+  "lastUpdated": "2026-12-01T08:15:59.819Z"
 }
