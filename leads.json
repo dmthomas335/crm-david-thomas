@@ -30377,16 +30377,28 @@
       "phone": "",
       "social": "https://www.facebook.com/richard.johnson.1610",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-06",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-10-06",
-      "addedAt": "2026-10-06T10:14:28.142Z"
+      "addedAt": "2026-10-06T10:14:28.142Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "05398317-3da7-4a14-ab3e-9a344a05a057",
+            "editedAt": "2026-12-01T12:44:52.875Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "muwivcs755q11c4j4nm",
@@ -40932,5 +40944,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:44:34.462Z"
+  "lastUpdated": "2026-12-01T12:44:52.875Z"
 }
