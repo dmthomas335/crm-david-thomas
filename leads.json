@@ -5539,7 +5539,7 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": "2026-12-15",
       "notes": "Discord 700729 ",
       "lastModified": "2026-12-01",
       "dateAdded": "2026-05-31",
@@ -5567,6 +5567,13 @@
             "fields": [
               "notes",
               "email"
+            ]
+          },
+          {
+            "idempotencyKey": "4d937a4e-c243-42a5-8c11-b0e02636dae1",
+            "editedAt": "2026-12-01T12:52:03.161Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -41058,5 +41065,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:51:52.044Z"
+  "lastUpdated": "2026-12-01T12:52:03.162Z"
 }
