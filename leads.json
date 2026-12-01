@@ -2974,9 +2974,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": "2026-12-09",
       "notes": "joined 2WT. Approved in Abundance Trade House Discord on 2026-11-27 for 30 days; Jifu ID 682201, active Preferred Customer, enroller Steve Grant.",
-      "lastModified": "2026-11-27",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-05-25",
       "addedAt": "2026-05-25T12:45:36.187Z",
       "videoSent": false,
@@ -2988,6 +2988,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "b9fbdb86-dfa3-4496-ab26-e525f1868e17",
+            "editedAt": "2026-12-01T12:54:48.301Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -41036,5 +41043,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:53:02.015Z"
+  "lastUpdated": "2026-12-01T12:54:48.301Z"
 }
