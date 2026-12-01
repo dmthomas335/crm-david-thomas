@@ -673,13 +673,13 @@
       "phone": "",
       "social": "https://www.facebook.com/sandijs.dzalba",
       "source": "Facebook",
-      "status": "Nurture",
+      "status": "Not Interested",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-10-20",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "said too busy but in future Birthday delete ",
-      "lastModified": "2026-11-23",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-05-19",
       "videoSent": false,
       "muse": {
@@ -696,6 +696,14 @@
             "idempotencyKey": "609b6be5-d26f-4029-bfe0-6a35e853e2ad",
             "editedAt": "2026-11-23T19:14:41.566Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ec402692-bf65-4990-9724-aab52579d576",
+            "editedAt": "2026-12-01T12:40:45.053Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -40865,5 +40873,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:32:28.685Z"
+  "lastUpdated": "2026-12-01T12:40:45.053Z"
 }
