@@ -35811,16 +35811,28 @@
       "phone": "",
       "social": "https://www.facebook.com/steven.aponte.52",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-11-05",
-      "addedAt": "2026-11-05T12:18:32.518Z"
+      "addedAt": "2026-11-05T12:18:32.518Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "41499faa-52fe-4035-a92c-0ccc40727bbc",
+            "editedAt": "2026-12-01T12:47:24.791Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mw3iieiexgqvfkgsmue",
@@ -40964,5 +40976,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:45:48.974Z"
+  "lastUpdated": "2026-12-01T12:47:24.791Z"
 }
