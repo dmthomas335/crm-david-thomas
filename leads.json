@@ -2697,13 +2697,24 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": "2027-01-18",
       "notes": "joined / personal joined as 2WT / brucey 517449",
-      "lastModified": "2026-11-13",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-05-24",
       "addedAt": "2026-05-24T12:44:56.159Z",
       "videoSent": true,
-      "customerSince": "2026-09-01"
+      "customerSince": "2026-09-01",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9182976a-6bd1-4c3d-b13d-4f28e15c3374",
+            "editedAt": "2026-12-01T12:51:52.044Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpl4gxja7rexzdfxkrg",
@@ -41047,5 +41058,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:50:47.592Z"
+  "lastUpdated": "2026-12-01T12:51:52.044Z"
 }
