@@ -5348,11 +5348,22 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-08-04",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": "2027-01-20",
       "notes": "Personal / joined as 2WT\n",
-      "lastModified": "2026-09-03",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-05-30",
-      "addedAt": "2026-05-30T14:02:48.674Z"
+      "addedAt": "2026-05-30T14:02:48.674Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "25ef7b08-038f-490f-a55c-8e0e2248818b",
+            "editedAt": "2026-12-01T12:54:52.021Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpshv4g7r5parpkjjc9",
@@ -41043,5 +41054,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:54:48.301Z"
+  "lastUpdated": "2026-12-01T12:54:52.022Z"
 }
