@@ -40152,14 +40152,14 @@
       "phone": "",
       "social": "https://www.facebook.com/profile.php?id=61596981690735",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-07",
-      "notes": "Personal",
-      "lastModified": "2026-11-30",
+      "nextFollowUp": "2026-12-04",
+      "notes": "Personal 703934 Miguel Loza ",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-11-27",
       "addedAt": "2026-11-27T12:31:34.203Z",
       "muse": {
@@ -40172,6 +40172,15 @@
             "editedAt": "2026-11-30T13:35:18.661Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "3fc40aad-afa3-4f0a-92c7-ce0b30812491",
+            "editedAt": "2026-12-01T12:32:28.684Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -40856,5 +40865,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T08:15:59.819Z"
+  "lastUpdated": "2026-12-01T12:32:28.685Z"
 }
