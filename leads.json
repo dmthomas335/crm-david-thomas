@@ -26660,14 +26660,14 @@
       "phone": "",
       "social": "https://www.facebook.com/profile.php?id=100088943372435",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-23",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-09-15",
       "addedAt": "2026-09-15T11:26:13.340Z",
       "muse": {
@@ -26676,6 +26676,14 @@
             "idempotencyKey": "2cc11671-6760-421a-be89-45da69419046",
             "editedAt": "2026-11-21T11:02:15.822Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "dd9ba5e8-a934-42c2-bcf6-d046826fcd26",
+            "editedAt": "2026-12-01T12:43:53.533Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -40904,5 +40912,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:42:37.456Z"
+  "lastUpdated": "2026-12-01T12:43:53.533Z"
 }
