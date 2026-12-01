@@ -10518,14 +10518,14 @@
       "phone": "",
       "social": "https://www.facebook.com/irfan.ali.9803",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Follow-up 2",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-06-18",
       "addedAt": "2026-06-18T11:16:38.450Z",
       "muse": {
@@ -10534,6 +10534,14 @@
             "idempotencyKey": "4fba5c29-7f6f-486b-a6aa-a65b8af1dea1",
             "editedAt": "2026-11-21T11:07:02.632Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "195e7ec4-872b-46db-a38e-e467e8722c60",
+            "editedAt": "2026-12-01T12:41:47.000Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -40881,5 +40889,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:41:37.046Z"
+  "lastUpdated": "2026-12-01T12:41:47.000Z"
 }
