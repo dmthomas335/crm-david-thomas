@@ -35514,16 +35514,28 @@
       "phone": "",
       "social": "https://www.facebook.com/gchandar",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-03",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-11-03",
-      "addedAt": "2026-11-03T12:44:48.308Z"
+      "addedAt": "2026-11-03T12:44:48.308Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "3f956164-a3d1-478d-8d92-213132b8e3c5",
+            "editedAt": "2026-12-01T12:47:53.529Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mw0okdf3h43kk7evob",
@@ -40976,5 +40988,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:47:24.791Z"
+  "lastUpdated": "2026-12-01T12:47:53.529Z"
 }
