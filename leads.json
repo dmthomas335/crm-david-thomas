@@ -28756,16 +28756,28 @@
       "phone": "",
       "social": "https://www.facebook.com/nelson.gonzalez.217474",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-24",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-12",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-09-24",
-      "addedAt": "2026-09-24T11:39:14.742Z"
+      "addedAt": "2026-09-24T11:39:14.742Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0977bb0d-61bb-4b47-b213-fb613cbd97f5",
+            "editedAt": "2026-12-01T12:44:34.462Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mufgm2dietv5k2ob8z",
@@ -40920,5 +40932,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:44:18.401Z"
+  "lastUpdated": "2026-12-01T12:44:34.462Z"
 }
