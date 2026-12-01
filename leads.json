@@ -40342,20 +40342,30 @@
       "phone": "",
       "social": "",
       "source": "Email",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Replied to Black Friday AWeber email",
       "lastContact": "2026-11-25",
-      "nextFollowUp": "2026-12-01",
+      "nextFollowUp": null,
       "notes": "Email teddybakermusic@gmail.com - replied to the Black Friday AWeber broadcast on 2026-11-25 about the trading program. Dave asked for a follow-up on Tuesday 2026-12-01.",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-01",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T18:38:30.844Z",
       "muse": {
         "createdAt": "2026-11-25T18:38:30.844Z",
         "idempotencyKey": "a5831485-bec5-4777-a895-026839106163",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "9648f71f-5f32-425a-a8be-6a7b06f2b057",
+            "editedAt": "2026-12-01T12:58:24.291Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -41110,5 +41120,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:55:43.323Z"
+  "lastUpdated": "2026-12-01T12:58:24.291Z"
 }
