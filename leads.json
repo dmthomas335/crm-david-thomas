@@ -24025,16 +24025,28 @@
       "phone": "",
       "social": "https://www.facebook.com/mikewalsh64",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-31",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-16",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-08-31",
-      "addedAt": "2026-08-31T11:10:35.618Z"
+      "addedAt": "2026-08-31T11:10:35.618Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "866e26f2-0617-48b4-a653-ffb99d574527",
+            "editedAt": "2026-12-02T10:35:39.705Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mth50vtucfpueh1w3n8",
@@ -41532,5 +41544,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:35:35.625Z"
+  "lastUpdated": "2026-12-02T10:35:39.706Z"
 }
