@@ -32632,16 +32632,28 @@
       "phone": "",
       "social": "https://www.facebook.com/gazzamarch",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-02",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:27:50.509Z"
+      "addedAt": "2026-10-15T09:27:50.509Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "8391f9c1-e308-4d64-9a0d-e8f75c5e357a",
+            "editedAt": "2026-12-02T10:39:05.784Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9caetokvm7tu2zmjb",
@@ -41627,5 +41639,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:39:01.399Z"
+  "lastUpdated": "2026-12-02T10:39:05.784Z"
 }
