@@ -39736,14 +39736,14 @@
       "phone": "",
       "social": "",
       "source": "Email",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Sent webinar recording link",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Email davidmccoy3530@gmail.com delete ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T19:40:24.694Z",
       "muse": {
@@ -39757,6 +39757,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "5a5614bc-2938-4fee-a495-4d5967acce41",
+            "editedAt": "2026-12-02T10:31:34.748Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -41479,5 +41487,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:30:24.146Z"
+  "lastUpdated": "2026-12-02T10:31:34.748Z"
 }
