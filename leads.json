@@ -42160,7 +42160,30 @@
         "idempotencyKey": "c1efcaf6-92d8-4613-9ae3-9078a5fef453",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64kox2-gp50am",
+      "name": "Lorp",
+      "email": "",
+      "phone": "",
+      "social": "https://www.instagram.com/lorpbabyy",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-09",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:48.134Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:48.134Z",
+        "idempotencyKey": "90d03a68-c055-479a-b600-a2f1af435a9a",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:51:44.522Z"
+  "lastUpdated": "2026-12-02T12:51:48.838Z"
 }
