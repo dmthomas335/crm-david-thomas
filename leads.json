@@ -42190,7 +42190,30 @@
         "idempotencyKey": "90d03a68-c055-479a-b600-a2f1af435a9a",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx65qtug-5e866r",
+      "name": "Christian Jimenez",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/share/1JAvqzsCdu/?mibextid=wwXIfr",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-01-25",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T13:24:34.071Z",
+      "muse": {
+        "createdAt": "2026-12-02T13:24:34.071Z",
+        "idempotencyKey": "330f0905-96fb-4cb8-a896-301f20c06c67",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T13:23:24.609Z"
+  "lastUpdated": "2026-12-02T13:24:34.869Z"
 }
