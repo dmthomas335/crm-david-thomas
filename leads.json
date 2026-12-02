@@ -23814,9 +23814,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-02",
-      "notes": "Personal Simon Roberts 516368",
-      "lastModified": "2026-11-21",
+      "nextFollowUp": "2026-12-07",
+      "notes": "Personal Simon Roberts 516368 cancelled",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-08-28",
       "addedAt": "2026-08-28T12:14:57.177Z",
       "customerSince": "2026-09-09",
@@ -23826,6 +23826,14 @@
             "idempotencyKey": "727e96f4-07a9-4d20-b00b-9699838a9581",
             "editedAt": "2026-11-21T11:07:20.020Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6e421c4f-d083-42b8-807c-26f149575261",
+            "editedAt": "2026-12-02T10:46:53.264Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -41755,5 +41763,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:46:18.078Z"
+  "lastUpdated": "2026-12-02T10:46:53.264Z"
 }
