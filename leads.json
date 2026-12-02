@@ -27677,16 +27677,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1DFmWHfm8y/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-13",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-12",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-09-18",
-      "addedAt": "2026-09-18T11:40:13.796Z"
+      "addedAt": "2026-09-18T11:40:13.796Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "774af2ef-2c5f-4d5d-9867-c1adf3b6a99a",
+            "editedAt": "2026-12-02T10:29:36.498Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mu6w04qrdkhp0j3waor",
@@ -41443,5 +41455,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:29:20.615Z"
+  "lastUpdated": "2026-12-02T10:29:36.498Z"
 }
