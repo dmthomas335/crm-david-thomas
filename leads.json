@@ -13351,14 +13351,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1F3AsJ2wjM/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 2",
       "lastContact": "2026-11-12",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-07-02",
       "addedAt": "2026-07-02T07:06:13.612Z",
       "muse": {
@@ -13367,6 +13367,14 @@
             "idempotencyKey": "eca75e6c-44bf-4ed2-bfe8-0caf507ae6f2",
             "editedAt": "2026-11-21T11:07:08.580Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7b665162-121e-459a-9f89-2591d514befa",
+            "editedAt": "2026-12-02T10:28:45.653Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -41427,5 +41435,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:28:41.275Z"
+  "lastUpdated": "2026-12-02T10:28:45.653Z"
 }
