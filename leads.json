@@ -33583,16 +33583,28 @@
       "phone": "",
       "social": "https://www.facebook.com/phillip.johnson.3158",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-02",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-20",
-      "addedAt": "2026-10-20T11:21:31.013Z"
+      "addedAt": "2026-10-20T11:21:31.013Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "96825c1e-787f-4302-acc1-f55a610d1e76",
+            "editedAt": "2026-12-02T10:40:14.584Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvi1e0aqtm22v101f1",
@@ -41651,5 +41663,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:40:10.023Z"
+  "lastUpdated": "2026-12-02T10:40:14.584Z"
 }
