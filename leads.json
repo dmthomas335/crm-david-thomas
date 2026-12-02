@@ -21570,12 +21570,12 @@
       "phone": "",
       "social": "https://www.facebook.com/sergekannon",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-26",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
       "lastModified": "2026-12-02",
       "dateAdded": "2026-08-17",
@@ -21587,6 +21587,14 @@
             "editedAt": "2026-12-02T10:59:45.935Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "dd660384-44b8-4fe8-97a0-968993cb7f14",
+            "editedAt": "2026-12-02T15:35:40.024Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42238,5 +42246,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-02T13:24:39.242Z"
+  "lastUpdated": "2026-12-02T15:35:40.025Z"
 }
