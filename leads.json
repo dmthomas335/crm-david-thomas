@@ -31623,14 +31623,14 @@
       "phone": "",
       "social": "https://www.facebook.com/midtown.trends",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-19",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-12",
       "addedAt": "2026-10-12T11:29:47.510Z",
       "muse": {
@@ -31641,6 +31641,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "be3c6082-0fe1-4776-a4d8-70a50fbce6b2",
+            "editedAt": "2026-12-02T10:30:24.146Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -41471,5 +41479,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:30:19.764Z"
+  "lastUpdated": "2026-12-02T10:30:24.146Z"
 }
