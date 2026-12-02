@@ -21452,12 +21452,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-16",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": "2027-02-01",
       "notes": "Personal joined as 2WT 555474 Stacy ",
-      "lastModified": "2026-10-23",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-08-17",
       "addedAt": "2026-08-17T07:13:51.455Z",
-      "customerSince": "2026-09-01"
+      "customerSince": "2026-09-01",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "972e1af4-be85-4617-8f40-b48fde7f8948",
+            "editedAt": "2026-12-02T10:48:45.231Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msx5auoiie1upps6nw",
@@ -41792,5 +41803,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:48:41.157Z"
+  "lastUpdated": "2026-12-02T10:48:45.231Z"
 }
