@@ -8352,11 +8352,22 @@
       "lastAction": "Closed",
       "lastContact": "2026-11-02",
       "nextFollowUp": "2026-12-02",
-      "notes": "Email 699700 Cam ",
-      "lastModified": "2026-11-02",
+      "notes": "Email 699700 Cam Corresponds via email. Email her Merry Christmas on Dec 20.",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-06-10",
       "addedAt": "2026-06-10T10:56:09.249Z",
-      "customerSince": "2026-08-06"
+      "customerSince": "2026-08-06",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "bac02ccf-6cc1-43ae-b4aa-654605a6efd9",
+            "editedAt": "2026-12-02T10:45:49.623Z",
+            "fields": [
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq7z18lw980lq651c1t",
@@ -41730,5 +41741,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:42:55.247Z"
+  "lastUpdated": "2026-12-02T10:45:49.623Z"
 }
