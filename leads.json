@@ -26541,16 +26541,28 @@
       "phone": "",
       "social": "https://www.facebook.com/Varganorberto",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-14",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-09-14",
-      "addedAt": "2026-09-14T11:28:06.220Z"
+      "addedAt": "2026-09-14T11:28:06.220Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "81097417-c2fb-4104-a699-60895b4c654e",
+            "editedAt": "2026-12-02T10:35:54.948Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mu15t7al0d5b9s4bwbx",
@@ -41544,5 +41556,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:35:39.706Z"
+  "lastUpdated": "2026-12-02T10:35:54.949Z"
 }
