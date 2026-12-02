@@ -14341,11 +14341,22 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 2",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": "2027-01-19",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-02",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-07-07",
-      "addedAt": "2026-07-07T11:32:17.722Z"
+      "addedAt": "2026-07-07T11:32:17.722Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "91037239-e860-4114-883a-72b38c57a6d3",
+            "editedAt": "2026-12-02T10:34:49.730Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mrakkuc2vdfw1r52qlh",
@@ -41506,5 +41517,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:34:45.381Z"
+  "lastUpdated": "2026-12-02T10:34:49.730Z"
 }
