@@ -42114,7 +42114,30 @@
         "idempotencyKey": "ed80665a-39a8-4d83-89d1-91a0aa900d5f",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64ki15-vlh2cf",
+      "name": "Stephon Magruder",
+      "email": "soul1971@yahoo.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-04",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:39.208Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:39.208Z",
+        "idempotencyKey": "9f42e193-58cd-4667-b43b-7ac83165b875",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:51:31.054Z"
+  "lastUpdated": "2026-12-02T12:51:39.884Z"
 }
