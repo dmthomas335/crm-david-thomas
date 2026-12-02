@@ -24495,9 +24495,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-01",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal Paul Johnson 544407",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-09-01",
       "addedAt": "2026-09-01T11:43:50.478Z",
       "muse": {
@@ -24544,6 +24544,13 @@
           {
             "idempotencyKey": "ab2ec2de-8111-4d4c-94d0-9f74de9c630e",
             "editedAt": "2026-11-25T11:16:35.345Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "3df037ae-2725-4ec9-afd4-1f9047c95e2e",
+            "editedAt": "2026-12-02T10:49:28.698Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -41803,5 +41810,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:48:45.231Z"
+  "lastUpdated": "2026-12-02T10:49:28.698Z"
 }
