@@ -33037,16 +33037,28 @@
       "phone": "",
       "social": "https://www.facebook.com/matthew.t.taylor.90",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-02",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-19",
-      "addedAt": "2026-10-19T11:13:24.808Z"
+      "addedAt": "2026-10-19T11:13:24.808Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e324c94c-bfde-4152-a123-947b32e09649",
+            "editedAt": "2026-12-02T10:39:01.399Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvf5p8nztlkzihp3c7r",
@@ -41615,5 +41627,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:38:35.978Z"
+  "lastUpdated": "2026-12-02T10:39:01.399Z"
 }
