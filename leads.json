@@ -23932,12 +23932,23 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-09-18",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": "2027-02-05",
       "notes": "Personal Birthday 730516 Me cancelled ",
-      "lastModified": "2026-10-02",
+      "lastModified": "2026-12-02",
       "customerSince": "2026-08-28",
       "dateAdded": "2026-08-28",
-      "addedAt": "2026-08-28T12:17:38.975Z"
+      "addedAt": "2026-08-28T12:17:38.975Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ec8e9233-2713-4bf6-808a-44b2490aa0b3",
+            "editedAt": "2026-12-02T10:47:12.484Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtcx3gsn84vsjc2l4xf",
@@ -41763,5 +41774,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:46:53.264Z"
+  "lastUpdated": "2026-12-02T10:47:12.484Z"
 }
