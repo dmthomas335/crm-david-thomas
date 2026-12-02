@@ -14450,17 +14450,17 @@
     {
       "id": "mramsgw9wwfvsrtqbs",
       "name": "Ian Pembridge",
-      "email": "ianpembridge81@hotmail.com",
+      "email": "ianpembridge81@gmail.com",
       "phone": "",
       "social": "",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Customer",
       "videoSent": true,
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-07-15",
       "nextFollowUp": "2026-12-03",
-      "notes": "Email Me 760066 cancelled. Telegram Dec 1: asked how to subscribe; Dave replied by voice note",
+      "notes": "Personal 794647 David Thomas. Re-enrolled Dec 2, 2026 under new ID 794647; old ID 760066 cancelled. Previous email ianpembridge81@hotmail.com. Telegram Dec 1: asked how to subscribe; Dave replied by voice note",
       "lastModified": "2026-12-02",
       "customerSince": "2026-07-07",
       "dateAdded": "2026-07-07",
@@ -14480,6 +14480,16 @@
             "editedAt": "2026-12-02T10:04:57.214Z",
             "fields": [
               "status"
+            ]
+          },
+          {
+            "idempotencyKey": "4952f505-1d8e-4d94-baea-9fd506af68ce",
+            "editedAt": "2026-12-02T19:56:17.667Z",
+            "fields": [
+              "status",
+              "email",
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -42246,5 +42256,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-02T15:35:40.025Z"
+  "lastUpdated": "2026-12-02T19:56:17.667Z"
 }
