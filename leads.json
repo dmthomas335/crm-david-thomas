@@ -34162,16 +34162,28 @@
       "phone": "",
       "social": "https://www.facebook.com/stella.mhazo",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-02",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-23",
-      "addedAt": "2026-10-23T09:59:36.388Z"
+      "addedAt": "2026-10-23T09:59:36.388Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "5ba15eb0-c030-4c73-ba75-76cbdac7ab11",
+            "editedAt": "2026-12-02T10:42:15.416Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvkstwwq5e0m1i5rm8a",
@@ -41706,5 +41718,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:42:11.020Z"
+  "lastUpdated": "2026-12-02T10:42:15.416Z"
 }
