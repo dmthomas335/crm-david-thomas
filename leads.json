@@ -1817,16 +1817,28 @@
       "phone": "",
       "social": "https://www.facebook.com/nobel.mebrahtu.39",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "temperature": "Cold",
       "lastAction": "Follow-up 6+",
       "lastContact": "2026-06-22",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "sent biz pres / david t page",
-      "lastModified": "2026-09-09",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-05-22",
       "addedAt": "2026-05-22T11:18:22.113Z",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "48da453b-693c-4dc6-b554-8905f5f05745",
+            "editedAt": "2026-12-02T11:02:23.196Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpgtv9z5chww84w5xvb",
@@ -42012,5 +42024,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T11:01:06.479Z"
+  "lastUpdated": "2026-12-02T11:02:23.196Z"
 }
