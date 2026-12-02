@@ -42137,7 +42137,30 @@
         "idempotencyKey": "9f42e193-58cd-4667-b43b-7ac83165b875",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64klpn-vuvip0",
+      "name": "Maureen Alley",
+      "email": "maureenealley@icloud.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-08",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:43.979Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:43.979Z",
+        "idempotencyKey": "c1efcaf6-92d8-4613-9ae3-9078a5fef453",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:51:39.884Z"
+  "lastUpdated": "2026-12-02T12:51:44.522Z"
 }
