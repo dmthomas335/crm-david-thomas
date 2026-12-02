@@ -42091,7 +42091,30 @@
         "idempotencyKey": "6d2a4015-8a5e-4d30-bcb1-c0efca955134",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64kb8x-h15mnb",
+      "name": "Robin Locke",
+      "email": "Rolocke@yahoo.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-03",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:30.416Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:30.416Z",
+        "idempotencyKey": "ed80665a-39a8-4d83-89d1-91a0aa900d5f",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:51:27.409Z"
+  "lastUpdated": "2026-12-02T12:51:31.054Z"
 }
