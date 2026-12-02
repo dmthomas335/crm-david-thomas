@@ -42213,7 +42213,30 @@
         "idempotencyKey": "330f0905-96fb-4cb8-a896-301f20c06c67",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx65qx7b-0zl008",
+      "name": "Michael Wedge",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/share/1E9BQ3BGx2/?mibextid=wwXIfr",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-02",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T13:24:38.422Z",
+      "muse": {
+        "createdAt": "2026-12-02T13:24:38.422Z",
+        "idempotencyKey": "7f9e2996-d458-4f24-ac32-2748ec5548b9",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T13:24:34.869Z"
+  "lastUpdated": "2026-12-02T13:24:39.242Z"
 }
