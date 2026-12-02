@@ -22595,16 +22595,28 @@
       "phone": "",
       "social": "https://www.facebook.com/gary.martin.35513800",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-21",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal ",
-      "lastModified": "2026-09-29",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-08-21",
-      "addedAt": "2026-08-21T12:05:57.281Z"
+      "addedAt": "2026-08-21T12:05:57.281Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "293cc570-13c0-4e5e-847f-0ac28e3f9c0e",
+            "editedAt": "2026-12-02T11:01:06.479Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mt2wm3134lot63d2lsx",
@@ -42000,5 +42012,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T11:00:23.353Z"
+  "lastUpdated": "2026-12-02T11:01:06.479Z"
 }
