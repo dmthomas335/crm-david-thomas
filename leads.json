@@ -42045,7 +42045,30 @@
         "idempotencyKey": "a6b94db3-958c-4261-845b-8a5326fd9af1",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64k5a0-oollfc",
+      "name": "Kamila Izycka",
+      "email": "Kamizy6992@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-01-29",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:22.680Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:22.680Z",
+        "idempotencyKey": "a8106c55-cfdb-4083-92dd-2fd370697033",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:49:23.428Z"
+  "lastUpdated": "2026-12-02T12:51:23.171Z"
 }
