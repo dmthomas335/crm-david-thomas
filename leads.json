@@ -42022,7 +42022,30 @@
       "addedAt": "2026-12-02T10:12:34.658Z",
       "prospectSourceId": "prospect-mx5yw2um-odo2tw",
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
+    },
+    {
+      "id": "muse-mx64hktz-f5oy27",
+      "name": "Craig Tindal",
+      "email": "timbalc@outlook.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-01-26",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:49:22.843Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:49:22.843Z",
+        "idempotencyKey": "a6b94db3-958c-4261-845b-8a5326fd9af1",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T11:02:23.196Z"
+  "lastUpdated": "2026-12-02T12:49:23.428Z"
 }
