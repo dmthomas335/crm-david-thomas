@@ -14337,7 +14337,7 @@
       "phone": "",
       "social": "",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "videoSent": true,
       "temperature": "Hot",
       "lastAction": "Closed",
@@ -14356,6 +14356,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "e2ee023b-ae0e-4574-baee-258cb8ddd1d4",
+            "editedAt": "2026-12-02T10:04:57.214Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -41132,5 +41139,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-02T10:04:17.873Z"
+  "lastUpdated": "2026-12-02T10:04:57.214Z"
 }
