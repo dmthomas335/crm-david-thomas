@@ -12791,11 +12791,22 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-07-16",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": "2027-02-10",
       "notes": "Personal Joined as 2WT ",
-      "lastModified": "2026-09-29",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-06-30",
-      "addedAt": "2026-06-30T07:17:37.230Z"
+      "addedAt": "2026-06-30T07:17:37.230Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e0708c60-ad1c-4e3f-b864-a8b78ac272fa",
+            "editedAt": "2026-12-02T10:52:39.756Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mr0jn3toqpcmojjfsxm",
@@ -41872,5 +41883,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:52:35.446Z"
+  "lastUpdated": "2026-12-02T10:52:39.756Z"
 }
