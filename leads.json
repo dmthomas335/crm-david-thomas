@@ -32602,16 +32602,28 @@
       "phone": "",
       "social": "https://www.facebook.com/mahamed.dauud",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-10-30",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:27:25.777Z"
+      "addedAt": "2026-10-15T09:27:25.777Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "96164399-2044-4805-a89c-fec3c90f6d75",
+            "editedAt": "2026-12-02T10:38:35.978Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9c5ib115ssltm0gnv",
@@ -41603,5 +41615,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:38:31.389Z"
+  "lastUpdated": "2026-12-02T10:38:35.978Z"
 }
