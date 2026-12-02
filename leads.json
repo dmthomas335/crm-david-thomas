@@ -42068,7 +42068,30 @@
         "idempotencyKey": "a8106c55-cfdb-4083-92dd-2fd370697033",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mx64k8di-6k3vt3",
+      "name": "Mark Perrin",
+      "email": "mjmemarketing@yahoo.com",
+      "phone": "",
+      "social": "",
+      "source": "Muse",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-02",
+      "nextFollowUp": "2027-02-01",
+      "notes": "sent webinar",
+      "lastModified": "2026-12-02",
+      "dateAdded": "2026-12-02",
+      "addedAt": "2026-12-02T12:51:26.694Z",
+      "muse": {
+        "createdAt": "2026-12-02T12:51:26.694Z",
+        "idempotencyKey": "6d2a4015-8a5e-4d30-bcb1-c0efca955134",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-02T12:51:23.171Z"
+  "lastUpdated": "2026-12-02T12:51:27.409Z"
 }
