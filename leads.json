@@ -10893,14 +10893,14 @@
       "phone": "",
       "social": "https://www.facebook.com/ishaqigotsomuchluvtogive.sakin",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-10-19",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-06-19",
       "addedAt": "2026-06-19T11:27:12.882Z",
       "muse": {
@@ -10911,6 +10911,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "d824eae6-e714-4f05-9047-8cba951d8e75",
+            "editedAt": "2026-12-02T10:28:41.275Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -41419,5 +41427,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:12:34.658Z"
+  "lastUpdated": "2026-12-02T10:28:41.275Z"
 }
