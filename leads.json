@@ -29882,14 +29882,14 @@
       "phone": "",
       "social": "https://www.facebook.com/arcticaustin",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-30",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-09-30",
       "addedAt": "2026-09-30T11:32:41.580Z",
       "muse": {
@@ -29900,6 +29900,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "ed4a137e-4308-4620-9e6f-7cb8ff1e6b76",
+            "editedAt": "2026-12-02T10:29:51.116Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -41455,5 +41463,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:29:36.498Z"
+  "lastUpdated": "2026-12-02T10:29:51.116Z"
 }
