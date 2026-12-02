@@ -14342,12 +14342,24 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-07-15",
-      "nextFollowUp": null,
-      "notes": "Email Me 760066 cancelled",
-      "lastModified": "2026-07-22",
+      "nextFollowUp": "2026-12-03",
+      "notes": "Email Me 760066 cancelled. Telegram Dec 1: asked how to subscribe; Dave replied by voice note",
+      "lastModified": "2026-12-02",
       "customerSince": "2026-07-07",
       "dateAdded": "2026-07-07",
-      "addedAt": "2026-07-07T12:34:34.761Z"
+      "addedAt": "2026-07-07T12:34:34.761Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d1ea893d-185c-449c-a18b-6266d7a7bc7a",
+            "editedAt": "2026-12-02T10:04:17.873Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mramx4szuu890kbgdsp",
@@ -41120,5 +41132,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-01T12:58:24.291Z"
+  "lastUpdated": "2026-12-02T10:04:17.873Z"
 }
