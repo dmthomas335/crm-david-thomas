@@ -23412,14 +23412,14 @@
       "phone": "",
       "social": "https://www.facebook.com/faisal.mahmood24",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-02",
+      "nextFollowUp": null,
       "notes": "Personal delete",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-02",
       "dateAdded": "2026-08-27",
       "addedAt": "2026-08-27T11:49:24.653Z",
       "muse": {
@@ -23430,6 +23430,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "8d674368-57d9-4fdd-a702-67040c59cd0d",
+            "editedAt": "2026-12-02T10:29:20.614Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -41435,5 +41443,5 @@
       "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
     }
   ],
-  "lastUpdated": "2026-12-02T10:28:45.653Z"
+  "lastUpdated": "2026-12-02T10:29:20.615Z"
 }
