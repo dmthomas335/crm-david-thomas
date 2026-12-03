@@ -17165,16 +17165,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1Ja8FBEfL6/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-16",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-10-16",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-07-25",
-      "addedAt": "2026-07-25T12:19:31.618Z"
+      "addedAt": "2026-07-25T12:19:31.618Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "38334637-c8ac-4be8-b365-86dcf635669e",
+            "editedAt": "2026-12-03T13:02:27.062Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ms0c84ennfi5rg7m78a",
@@ -42294,5 +42306,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T11:07:13.441Z"
+  "lastUpdated": "2026-12-03T13:02:27.062Z"
 }
