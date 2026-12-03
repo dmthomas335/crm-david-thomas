@@ -35620,11 +35620,22 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-29",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-12",
       "notes": "Personal ",
-      "lastModified": "2026-10-29",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-29",
-      "addedAt": "2026-10-29T11:35:53.739Z"
+      "addedAt": "2026-10-29T11:35:53.739Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7761b422-218a-4588-a356-a87fb24afba8",
+            "editedAt": "2026-12-03T13:34:39.212Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvtgwkxcsce2p687v9c",
@@ -42696,5 +42707,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:34:34.826Z"
+  "lastUpdated": "2026-12-03T13:34:39.212Z"
 }
