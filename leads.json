@@ -30081,16 +30081,28 @@
       "phone": "",
       "social": "https://www.facebook.com/ivansovisual",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-29",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-12",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-09-29",
-      "addedAt": "2026-09-29T11:04:32.387Z"
+      "addedAt": "2026-09-29T11:04:32.387Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "665e0376-5f5a-474d-ac4d-faf7e0c662d8",
+            "editedAt": "2026-12-03T13:09:54.790Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mumkknbf4pzsheluoar",
@@ -42454,5 +42466,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:09:50.432Z"
+  "lastUpdated": "2026-12-03T13:09:54.790Z"
 }
