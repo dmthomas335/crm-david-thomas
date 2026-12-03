@@ -27959,16 +27959,28 @@
       "phone": "",
       "social": "https://www.facebook.com/jeremy.neuman.73",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-03",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-09-17",
-      "addedAt": "2026-09-17T11:17:42.972Z"
+      "addedAt": "2026-09-17T11:17:42.972Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b5fb4714-e34b-4a83-9caa-a197ebd93801",
+            "editedAt": "2026-12-03T13:09:29.063Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mu6vy31gf82fri48z3",
@@ -42422,5 +42434,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:09:25.360Z"
+  "lastUpdated": "2026-12-03T13:09:29.063Z"
 }
