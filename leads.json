@@ -32853,16 +32853,28 @@
       "phone": "",
       "social": "https://www.facebook.com/eddie.garza.35",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-14",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-10-22",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-14",
-      "addedAt": "2026-10-14T11:28:01.393Z"
+      "addedAt": "2026-10-14T11:28:01.393Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0335378a-552a-420e-bb57-a1a67e964791",
+            "editedAt": "2026-12-03T13:10:51.606Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv810ta2d9a0ola7oc",
@@ -42502,5 +42514,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:10:41.446Z"
+  "lastUpdated": "2026-12-03T13:10:51.606Z"
 }
