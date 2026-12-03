@@ -33436,16 +33436,28 @@
       "phone": "",
       "social": "https://www.facebook.com/d8437756000",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-16",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-16",
-      "addedAt": "2026-10-16T09:53:40.565Z"
+      "addedAt": "2026-10-16T09:53:40.565Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b8bfbb57-3011-4401-8f63-e2bb74e5e8ba",
+            "editedAt": "2026-12-03T13:11:19.975Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvasj6u61kepbs3z3vj",
@@ -42526,5 +42538,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:11:15.769Z"
+  "lastUpdated": "2026-12-03T13:11:19.975Z"
 }
