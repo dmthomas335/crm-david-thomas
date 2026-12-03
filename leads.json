@@ -31927,12 +31927,12 @@
       "phone": "",
       "social": "https://www.facebook.com/michelle.johnson.14661",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete ",
       "lastModified": "2026-12-03",
       "dateAdded": "2026-10-08",
@@ -31944,6 +31944,14 @@
             "editedAt": "2026-12-03T13:10:32.635Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "37952105-a51b-4545-bcff-fb907a56dce6",
+            "editedAt": "2026-12-03T13:33:32.421Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42666,5 +42674,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:15:50.332Z"
+  "lastUpdated": "2026-12-03T13:33:32.421Z"
 }
