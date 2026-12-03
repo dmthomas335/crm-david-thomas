@@ -40088,7 +40088,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-23",
       "nextFollowUp": "2026-12-07",
-      "notes": "Personal Birthday ",
+      "notes": "Personal Birthday webinar sent ",
       "lastModified": "2026-12-02",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T14:25:12.739Z",
@@ -40103,6 +40103,13 @@
               "status",
               "videoSent",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "82852fc0-0d02-4013-8288-538236eea205",
+            "editedAt": "2026-12-03T07:57:52.990Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -42269,5 +42276,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T07:57:42.631Z"
+  "lastUpdated": "2026-12-03T07:57:52.991Z"
 }
