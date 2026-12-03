@@ -33145,16 +33145,28 @@
       "phone": "",
       "social": "https://www.facebook.com/todd.krygier",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-03",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:32:03.122Z"
+      "addedAt": "2026-10-15T09:32:03.122Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "f822d4fa-ab9d-4144-988a-e44e4c4e6924",
+            "editedAt": "2026-12-03T13:11:15.769Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9cbdongu31tchncuv",
@@ -42514,5 +42526,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:10:51.606Z"
+  "lastUpdated": "2026-12-03T13:11:15.769Z"
 }
