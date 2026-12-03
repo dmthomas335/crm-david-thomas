@@ -766,11 +766,22 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-07-21",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-18",
       "notes": "IG",
-      "lastModified": "2026-09-16",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-05-19",
-      "videoSent": false
+      "videoSent": false,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "31d30965-6467-4cb7-937c-298717337f0f",
+            "editedAt": "2026-12-03T13:34:56.854Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpcmyi7nubqoz54ao5e",
@@ -42738,5 +42749,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:34:52.908Z"
+  "lastUpdated": "2026-12-03T13:34:56.854Z"
 }
