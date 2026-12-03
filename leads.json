@@ -25243,14 +25243,14 @@
       "phone": "",
       "social": "https://www.facebook.com/marlinphil",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-09-03",
       "addedAt": "2026-09-03T11:14:59.365Z",
       "muse": {
@@ -25266,6 +25266,14 @@
             "idempotencyKey": "6c49abc3-50c4-4013-912e-940e0e2e964c",
             "editedAt": "2026-11-21T11:07:32.354Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7dda849f-c80c-47ad-800a-4800d19705e3",
+            "editedAt": "2026-12-03T13:04:27.632Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42320,5 +42328,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:04:10.499Z"
+  "lastUpdated": "2026-12-03T13:04:27.632Z"
 }
