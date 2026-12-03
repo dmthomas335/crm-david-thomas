@@ -21361,14 +21361,14 @@
       "phone": "",
       "social": "https://www.facebook.com/pascale.noel.2025",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-08-14",
       "addedAt": "2026-08-14T12:11:32.040Z",
       "muse": {
@@ -21385,6 +21385,14 @@
             "editedAt": "2026-12-02T10:35:35.625Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6e13ef70-f9c7-4257-9d49-1d4a5925c479",
+            "editedAt": "2026-12-03T11:07:13.441Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42286,5 +42294,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T11:05:08.317Z"
+  "lastUpdated": "2026-12-03T11:07:13.441Z"
 }
