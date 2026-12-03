@@ -33532,16 +33532,28 @@
       "phone": "",
       "social": "https://www.facebook.com/rodrigo.salgado.503",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-03",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-16",
-      "addedAt": "2026-10-16T09:56:48.872Z"
+      "addedAt": "2026-10-16T09:56:48.872Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "acc1281b-bccd-4da5-8a61-89ebd6d5bd1a",
+            "editedAt": "2026-12-03T13:11:29.432Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvf5oojsdusf2xq187e",
@@ -42538,5 +42550,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:11:19.975Z"
+  "lastUpdated": "2026-12-03T13:11:29.432Z"
 }
