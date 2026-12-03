@@ -32690,16 +32690,28 @@
       "phone": "",
       "social": "https://www.facebook.com/claire.hong.16",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-03",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-13",
-      "addedAt": "2026-10-13T11:17:59.110Z"
+      "addedAt": "2026-10-13T11:17:59.110Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7d38c94f-74eb-44a7-bcd1-20aaefedd266",
+            "editedAt": "2026-12-03T13:10:41.446Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv6l7zaal3bqgtlfor",
@@ -42490,5 +42502,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:10:32.635Z"
+  "lastUpdated": "2026-12-03T13:10:41.446Z"
 }
