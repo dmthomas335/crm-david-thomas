@@ -14469,9 +14469,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-07-15",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2026-12-09",
       "notes": "Personal 794647 David Thomas. Re-enrolled Dec 2, 2026 under new ID 794647; old ID 760066 cancelled. Previous email ianpembridge81@hotmail.com. Telegram Dec 1: asked how to subscribe; Dave replied by voice note",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-03",
       "customerSince": "2026-07-07",
       "dateAdded": "2026-07-07",
       "addedAt": "2026-07-07T12:34:34.761Z",
@@ -14500,6 +14500,13 @@
               "email",
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "514a374d-6455-4a28-958a-84b389804309",
+            "editedAt": "2026-12-03T13:05:45.476Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -42373,5 +42380,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:05:05.950Z"
+  "lastUpdated": "2026-12-03T13:05:45.477Z"
 }
