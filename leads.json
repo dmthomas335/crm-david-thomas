@@ -28434,14 +28434,14 @@
       "phone": "",
       "social": "https://www.facebook.com/grant.p.heydenrycht",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-12",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-09-21",
       "addedAt": "2026-09-21T11:46:10.284Z",
       "muse": {
@@ -28450,6 +28450,14 @@
             "idempotencyKey": "b0d7e27b-3563-4264-bce8-6bfada3caa07",
             "editedAt": "2026-11-21T11:07:38.102Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "714f1056-262b-4b2e-a999-1c6029144e33",
+            "editedAt": "2026-12-03T13:04:31.383Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42328,5 +42336,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:04:27.632Z"
+  "lastUpdated": "2026-12-03T13:04:31.383Z"
 }
