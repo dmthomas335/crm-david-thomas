@@ -26793,14 +26793,14 @@
       "phone": "",
       "social": "https://www.facebook.com/gabemorenoh",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-20",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-19",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-09-14",
       "addedAt": "2026-09-14T11:19:55.713Z",
       "muse": {
@@ -26809,6 +26809,14 @@
             "idempotencyKey": "936f9cb1-66de-4d46-937a-05afd6c7c1cd",
             "editedAt": "2026-11-19T13:11:17.140Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "5dc4d785-c4e5-4ad9-a301-6462a22613e2",
+            "editedAt": "2026-12-03T13:09:25.359Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42414,5 +42422,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:09:20.887Z"
+  "lastUpdated": "2026-12-03T13:09:25.360Z"
 }
