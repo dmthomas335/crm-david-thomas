@@ -2085,13 +2085,24 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-08",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-25",
       "notes": "Joined as 2WT customer / IG 509527 cancelled ",
-      "lastModified": "2026-11-09",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-05-23",
       "addedAt": "2026-05-23T11:20:20.713Z",
       "videoSent": true,
-      "customerSince": "2026-07-16"
+      "customerSince": "2026-07-16",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "3e4e3926-3486-461e-a692-25bf42d79fce",
+            "editedAt": "2026-12-03T13:06:16.059Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpi9r1slgk68srz7wxd",
@@ -42380,5 +42391,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:05:45.477Z"
+  "lastUpdated": "2026-12-03T13:06:16.059Z"
 }
