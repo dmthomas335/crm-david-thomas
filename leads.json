@@ -32318,14 +32318,14 @@
       "phone": "",
       "social": "https://www.facebook.com/tsmiles007",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-20",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-19",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-10-13",
       "addedAt": "2026-10-13T11:11:45.741Z",
       "muse": {
@@ -32335,6 +32335,14 @@
             "editedAt": "2026-11-19T13:17:31.165Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "31c085fc-cc88-4406-8d88-fa0d3ebe4158",
+            "editedAt": "2026-12-03T13:04:35.165Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42336,5 +42344,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:04:31.383Z"
+  "lastUpdated": "2026-12-03T13:04:35.165Z"
 }
