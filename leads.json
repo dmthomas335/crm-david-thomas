@@ -2462,13 +2462,24 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-25",
       "notes": "Joined as customer 750439 Soriano \n",
-      "lastModified": "2026-11-12",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-05-24",
       "addedAt": "2026-05-24T12:28:02.122Z",
       "customerSince": "2026-05-25",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "25f39a11-d455-4050-af04-a2ff70c9e0a6",
+            "editedAt": "2026-12-03T13:06:20.270Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpjrdn5h63uczrtmhbg",
@@ -42391,5 +42402,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:06:16.059Z"
+  "lastUpdated": "2026-12-03T13:06:20.270Z"
 }
