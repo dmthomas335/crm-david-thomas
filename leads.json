@@ -41607,15 +41607,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-12",
       "notes": "Added by Dave's instruction Fri 2026-11-27. Follow-up Thu Dec 3.",
-      "lastModified": "2026-11-27",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-11-27",
       "addedAt": "2026-11-27T20:22:16.767Z",
       "muse": {
         "createdAt": "2026-11-27T20:22:16.767Z",
         "idempotencyKey": "f9264ee1-69f3-4ba2-9398-cd8bd410c078",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "8adf4045-56f4-4a4d-96b3-66ea37c38a93",
+            "editedAt": "2026-12-03T13:34:52.908Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -42729,5 +42738,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:34:48.501Z"
+  "lastUpdated": "2026-12-03T13:34:52.908Z"
 }
