@@ -643,11 +643,22 @@
       "temperature": "Warm",
       "lastAction": "Follow-up 4",
       "lastContact": "2026-08-07",
-      "nextFollowUp": "2026-12-03",
+      "nextFollowUp": "2027-01-12",
       "notes": "personal",
-      "lastModified": "2026-09-04",
+      "lastModified": "2026-12-03",
       "dateAdded": "2026-05-19",
-      "videoSent": false
+      "videoSent": false,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "a22d80bf-d1f7-405a-9339-a7c7a8801e0f",
+            "editedAt": "2026-12-03T13:34:34.826Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpck9jca6zsfvxy52z",
@@ -42685,5 +42696,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-03T13:34:28.651Z"
+  "lastUpdated": "2026-12-03T13:34:34.826Z"
 }
