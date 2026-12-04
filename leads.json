@@ -11569,12 +11569,23 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": "2026-12-07",
       "notes": "Personal joined as 2WT Me 511014 cancelled ",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-06-23",
       "addedAt": "2026-06-23T12:46:00.760Z",
-      "customerSince": "2026-09-06"
+      "customerSince": "2026-09-06",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e9229091-7383-4466-a8bf-abffd79dd339",
+            "editedAt": "2026-12-04T09:49:55.502Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mqrr0tcwqj2or89lis",
@@ -42905,5 +42916,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:48:03.059Z"
+  "lastUpdated": "2026-12-04T09:49:55.502Z"
 }
