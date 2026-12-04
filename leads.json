@@ -26618,16 +26618,28 @@
       "phone": "",
       "social": "https://www.facebook.com/andrewluk88",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-11",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-09-28",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-09-11",
-      "addedAt": "2026-09-11T11:27:29.368Z"
+      "addedAt": "2026-09-11T11:27:29.368Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "f8756ba4-ea99-445a-b9c2-6bce83902bba",
+            "editedAt": "2026-12-04T08:58:35.808Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtwvh6oxv2avqr0l7sc",
@@ -42791,5 +42803,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T08:58:00.231Z"
+  "lastUpdated": "2026-12-04T08:58:35.808Z"
 }
