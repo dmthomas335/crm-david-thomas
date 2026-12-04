@@ -33977,16 +33977,28 @@
       "phone": "",
       "social": "https://www.facebook.com/tony.carron1",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-19",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-10-19",
-      "addedAt": "2026-10-19T11:21:10.090Z"
+      "addedAt": "2026-10-19T11:21:10.090Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7181f810-468f-48eb-88c0-100487423cc7",
+            "editedAt": "2026-12-04T09:01:11.547Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvf61hmhmg2zqxcksqh",
@@ -42879,5 +42891,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:00:42.935Z"
+  "lastUpdated": "2026-12-04T09:01:11.547Z"
 }
