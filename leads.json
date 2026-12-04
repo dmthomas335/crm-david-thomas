@@ -34872,16 +34872,28 @@
       "phone": "",
       "social": "https://www.facebook.com/anthony.greene.103314",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-10-23",
-      "addedAt": "2026-10-23T10:00:35.595Z"
+      "addedAt": "2026-10-23T10:00:35.595Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "97baefc1-e2c1-465b-ae92-46ce13d828e2",
+            "editedAt": "2026-12-04T08:59:11.880Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvksuuxsrabicq3wqdk",
@@ -42811,5 +42823,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T08:58:48.093Z"
+  "lastUpdated": "2026-12-04T08:59:11.881Z"
 }
