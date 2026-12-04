@@ -29289,16 +29289,28 @@
       "phone": "",
       "social": "https://www.facebook.com/sheldon.wigfield",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-09-24",
-      "addedAt": "2026-09-24T11:34:37.673Z"
+      "addedAt": "2026-09-24T11:34:37.673Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ad9d5e57-2390-4d89-b681-4c970b264746",
+            "editedAt": "2026-12-04T09:00:42.935Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mufgg6cplb2svtehlz",
@@ -42867,5 +42879,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:00:14.306Z"
+  "lastUpdated": "2026-12-04T09:00:42.935Z"
 }
