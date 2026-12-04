@@ -32051,16 +32051,28 @@
       "phone": "",
       "social": "https://www.facebook.com/doug4230",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-10-08",
-      "addedAt": "2026-10-08T09:56:13.212Z"
+      "addedAt": "2026-10-08T09:56:13.212Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "4f139639-6718-4739-ac64-8adac1bc6d06",
+            "editedAt": "2026-12-04T08:59:27.253Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv0rdemjoaz9n3lnpaj",
@@ -42823,5 +42835,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T08:59:11.881Z"
+  "lastUpdated": "2026-12-04T08:59:27.253Z"
 }
