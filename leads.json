@@ -31891,14 +31891,14 @@
       "phone": "",
       "social": "https://www.facebook.com/lelandrob",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-10-08",
       "addedAt": "2026-10-08T09:53:28.959Z",
       "muse": {
@@ -31907,6 +31907,14 @@
             "idempotencyKey": "731b52cb-0f3b-415c-a64e-077c010499d1",
             "editedAt": "2026-11-21T11:07:43.316Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "0d61b479-92b9-4ce1-b547-e817cfd0afce",
+            "editedAt": "2026-12-04T09:00:14.306Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42859,5 +42867,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:00:01.494Z"
+  "lastUpdated": "2026-12-04T09:00:14.306Z"
 }
