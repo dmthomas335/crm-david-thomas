@@ -32423,14 +32423,14 @@
       "phone": "",
       "social": "https://www.facebook.com/andy.perry.505",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-10-12",
       "addedAt": "2026-10-12T11:35:25.546Z",
       "muse": {
@@ -32439,6 +32439,14 @@
             "idempotencyKey": "96e5bd3f-531e-450c-85ef-eda12c91f5c6",
             "editedAt": "2026-11-21T11:07:54.917Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "d1330150-280a-496b-9650-9191b50e578a",
+            "editedAt": "2026-12-04T08:58:48.093Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42803,5 +42811,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T08:58:35.808Z"
+  "lastUpdated": "2026-12-04T08:58:48.093Z"
 }
