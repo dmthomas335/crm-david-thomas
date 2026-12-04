@@ -42563,15 +42563,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
-      "nextFollowUp": "2026-12-04",
-      "notes": "Dave Thomas",
-      "lastModified": "2026-12-01",
+      "nextFollowUp": "2026-12-11",
+      "notes": "Dave Thomas Page ",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:12:46.147Z",
       "muse": {
         "createdAt": "2026-12-01T08:12:46.147Z",
         "idempotencyKey": "0c0e0b30-5320-4575-a2dc-c1ad0b2dfa67",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "7e64c2bb-4d75-4025-b4d5-01cf9a3d8f1e",
+            "editedAt": "2026-12-04T12:20:57.665Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -43362,5 +43372,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-04T12:19:46.981Z"
+  "lastUpdated": "2026-12-04T12:20:57.665Z"
 }
