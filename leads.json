@@ -41892,9 +41892,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": "2026-12-15",
       "notes": "Dave Thomas Page. Sent a voice message Fri 2026-11-27 saying he is thinking about returning in January and asked Dave to text or call him; he left his phone number in the Page thread. Facebook profile name is Joey Giovanni Santiago. Follow-up Fri Dec 4 set by Dave.",
-      "lastModified": "2026-11-28",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-11-27",
       "addedAt": "2026-11-27T20:21:46.261Z",
       "muse": {
@@ -41907,6 +41907,13 @@
             "editedAt": "2026-11-28T12:00:16.571Z",
             "fields": [
               "social"
+            ]
+          },
+          {
+            "idempotencyKey": "5f0521d3-d85f-4e6e-878c-5cea280f3c1b",
+            "editedAt": "2026-12-04T12:19:46.981Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -43355,5 +43362,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-04T12:19:32.150Z"
+  "lastUpdated": "2026-12-04T12:19:46.981Z"
 }
