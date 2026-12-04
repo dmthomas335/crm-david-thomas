@@ -8409,12 +8409,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": "2027-01-13",
       "notes": "Personal joined/given to Soriano 755343",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-06-10",
       "addedAt": "2026-06-10T07:56:32.432Z",
-      "customerSince": "2026-06-15"
+      "customerSince": "2026-06-15",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "2159b941-53c7-43bf-a7f2-a9c0d8a7ae53",
+            "editedAt": "2026-12-04T09:52:03.315Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq7ydw69mhzml5l216i",
@@ -42953,5 +42964,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:51:47.696Z"
+  "lastUpdated": "2026-12-04T09:52:03.315Z"
 }
