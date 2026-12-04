@@ -40131,9 +40131,9 @@
       "temperature": "Hot",
       "lastAction": "Follow-up sent by Dave on Instagram",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": "2026-12-18",
       "notes": "Instagram. Personal Stacy 791897",
-      "lastModified": "2026-11-27",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-11-20",
       "addedAt": "2026-11-20T08:01:43.115Z",
       "muse": {
@@ -40172,6 +40172,13 @@
             "fields": [
               "lastAction",
               "lastContact"
+            ]
+          },
+          {
+            "idempotencyKey": "1df7bd58-5bb8-4c62-b3fc-70a5452e1d2b",
+            "editedAt": "2026-12-04T09:50:12.917Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -42928,5 +42935,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:50:05.298Z"
+  "lastUpdated": "2026-12-04T09:50:12.917Z"
 }
