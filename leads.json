@@ -29648,9 +29648,9 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-10-23",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": "2027-01-04",
       "notes": "511382 casmer check sub",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-04",
       "customerSince": "2026-09-25",
       "dateAdded": "2026-09-25",
       "addedAt": "2026-09-25T11:48:56.346Z",
@@ -29659,6 +29659,13 @@
           {
             "idempotencyKey": "ddb5de7f-54ce-42f9-8691-9e4bd9f7aa5c",
             "editedAt": "2026-11-21T11:02:32.889Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "79d87d48-d16b-4503-8851-cb7119d4ba70",
+            "editedAt": "2026-12-04T09:41:28.690Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -42891,5 +42898,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T09:01:11.547Z"
+  "lastUpdated": "2026-12-04T09:41:28.690Z"
 }
