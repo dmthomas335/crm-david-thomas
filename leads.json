@@ -28554,14 +28554,14 @@
       "phone": "",
       "social": "https://www.facebook.com/joy.s.dale",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-04",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-20",
+      "lastModified": "2026-12-04",
       "dateAdded": "2026-09-21",
       "addedAt": "2026-09-21T11:45:38.300Z",
       "muse": {
@@ -28570,6 +28570,14 @@
             "idempotencyKey": "970dd992-575b-42a7-8a9a-4202d084a577",
             "editedAt": "2026-11-20T09:53:19.807Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "c04e041c-06aa-4a7f-af20-67ce0a1da5c8",
+            "editedAt": "2026-12-04T08:58:00.231Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -42783,5 +42791,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-04T08:57:50.931Z"
+  "lastUpdated": "2026-12-04T08:58:00.231Z"
 }
