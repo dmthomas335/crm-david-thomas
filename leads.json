@@ -42218,18 +42218,32 @@
       "phone": "",
       "social": "https://facebook.com/steve.mckay.1042",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-30",
-      "nextFollowUp": "2026-12-31",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-30",
+      "nextFollowUp": "2026-12-07",
+      "notes": "Personal Birthday webinar sent ",
+      "lastModified": "2026-12-05",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T12:19:06.288Z",
       "prospectSourceId": "prospect-mx38j3ol-4lgo3x",
-      "prospectUploadedAt": "2026-11-30T12:19:06.288Z"
+      "prospectUploadedAt": "2026-11-30T12:19:06.288Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e4d84875-99c1-4e4c-82f4-c58e9110823b",
+            "editedAt": "2026-12-05T14:52:43.615Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx38jgdq79gs670adwd",
@@ -43392,5 +43406,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-05T10:26:49.289Z"
+  "lastUpdated": "2026-12-05T14:52:43.616Z"
 }
