@@ -8525,16 +8525,30 @@
       "phone": "",
       "social": "https://www.facebook.com/vincent.coney.9",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-07-31",
-      "nextFollowUp": null,
-      "notes": "Personal joined as 2WT",
-      "lastModified": "2026-10-07",
+      "nextFollowUp": "2026-12-11",
+      "notes": "Personal joined as 2WT sent webinar ",
+      "lastModified": "2026-12-06",
       "dateAdded": "2026-06-10",
-      "addedAt": "2026-06-10T11:15:22.044Z"
+      "addedAt": "2026-06-10T11:15:22.044Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9a6b2320-3a61-48cc-958a-b4eb5d7a77a5",
+            "editedAt": "2026-12-06T22:20:44.886Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq8011b5atqsgnv171g",
@@ -43406,5 +43420,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-05T14:52:43.616Z"
+  "lastUpdated": "2026-12-06T22:20:44.886Z"
 }
