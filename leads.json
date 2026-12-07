@@ -4293,14 +4293,14 @@
       "phone": "",
       "social": "https://www.facebook.com/phil.webb.5895",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": null,
       "notes": "personal Joined 527600 Valeria Rodriguez Marquez no response cancelled",
-      "lastModified": "2026-11-30",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-05-28",
       "addedAt": "2026-05-28T11:27:09.802Z",
       "customerSince": "2026-07-14",
@@ -4318,6 +4318,14 @@
             "editedAt": "2026-11-30T12:53:26.318Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "76fe5b87-fb31-42f4-ac76-7ae12ea9b531",
+            "editedAt": "2026-12-07T11:14:49.505Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -43592,5 +43600,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:14:45.475Z"
+  "lastUpdated": "2026-12-07T11:14:49.505Z"
 }
