@@ -15480,7 +15480,7 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": "2026-12-14",
       "notes": "Personal sent webinar ",
       "lastModified": "2026-12-07",
       "dateAdded": "2026-07-14",
@@ -15510,6 +15510,13 @@
               "status",
               "videoSent",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "8ea9086a-9d31-44b6-8326-3f5519b9bb2e",
+            "editedAt": "2026-12-07T11:55:41.886Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -43721,5 +43728,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:54:55.573Z"
+  "lastUpdated": "2026-12-07T11:55:41.886Z"
 }
