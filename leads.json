@@ -24637,12 +24637,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-11-06",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": "2027-03-01",
       "notes": "Personal Casmer 515449 no response",
-      "lastModified": "2026-11-06",
+      "lastModified": "2026-12-07",
       "customerSince": "2026-08-31",
       "dateAdded": "2026-08-31",
-      "addedAt": "2026-08-31T11:12:51.964Z"
+      "addedAt": "2026-08-31T11:12:51.964Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "a7542727-4d8e-4a1d-90cc-4c477e6bed7e",
+            "editedAt": "2026-12-07T11:14:45.475Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mth55u7g1w9qm8u0gi3",
@@ -43581,5 +43592,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:14:41.538Z"
+  "lastUpdated": "2026-12-07T11:14:45.475Z"
 }
