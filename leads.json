@@ -20370,16 +20370,30 @@
       "phone": "",
       "social": "https://www.facebook.com/Einsteineemc2",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-08-12",
-      "nextFollowUp": null,
-      "notes": "Personal ",
-      "lastModified": "2026-08-19",
+      "nextFollowUp": "2026-12-09",
+      "notes": "Personal sent webinar ",
+      "lastModified": "2026-12-06",
       "dateAdded": "2026-08-10",
-      "addedAt": "2026-08-10T11:22:19.520Z"
+      "addedAt": "2026-08-10T11:22:19.520Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "1d81201b-0b79-4db4-85a7-e1a515b7a397",
+            "editedAt": "2026-12-07T07:52:20.880Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msn5894rlwxlwkqjkj",
@@ -43402,5 +43416,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-06T22:20:44.886Z"
+  "lastUpdated": "2026-12-07T07:52:20.880Z"
 }
