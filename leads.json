@@ -15445,14 +15445,14 @@
       "phone": "",
       "social": "https://www.facebook.com/mario.carrasquillo.5",
       "source": "Facebook",
-      "status": "Prospect",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-23",
       "nextFollowUp": "2026-12-07",
-      "notes": "Personal delete ",
-      "lastModified": "2026-11-23",
+      "notes": "Personal sent webinar ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-07-14",
       "addedAt": "2026-07-14T11:02:44.942Z",
       "muse": {
@@ -15471,6 +15471,15 @@
             "editedAt": "2026-11-23T19:16:11.799Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b6f493cd-4908-432e-94fe-76d730456153",
+            "editedAt": "2026-12-07T09:52:29.295Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "notes"
             ]
           }
         ]
@@ -43445,5 +43454,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T08:04:49.985Z"
+  "lastUpdated": "2026-12-07T09:52:29.295Z"
 }
