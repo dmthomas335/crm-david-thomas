@@ -40129,18 +40129,32 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100000367827013",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-18",
-      "nextFollowUp": "2026-12-15",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-18",
+      "nextFollowUp": "2026-12-10",
+      "notes": "Personal Birthday sent webinar ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-11-18",
       "addedAt": "2026-11-18T10:38:15.337Z",
       "prospectSourceId": "prospect-mwlzn60h-y7vb3q",
-      "prospectUploadedAt": "2026-11-18T10:38:15.337Z"
+      "prospectUploadedAt": "2026-11-18T10:38:15.337Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9ee17295-7f78-4bcf-985a-641dc6d2e250",
+            "editedAt": "2026-12-07T08:04:49.985Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwlznhjmw7jqsgljclj",
@@ -43431,5 +43445,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T07:53:16.019Z"
+  "lastUpdated": "2026-12-07T08:04:49.985Z"
 }
