@@ -42691,22 +42691,37 @@
     {
       "id": "mx5ywekdxqkt4pl9jq5",
       "name": "Randy Cousins",
-      "email": "",
+      "email": "coiledrhinoholdings@gmail.com",
       "phone": "",
       "social": "https://facebook.com/profile.php?id=1206545065",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Customer",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-02",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-02",
+      "nextFollowUp": "2026-12-09",
+      "notes": "Personal Birthday 685143 enroller Joseph Thomas ",
+      "lastModified": "2026-12-06",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T10:12:34.658Z",
       "prospectSourceId": "prospect-mx5yw2um-rrc3ws",
-      "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
+      "prospectUploadedAt": "2026-12-02T10:12:34.658Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b577efa5-bd75-4256-a4ba-603fde0d21d7",
+            "editedAt": "2026-12-07T07:53:16.018Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "email",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx5ywekdkeox04yagg5",
@@ -43416,5 +43431,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T07:52:20.880Z"
+  "lastUpdated": "2026-12-07T07:53:16.019Z"
 }
