@@ -33299,16 +33299,28 @@
       "phone": "",
       "social": "https://www.facebook.com/leonid.kho",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-14",
-      "addedAt": "2026-10-14T11:32:08.341Z"
+      "addedAt": "2026-10-14T11:32:08.341Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "338d70a4-af3c-498a-8caf-6db3d7131ed9",
+            "editedAt": "2026-12-07T09:55:56.352Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv815x95mhe17phh2l8",
@@ -43522,5 +43534,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T09:55:44.518Z"
+  "lastUpdated": "2026-12-07T09:55:56.352Z"
 }
