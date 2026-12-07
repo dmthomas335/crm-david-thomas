@@ -33728,14 +33728,14 @@
       "phone": "",
       "social": "https://www.facebook.com/ricky.pleasant.5",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-16",
       "addedAt": "2026-10-16T09:52:44.483Z",
       "muse": {
@@ -33744,6 +33744,14 @@
             "idempotencyKey": "81c7994b-eb75-46d5-b6e5-4fa1dd21adc2",
             "editedAt": "2026-11-21T11:08:12.020Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "82d84031-6911-4141-bfd7-7e65b1179f89",
+            "editedAt": "2026-12-07T09:56:08.331Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -43534,5 +43542,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T09:55:56.352Z"
+  "lastUpdated": "2026-12-07T09:56:08.331Z"
 }
