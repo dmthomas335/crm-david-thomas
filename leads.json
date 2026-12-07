@@ -33970,14 +33970,14 @@
       "phone": "",
       "social": "https://www.facebook.com/phillip.lunt.5",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-19",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete ",
-      "lastModified": "2026-11-23",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-19",
       "addedAt": "2026-10-19T11:15:58.707Z",
       "muse": {
@@ -33987,6 +33987,14 @@
             "editedAt": "2026-11-23T08:58:10.488Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6c53142f-ea66-471d-844e-fb269a8182fe",
+            "editedAt": "2026-12-07T09:53:14.553Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -43470,5 +43478,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T09:52:47.592Z"
+  "lastUpdated": "2026-12-07T09:53:14.553Z"
 }
