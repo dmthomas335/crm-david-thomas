@@ -4860,9 +4860,9 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-10-12",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": "2027-01-22",
       "notes": "personal sent webinar ",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-05-29",
       "addedAt": "2026-05-29T13:28:38.353Z",
       "muse": {
@@ -4881,6 +4881,13 @@
               "status",
               "videoSent",
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "513a99b0-b3ce-4d4e-bde9-f5a4953114f2",
+            "editedAt": "2026-12-07T12:00:21.955Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -43760,5 +43767,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T12:00:18.004Z"
+  "lastUpdated": "2026-12-07T12:00:21.955Z"
 }
