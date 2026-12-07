@@ -16597,11 +16597,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-07-21",
-      "nextFollowUp": "2026-12-07",
-      "notes": "Personal ",
-      "lastModified": "2026-09-23",
+      "nextFollowUp": "2026-12-21",
+      "notes": "Personal delete ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-07-21",
-      "addedAt": "2026-07-21T11:20:59.503Z"
+      "addedAt": "2026-07-21T11:20:59.503Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "bce3ea07-bd74-4d1b-900d-563282d80e91",
+            "editedAt": "2026-12-07T12:01:51.767Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mrukcoob7l9tsy2853n",
@@ -43781,5 +43793,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T12:00:51.191Z"
+  "lastUpdated": "2026-12-07T12:01:51.767Z"
 }
