@@ -40984,22 +40984,36 @@
     {
       "id": "mwtcydxxsk889atkcgk",
       "name": "Tony Daniels",
-      "email": "",
+      "email": "tonymdanielssr@gmail.com",
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100009335264823",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-07",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-23",
+      "nextFollowUp": "2027-02-05",
+      "notes": "Personal Birthday 513742 enroller Joseph Thomas ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T14:25:12.739Z",
       "prospectSourceId": "prospect-mwtcy81z-3qf4qi",
-      "prospectUploadedAt": "2026-11-23T14:25:12.739Z"
+      "prospectUploadedAt": "2026-11-23T14:25:12.739Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d02f0b93-bafa-4d3a-ba42-059e5c6ee715",
+            "editedAt": "2026-12-07T11:53:26.250Z",
+            "fields": [
+              "status",
+              "email",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwtcydxxgwwkh9hrcmu",
@@ -43672,5 +43686,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:53:23.390Z"
+  "lastUpdated": "2026-12-07T11:53:26.250Z"
 }
