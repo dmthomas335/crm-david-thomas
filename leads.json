@@ -32659,14 +32659,14 @@
       "phone": "",
       "social": "https://www.facebook.com/ennydeed",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "nextFollowUp": "2026-12-11",
+      "notes": "Personal Birthday still trade? sent webinar ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-12",
       "addedAt": "2026-10-12T11:32:24.541Z",
       "muse": {
@@ -32675,6 +32675,16 @@
             "idempotencyKey": "c4dc0b43-7d29-43f4-8e6a-57feb40eb976",
             "editedAt": "2026-11-21T11:10:47.536Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "c1ced84c-08fd-465f-8bfd-07313eaa2baa",
+            "editedAt": "2026-12-07T20:41:31.372Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -44100,5 +44110,5 @@
       "prospectUploadedAt": "2026-12-07T12:02:43.065Z"
     }
   ],
-  "lastUpdated": "2026-12-07T12:42:36.112Z"
+  "lastUpdated": "2026-12-07T20:41:31.372Z"
 }
