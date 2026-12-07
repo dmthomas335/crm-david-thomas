@@ -27636,14 +27636,14 @@
       "phone": "",
       "social": "https://www.facebook.com/jerome.boyd.33",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-21",
-      "nextFollowUp": "2026-12-07",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-09-16",
       "addedAt": "2026-09-16T11:34:19.005Z",
       "muse": {
@@ -27660,6 +27660,14 @@
             "idempotencyKey": "1710d31d-39cd-456f-ad3c-f92228ec332f",
             "editedAt": "2026-12-04T08:57:50.931Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "cc0fb398-2c30-41e1-a2af-c7e0552869cc",
+            "editedAt": "2026-12-07T09:52:47.592Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -43462,5 +43470,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T09:52:33.016Z"
+  "lastUpdated": "2026-12-07T09:52:47.592Z"
 }
