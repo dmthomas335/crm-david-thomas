@@ -32811,9 +32811,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-07",
-      "notes": "David T Page ",
-      "lastModified": "2026-11-21",
+      "nextFollowUp": "2026-12-14",
+      "notes": "David T Page delete ",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-13",
       "addedAt": "2026-10-13T11:05:32.447Z",
       "muse": {
@@ -32822,6 +32822,14 @@
             "idempotencyKey": "25b207cb-7c72-4191-808f-f86ca0a5171b",
             "editedAt": "2026-11-21T11:08:00.524Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ae3b74b0-4ec1-484b-bc23-c443e7950844",
+            "editedAt": "2026-12-07T11:57:09.777Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -43728,5 +43736,5 @@
       "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
     }
   ],
-  "lastUpdated": "2026-12-07T11:55:41.886Z"
+  "lastUpdated": "2026-12-07T11:57:09.777Z"
 }
