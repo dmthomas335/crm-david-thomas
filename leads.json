@@ -35118,16 +35118,28 @@
       "phone": "",
       "social": "https://www.facebook.com/paresh.tailor1",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-22",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-22",
-      "addedAt": "2026-10-22T10:26:45.745Z"
+      "addedAt": "2026-10-22T10:26:45.745Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "5cabda38-0fd2-4355-a4a6-b3f44e700987",
+            "editedAt": "2026-12-08T07:59:05.603Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvjecokongh4kx9lfyj",
@@ -44238,5 +44250,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:59:02.220Z"
+  "lastUpdated": "2026-12-08T07:59:05.603Z"
 }
