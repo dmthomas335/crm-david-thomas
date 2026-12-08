@@ -41073,20 +41073,30 @@
       "phone": "",
       "social": "https://www.instagram.com/jaccboi_5200/",
       "source": "Instagram",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-24",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Instagram delete ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-11-22",
       "addedAt": "2026-11-22T10:37:33.989Z",
       "muse": {
         "createdAt": "2026-11-22T10:37:33.989Z",
         "idempotencyKey": "c0dac6a4-6a44-4e43-b56d-4ca500b95716",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "5dd25432-eef5-426e-9c31-bde2eb403011",
+            "editedAt": "2026-12-08T07:52:32.479Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -44164,5 +44174,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:52:28.674Z"
+  "lastUpdated": "2026-12-08T07:52:32.479Z"
 }
