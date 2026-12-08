@@ -18962,16 +18962,28 @@
       "phone": "",
       "social": "https://www.facebook.com/ersmithministries",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-24",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-08-01",
-      "addedAt": "2026-08-01T12:09:44.551Z"
+      "addedAt": "2026-08-01T12:09:44.551Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "92787d1d-76c4-43ed-9694-0fc6e5b658bd",
+            "editedAt": "2026-12-08T07:52:25.091Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msabxcsnlg9yomdzmh",
@@ -44140,5 +44152,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:39:54.568Z"
+  "lastUpdated": "2026-12-08T07:52:25.091Z"
 }
