@@ -2795,13 +2795,24 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-21",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": "2027-02-11",
       "notes": "personal 561034 Stacy no response",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-08",
       "dateAdded": "2026-05-25",
       "addedAt": "2026-05-25T11:27:46.630Z",
       "videoSent": true,
-      "customerSince": "2026-06-19"
+      "customerSince": "2026-06-19",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d067b817-57c1-4bd5-b540-20c01cdb0587",
+            "editedAt": "2026-12-08T11:29:13.684Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpl4hmd25tev9hm1tts",
@@ -44762,5 +44773,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-08T11:27:38.598Z"
+  "lastUpdated": "2026-12-08T11:29:13.685Z"
 }
