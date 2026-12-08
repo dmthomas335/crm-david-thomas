@@ -34445,14 +34445,14 @@
       "phone": "",
       "social": "https://www.facebook.com/michael.ellis.543792",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-20",
       "addedAt": "2026-10-20T11:15:51.880Z",
       "muse": {
@@ -34461,6 +34461,14 @@
             "idempotencyKey": "a8715816-eeeb-4aae-a4d2-f90edc8e120b",
             "editedAt": "2026-11-21T11:08:17.827Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "bb816e8c-ad55-4a72-8ef6-09a51dc3bf6d",
+            "editedAt": "2026-12-08T07:59:02.220Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -44230,5 +44238,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:58:57.981Z"
+  "lastUpdated": "2026-12-08T07:59:02.220Z"
 }
