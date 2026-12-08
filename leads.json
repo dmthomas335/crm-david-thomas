@@ -44115,7 +44115,30 @@
       "addedAt": "2026-12-07T12:02:43.065Z",
       "prospectSourceId": "prospect-mxd810zy-33oq35",
       "prospectUploadedAt": "2026-12-07T12:02:43.065Z"
+    },
+    {
+      "id": "muse-mxee2oyb-zn4qon",
+      "name": "Vincent Jenkins",
+      "email": "vrjenkins03@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "Discord",
+      "status": "Customer",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-07",
+      "nextFollowUp": "2027-01-07",
+      "notes": "Discord 737125 enroller Jeffrey Casmer 507486 active autoship on, next rebill Dec 31 2026",
+      "lastModified": "2026-12-07",
+      "dateAdded": "2026-12-07",
+      "addedAt": "2026-12-08T07:39:53.913Z",
+      "muse": {
+        "createdAt": "2026-12-08T07:39:53.913Z",
+        "idempotencyKey": "8455a260-e9b0-4753-b4d9-f02bb6e4c2f3",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-07T23:27:55.152Z"
+  "lastUpdated": "2026-12-08T07:39:54.568Z"
 }
