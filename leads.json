@@ -40513,7 +40513,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-18",
-      "nextFollowUp": "2027-02-08",
+      "nextFollowUp": "2026-12-08",
       "notes": "Personal Birthday ",
       "lastModified": "2026-12-08",
       "dateAdded": "2026-11-18",
@@ -40525,6 +40525,13 @@
           {
             "idempotencyKey": "1ded4dc3-be22-463a-9054-425fbbd1a108",
             "editedAt": "2026-12-08T09:24:58.820Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "88c140b0-c8f5-4281-b1b3-6e7e1f870aac",
+            "editedAt": "2026-12-08T09:25:18.308Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -44316,5 +44323,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T09:24:58.820Z"
+  "lastUpdated": "2026-12-08T09:25:18.308Z"
 }
