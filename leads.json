@@ -36022,16 +36022,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1HRYomZTnw/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-12",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-28",
-      "addedAt": "2026-10-28T10:40:27.731Z"
+      "addedAt": "2026-10-28T10:40:27.731Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "474dfa15-6350-43d4-a33c-0a508c31c591",
+            "editedAt": "2026-12-08T07:59:12.845Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvrzhmnm1o69tv9dsa4",
@@ -44262,5 +44274,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:59:09.302Z"
+  "lastUpdated": "2026-12-08T07:59:12.845Z"
 }
