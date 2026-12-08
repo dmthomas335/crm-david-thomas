@@ -40621,8 +40621,8 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-18",
-      "nextFollowUp": "2026-12-08",
-      "notes": "Personal Birthday ",
+      "nextFollowUp": "2027-01-14",
+      "notes": "Personal still trade? ",
       "lastModified": "2026-12-08",
       "dateAdded": "2026-11-18",
       "addedAt": "2026-11-18T10:38:15.337Z",
@@ -40641,6 +40641,14 @@
             "idempotencyKey": "88c140b0-c8f5-4281-b1b3-6e7e1f870aac",
             "editedAt": "2026-12-08T09:25:18.308Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "0ccae1af-6833-4456-a931-b34ed431c181",
+            "editedAt": "2026-12-08T11:25:50.949Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -44722,5 +44730,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-08T11:25:47.132Z"
+  "lastUpdated": "2026-12-08T11:25:50.949Z"
 }
