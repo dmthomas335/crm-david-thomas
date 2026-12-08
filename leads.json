@@ -26379,16 +26379,28 @@
       "phone": "",
       "social": "https://www.facebook.com/zondiwe.msolomba",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-09",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-10-22",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-09-09",
-      "addedAt": "2026-09-09T11:21:49.095Z"
+      "addedAt": "2026-09-09T11:21:49.095Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7b4ef39d-4d30-4130-8ac0-2eda8aa7751a",
+            "editedAt": "2026-12-08T07:58:57.981Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtu0dvi0e8kh7tx1z69",
@@ -44218,5 +44230,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:58:54.400Z"
+  "lastUpdated": "2026-12-08T07:58:57.981Z"
 }
