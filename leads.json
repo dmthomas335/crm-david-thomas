@@ -22549,12 +22549,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-16",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": "2026-12-15",
       "notes": "Personal casmer 515314",
-      "lastModified": "2026-10-30",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-08-19",
       "addedAt": "2026-08-19T12:14:49.287Z",
-      "customerSince": "2026-09-25"
+      "customerSince": "2026-09-25",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9e8324fc-3f5f-4dd9-a8be-aaa5b4dde88f",
+            "editedAt": "2026-12-08T07:59:19.827Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mt1gr4a7ejzwpupa87p",
@@ -44286,5 +44297,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:59:16.264Z"
+  "lastUpdated": "2026-12-08T07:59:19.827Z"
 }
