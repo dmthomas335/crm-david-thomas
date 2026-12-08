@@ -30929,16 +30929,28 @@
       "phone": "",
       "social": "https://www.facebook.com/johnnathanl1",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-24",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-10-02",
-      "addedAt": "2026-10-02T12:49:16.226Z"
+      "addedAt": "2026-10-02T12:49:16.226Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7bf3f5e0-dcdf-4895-8376-b7c2560d68ac",
+            "editedAt": "2026-12-08T07:52:28.674Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "muqyn21zyxkuv27k0f",
@@ -44152,5 +44164,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:52:25.091Z"
+  "lastUpdated": "2026-12-08T07:52:28.674Z"
 }
