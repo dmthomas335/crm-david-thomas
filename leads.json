@@ -29602,16 +29602,28 @@
       "phone": "",
       "social": "https://www.facebook.com/richard.bradley.52056",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-24",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-02",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-09-24",
-      "addedAt": "2026-09-24T11:35:01.417Z"
+      "addedAt": "2026-09-24T11:35:01.417Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "1ae80606-de98-458c-93bd-0ed42e699d20",
+            "editedAt": "2026-12-08T07:58:54.400Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mufggljt5gni4zy6na5",
@@ -44206,5 +44218,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:58:50.963Z"
+  "lastUpdated": "2026-12-08T07:58:54.400Z"
 }
