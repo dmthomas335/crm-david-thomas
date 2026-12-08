@@ -36915,9 +36915,9 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-08",
-      "notes": "786204 ashley IG",
-      "lastModified": "2026-11-21",
+      "nextFollowUp": "2026-12-11",
+      "notes": "786204 ashley IG cancelled ",
+      "lastModified": "2026-12-07",
       "customerSince": "2026-11-02",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:34:28.207Z",
@@ -36934,6 +36934,14 @@
             "idempotencyKey": "3350662d-72c9-447a-abab-4809fe8185f3",
             "editedAt": "2026-11-21T11:08:23.354Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7093aa8c-cd62-478d-9411-69d3c266bfa8",
+            "editedAt": "2026-12-08T07:59:23.229Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -44297,5 +44305,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:59:19.827Z"
+  "lastUpdated": "2026-12-08T07:59:23.229Z"
 }
