@@ -41106,14 +41106,14 @@
       "phone": "",
       "social": "https://www.facebook.com/michel.rives.545",
       "source": "Facebook",
-      "status": "Prospect",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Sent info: theinfoyouwant.com community indicator video link",
       "lastContact": "2026-11-22",
-      "nextFollowUp": "2026-12-08",
+      "nextFollowUp": null,
       "notes": "Dave Thomas Page delete ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-07",
       "dateAdded": "2026-11-22",
       "addedAt": "2026-11-22T10:38:05.476Z",
       "muse": {
@@ -41127,6 +41127,14 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "d2a97825-0384-4f18-a334-c75e684203c2",
+            "editedAt": "2026-12-08T07:52:35.944Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -44174,5 +44182,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-08T07:52:32.479Z"
+  "lastUpdated": "2026-12-08T07:52:35.944Z"
 }
