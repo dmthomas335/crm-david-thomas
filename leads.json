@@ -31962,19 +31962,19 @@
     },
     {
       "id": "muy137p7zhurffegocn",
-      "name": "Harold Kneightly",
-      "email": "",
+      "name": "Harold Knightley",
+      "email": "tdldoorman@gmail.com",
       "phone": "",
       "social": "",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Customer",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-11-25",
-      "notes": "Personal  ",
-      "lastModified": "2026-11-25",
+      "nextFollowUp": "2026-12-09",
+      "notes": "Personal also known as Ted Lambert enroller William Soriano ID 509451 new Facebook account name T.A. Lamli ",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-10-07",
       "addedAt": "2026-10-07T11:32:39.739Z",
       "muse": {
@@ -31991,6 +31991,17 @@
             "editedAt": "2026-11-25T11:38:59.666Z",
             "fields": [
               "status"
+            ]
+          },
+          {
+            "idempotencyKey": "74811100-233d-474a-bf83-b55f6d45b030",
+            "editedAt": "2026-12-09T08:17:29.114Z",
+            "fields": [
+              "name",
+              "status",
+              "email",
+              "notes",
+              "nextFollowUp"
             ]
           }
         ]
@@ -44863,5 +44874,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T00:15:53.095Z"
+  "lastUpdated": "2026-12-09T08:17:29.114Z"
 }
