@@ -42701,18 +42701,31 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100004421231536",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
-      "nextFollowUp": "2026-12-09",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-25",
+      "nextFollowUp": "2027-01-18",
+      "notes": "Personal ",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
       "prospectSourceId": "prospect-mwvztajv-9yqs9k",
-      "prospectUploadedAt": "2026-11-25T10:40:39.588Z"
+      "prospectUploadedAt": "2026-11-25T10:40:39.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ee83213b-aea1-489a-824d-3e5df313736e",
+            "editedAt": "2026-12-09T11:52:17.201Z",
+            "fields": [
+              "status",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwvztril68gowz9wv5g",
@@ -45236,5 +45249,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:51:29.020Z"
+  "lastUpdated": "2026-12-09T11:52:17.202Z"
 }
