@@ -9409,14 +9409,14 @@
       "phone": "",
       "social": "https://www.facebook.com/DJ.TORRES.AKA.ELMORENO.LOCO",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-08-21",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal send recap still trade? delete ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-06-12",
       "addedAt": "2026-06-12T10:47:50.971Z",
       "muse": {
@@ -9454,6 +9454,14 @@
             "idempotencyKey": "bc1bb2a6-587c-41ed-b83f-f546dd4c1e62",
             "editedAt": "2026-11-25T11:13:06.336Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "3d5a7c5f-c4c9-4351-a608-dad7503ca11f",
+            "editedAt": "2026-12-09T09:42:12.624Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -44890,5 +44898,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:41:46.006Z"
+  "lastUpdated": "2026-12-09T09:42:12.624Z"
 }
