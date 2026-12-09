@@ -1011,15 +1011,27 @@
       "phone": "",
       "social": "https://www.facebook.com/andrew.g.fischer1",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-08-04",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "sent biz pres David T Page ",
-      "lastModified": "2026-10-07",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-05-20",
-      "videoSent": false
+      "videoSent": false,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "65d53689-6513-41e3-9ef1-b956ea6f79ed",
+            "editedAt": "2026-12-09T11:47:50.531Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpdyep5giy2wm6m3wj",
@@ -45143,5 +45155,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:37:20.761Z"
+  "lastUpdated": "2026-12-09T11:47:50.531Z"
 }
