@@ -16629,9 +16629,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": "2026-12-16",
       "notes": "Personal Ashley 789600",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-07-19",
       "addedAt": "2026-07-19T10:54:05.755Z",
       "customerSince": "2026-11-16",
@@ -16654,6 +16654,13 @@
           {
             "idempotencyKey": "a2260491-6058-430a-8437-afc11be085fa",
             "editedAt": "2026-11-25T11:16:21.489Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "3d245aeb-a486-49d5-a03f-f614eed2abd4",
+            "editedAt": "2026-12-09T11:18:47.316Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -45103,5 +45110,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:18:41.898Z"
+  "lastUpdated": "2026-12-09T11:18:47.316Z"
 }
