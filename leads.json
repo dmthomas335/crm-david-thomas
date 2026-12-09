@@ -20206,12 +20206,23 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-08-06",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": "2026-12-23",
       "notes": "509613 MAM check sub ",
-      "lastModified": "2026-10-06",
+      "lastModified": "2026-12-09",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
-      "addedAt": "2026-08-06T12:25:11.045Z"
+      "addedAt": "2026-08-06T12:25:11.045Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "155363ed-a3bd-46ed-b4dd-71037ca0441f",
+            "editedAt": "2026-12-09T11:18:36.848Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msix3zi77slt4m4au8y",
@@ -45085,5 +45096,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:15:04.937Z"
+  "lastUpdated": "2026-12-09T11:18:36.848Z"
 }
