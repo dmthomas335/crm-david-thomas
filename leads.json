@@ -42841,8 +42841,8 @@
     {
       "id": "mwvztrik004ohlqwl8h",
       "name": "Warren Merke",
-      "email": "",
-      "phone": "",
+      "email": "wolf.h24@gmail.com",
+      "phone": "3067157053",
       "social": "https://facebook.com/profile.php?id=100004421231536",
       "source": "Facebook",
       "status": "Customer",
@@ -42851,7 +42851,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
       "nextFollowUp": "2027-01-18",
-      "notes": "Personal ",
+      "notes": "Personal Jifu ID 519023 Me active Preferred Customer enroller David Thomas 503614 email wolf.h24@gmail.com autoship JIFU LIVE Combo Monthly next Dec 15 2026 last order Nov 17 2026 shipped",
       "lastModified": "2026-12-09",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
@@ -42866,6 +42866,15 @@
               "status",
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "8cb2bd13-876d-4df1-a7d8-5b6115a44b69",
+            "editedAt": "2026-12-09T11:54:20.133Z",
+            "fields": [
+              "email",
+              "phone",
+              "notes"
             ]
           }
         ]
@@ -45393,5 +45402,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:53:08.232Z"
+  "lastUpdated": "2026-12-09T11:54:20.134Z"
 }
