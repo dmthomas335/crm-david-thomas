@@ -31394,16 +31394,28 @@
       "phone": "",
       "social": "https://www.facebook.com/fred.perron.52",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-05",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-13",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-10-05",
-      "addedAt": "2026-10-05T11:40:54.582Z"
+      "addedAt": "2026-10-05T11:40:54.582Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "057f6a63-c066-4c06-8e13-c373902113ec",
+            "editedAt": "2026-12-09T09:48:29.845Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "muv6ikueo8fqy11qdfi",
@@ -44968,5 +44980,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:48:16.483Z"
+  "lastUpdated": "2026-12-09T09:48:29.845Z"
 }
