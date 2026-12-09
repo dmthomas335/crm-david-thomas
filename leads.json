@@ -20448,11 +20448,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-07",
-      "nextFollowUp": "2026-12-09",
-      "notes": "South Lyon Michigan Personal 705611 Me Cancelled",
-      "lastModified": "2026-09-09",
+      "nextFollowUp": "2027-02-25",
+      "notes": "South Lyon Michigan Personal 705611 Me Cancelled still trade? ",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-08-07",
-      "addedAt": "2026-08-07T12:35:15.861Z"
+      "addedAt": "2026-08-07T12:35:15.861Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "4a7b0bf1-c8c0-4c84-be35-521f48b05424",
+            "editedAt": "2026-12-09T11:50:10.414Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msixibw5488necxo37o",
@@ -45196,5 +45208,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:49:26.288Z"
+  "lastUpdated": "2026-12-09T11:50:10.414Z"
 }
