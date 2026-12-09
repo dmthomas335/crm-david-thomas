@@ -34478,14 +34478,14 @@
       "phone": "",
       "social": "https://www.facebook.com/glowwithjae",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-19",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete ",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-10-19",
       "addedAt": "2026-10-19T11:19:58.083Z",
       "muse": {
@@ -34495,6 +34495,14 @@
             "editedAt": "2026-12-02T10:40:10.022Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "05c8a50f-0d3a-45a7-9694-ba8b05e6fd45",
+            "editedAt": "2026-12-09T09:41:25.301Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -44874,5 +44882,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T08:17:29.114Z"
+  "lastUpdated": "2026-12-09T09:41:25.301Z"
 }
