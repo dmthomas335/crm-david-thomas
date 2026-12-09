@@ -30539,16 +30539,28 @@
       "phone": "",
       "social": "https://www.facebook.com/eric.moore.58910",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-28",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-16",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-09-28",
-      "addedAt": "2026-09-28T11:40:21.623Z"
+      "addedAt": "2026-09-28T11:40:21.623Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "32b9aecc-30e6-4b69-b1a7-fc3f6762dfe0",
+            "editedAt": "2026-12-09T09:48:12.576Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mumkiabvnt4w65cnrd",
@@ -44944,5 +44956,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:47:32.516Z"
+  "lastUpdated": "2026-12-09T09:48:12.576Z"
 }
