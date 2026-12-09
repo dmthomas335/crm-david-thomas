@@ -36867,16 +36867,28 @@
       "phone": "",
       "social": "https://www.facebook.com/sergio.visquerra.2025",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-09",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-09",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-11-02",
-      "addedAt": "2026-11-02T13:14:09.020Z"
+      "addedAt": "2026-11-02T13:14:09.020Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "4abb1773-4ebc-4e08-856c-fa19f796e89a",
+            "editedAt": "2026-12-09T09:51:44.107Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvza6cb7uy7zlp4x3mc",
@@ -45023,5 +45035,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:50:55.300Z"
+  "lastUpdated": "2026-12-09T09:51:44.107Z"
 }
