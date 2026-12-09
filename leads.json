@@ -23522,16 +23522,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1HtKWgBukv/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-08-24",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-09-23",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-08-24",
-      "addedAt": "2026-08-24T12:42:31.742Z"
+      "addedAt": "2026-08-24T12:42:31.742Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "4947e597-9c49-4044-8c16-e3fdb2f6d878",
+            "editedAt": "2026-12-09T09:47:09.188Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mt8loxoux0ud07in1of",
@@ -44910,5 +44922,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:47:04.479Z"
+  "lastUpdated": "2026-12-09T09:47:09.188Z"
 }
