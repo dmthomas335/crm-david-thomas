@@ -13527,12 +13527,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-09-30",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": "2027-01-18",
       "notes": "Personal Joined as 2WT 522170 Ashley",
-      "lastModified": "2026-10-30",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-07-01",
       "addedAt": "2026-07-01T12:12:12.443Z",
-      "customerSince": "2026-07-17"
+      "customerSince": "2026-07-17",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "2f3b5f28-9412-4de3-9187-6731b0f205d6",
+            "editedAt": "2026-12-09T11:15:00.634Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mr21dlqkl3w78ccvxeo",
@@ -45067,5 +45078,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:14:55.239Z"
+  "lastUpdated": "2026-12-09T11:15:00.634Z"
 }
