@@ -36474,16 +36474,28 @@
       "phone": "",
       "social": "https://www.facebook.com/gb.nepali",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-29",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-13",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-10-29",
-      "addedAt": "2026-10-29T11:33:42.501Z"
+      "addedAt": "2026-10-29T11:33:42.501Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "e19eb245-4922-4f34-891e-c5a6b71cd71b",
+            "editedAt": "2026-12-09T09:50:55.300Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvtgtpmaxsy68113l2i",
@@ -45011,5 +45023,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:50:40.448Z"
+  "lastUpdated": "2026-12-09T09:50:55.300Z"
 }
