@@ -3220,13 +3220,24 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-09-29",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": "2027-01-11",
       "notes": "Message on discord Joined as 2WT / David Andrews / 514199 no response",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-05-26",
       "addedAt": "2026-05-26T11:20:41.851Z",
       "videoSent": true,
-      "customerSince": "2026-07-27"
+      "customerSince": "2026-07-27",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "547da9eb-9398-4a0b-a7ae-2bbff27ea2b6",
+            "editedAt": "2026-12-09T11:14:55.239Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpmjonx8dvymslk8pgq",
@@ -45056,5 +45067,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T09:55:41.195Z"
+  "lastUpdated": "2026-12-09T11:14:55.239Z"
 }
