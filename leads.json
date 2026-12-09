@@ -8660,11 +8660,22 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-10-06",
-      "nextFollowUp": "2026-12-09",
+      "nextFollowUp": "2027-01-28",
       "notes": "Personal Check on cancer",
-      "lastModified": "2026-11-05",
+      "lastModified": "2026-12-09",
       "dateAdded": "2026-06-10",
-      "addedAt": "2026-06-10T11:42:08.609Z"
+      "addedAt": "2026-06-10T11:42:08.609Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b2883676-ae26-4b92-931f-015beb077c14",
+            "editedAt": "2026-12-09T11:48:33.544Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq80astig03nffiv9m6",
@@ -45166,5 +45177,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T11:47:57.372Z"
+  "lastUpdated": "2026-12-09T11:48:33.544Z"
 }
