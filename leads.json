@@ -44057,7 +44057,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-02",
-      "nextFollowUp": "2027-01-11",
+      "nextFollowUp": "2026-12-11",
       "notes": "Personal Birthday 685143 enroller Joseph Thomas ",
       "lastModified": "2026-12-09",
       "dateAdded": "2026-12-02",
@@ -44080,6 +44080,13 @@
           {
             "idempotencyKey": "f454a418-01f2-453f-b1f9-3b00081bd642",
             "editedAt": "2026-12-09T11:19:56.567Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "94c7b193-34da-48cc-a7e1-0c66bad69e6e",
+            "editedAt": "2026-12-10T07:50:40.672Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -45409,5 +45416,5 @@
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
     }
   ],
-  "lastUpdated": "2026-12-09T12:17:21.074Z"
+  "lastUpdated": "2026-12-10T07:50:40.672Z"
 }
