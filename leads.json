@@ -28033,16 +28033,28 @@
       "phone": "",
       "social": "https://www.facebook.com/marion.burleigh.1",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-15",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-09-15",
-      "addedAt": "2026-09-15T11:46:24.461Z"
+      "addedAt": "2026-09-15T11:46:24.461Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "2286b24d-4a0f-41c4-9e96-eab854c65ef7",
+            "editedAt": "2026-12-10T11:50:09.852Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mu2lx23ysfmhhmd4ym",
@@ -45502,5 +45514,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:49:54.509Z"
+  "lastUpdated": "2026-12-10T11:50:09.852Z"
 }
