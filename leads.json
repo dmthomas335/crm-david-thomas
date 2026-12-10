@@ -30972,16 +30972,28 @@
       "phone": "",
       "social": "https://www.facebook.com/alvina.saulala",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-29",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-09-29",
-      "addedAt": "2026-09-29T11:05:14.588Z"
+      "addedAt": "2026-09-29T11:05:14.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "49e267f4-e022-4bb2-afae-4c882ce7c087",
+            "editedAt": "2026-12-10T12:18:27.275Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mumklmdoom4w0fu1yxp",
@@ -45820,5 +45832,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:18:21.726Z"
+  "lastUpdated": "2026-12-10T12:18:27.275Z"
 }
