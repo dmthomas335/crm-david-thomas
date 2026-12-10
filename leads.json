@@ -42817,7 +42817,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-24",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": "2027-01-14",
       "notes": "Personal Birthday 564757 Simon Roberts ",
       "lastModified": "2026-12-10",
       "dateAdded": "2026-11-24",
@@ -42834,6 +42834,13 @@
               "email",
               "phone",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "2746566d-e0e5-495b-986b-5b733e03ea67",
+            "editedAt": "2026-12-10T12:16:51.267Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -45772,5 +45779,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:16:30.455Z"
+  "lastUpdated": "2026-12-10T12:16:51.267Z"
 }
