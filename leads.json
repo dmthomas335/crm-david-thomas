@@ -40379,22 +40379,36 @@
     {
       "id": "mwezeifola3l734idc3",
       "name": "Bumper Landreth",
-      "email": "",
-      "phone": "",
+      "email": "bumperlandreth68@gmail.com",
+      "phone": "14178938553",
       "social": "https://facebook.com/bumperlandreth",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
       "nextFollowUp": "2026-12-10",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-13",
+      "notes": "Personal Birthday 510038 Toni Hull ",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-11-13",
       "addedAt": "2026-11-13T12:57:14.964Z",
       "prospectSourceId": "prospect-mwez5h8t-a3qjvr",
-      "prospectUploadedAt": "2026-11-13T12:50:13.516Z"
+      "prospectUploadedAt": "2026-11-13T12:50:13.516Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "1f3f262b-c6c3-4c19-909e-6b8cf62f1e30",
+            "editedAt": "2026-12-10T12:13:02.159Z",
+            "fields": [
+              "status",
+              "email",
+              "phone",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwezeifo42hykn4ubvi",
@@ -45669,5 +45683,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:11:06.367Z"
+  "lastUpdated": "2026-12-10T12:13:02.159Z"
 }
