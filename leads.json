@@ -37297,11 +37297,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-10",
-      "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-13",
+      "nextFollowUp": "2026-12-22",
+      "notes": "Personal Birthday delete ",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-11-02",
-      "addedAt": "2026-11-02T13:16:23.732Z"
+      "addedAt": "2026-11-02T13:16:23.732Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "35e4996f-541d-4e33-bdbb-b4bde8252f41",
+            "editedAt": "2026-12-10T11:54:07.418Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvza9bvjubvnp1ngzie",
@@ -45598,5 +45610,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:53:28.209Z"
+  "lastUpdated": "2026-12-10T11:54:07.418Z"
 }
