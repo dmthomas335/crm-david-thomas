@@ -45297,18 +45297,30 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100001093918044",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-07",
-      "nextFollowUp": "2026-12-24",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-12-07",
       "addedAt": "2026-12-07T12:02:43.065Z",
       "prospectSourceId": "prospect-mxd810zy-ab1avg",
-      "prospectUploadedAt": "2026-12-07T12:02:43.065Z"
+      "prospectUploadedAt": "2026-12-07T12:02:43.065Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "21bc21a5-c3d1-4358-9a88-3e9d6df5c576",
+            "editedAt": "2026-12-10T20:20:00.470Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxd81hbwu22eh9msnlv",
@@ -45868,5 +45880,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T19:48:24.883Z"
+  "lastUpdated": "2026-12-10T20:20:00.470Z"
 }
