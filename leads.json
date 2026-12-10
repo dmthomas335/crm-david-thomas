@@ -42801,22 +42801,36 @@
     {
       "id": "mwumxsb4ghuyb2d6yzp",
       "name": "Darren Samways",
-      "email": "",
-      "phone": "",
+      "email": "darrensamways@outlook.com",
+      "phone": "447550077098",
       "social": "https://facebook.com/profile.php?id=100004358619163",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-24",
       "nextFollowUp": "2026-12-10",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-24",
+      "notes": "Personal Birthday 564757 Simon Roberts ",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-11-24",
       "addedAt": "2026-11-24T11:52:01.893Z",
       "prospectSourceId": "prospect-mwumxbb8-5h9q6f",
-      "prospectUploadedAt": "2026-11-24T11:52:01.893Z"
+      "prospectUploadedAt": "2026-11-24T11:52:01.893Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "f4ededff-0520-4c18-b071-4b8c6b40efd7",
+            "editedAt": "2026-12-10T12:15:53.680Z",
+            "fields": [
+              "status",
+              "email",
+              "phone",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwumxsb4qo9palihwh8",
@@ -45751,5 +45765,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:14:26.014Z"
+  "lastUpdated": "2026-12-10T12:15:53.680Z"
 }
