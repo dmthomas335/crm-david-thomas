@@ -36029,16 +36029,28 @@
       "phone": "",
       "social": "https://www.facebook.com/augustinmcfuerlee.makwangudze",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-10",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-10-23",
-      "addedAt": "2026-10-23T10:02:31.731Z"
+      "addedAt": "2026-10-23T10:02:31.731Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "8b0be667-c64e-4915-bb60-db1395d23d21",
+            "editedAt": "2026-12-10T11:51:46.696Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvksxefo6vu1kkks9ru",
@@ -45538,5 +45550,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:51:40.744Z"
+  "lastUpdated": "2026-12-10T11:51:46.696Z"
 }
