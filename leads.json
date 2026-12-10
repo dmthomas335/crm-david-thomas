@@ -45414,7 +45414,30 @@
       "addedAt": "2026-12-08T11:19:14.083Z",
       "prospectSourceId": "prospect-mxelwuxo-s7kht7",
       "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
+    },
+    {
+      "id": "muse-mxha9mmf-5mweja",
+      "name": "Rory Hall",
+      "email": "roryhall1088@gmail.com",
+      "phone": "",
+      "social": "https://www.facebook.com/rory.hall.54",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-10",
+      "nextFollowUp": "2026-12-17",
+      "notes": "Email sent webinar",
+      "lastModified": "2026-12-10",
+      "dateAdded": "2026-12-10",
+      "addedAt": "2026-12-10T08:16:37.575Z",
+      "muse": {
+        "createdAt": "2026-12-10T08:16:37.575Z",
+        "idempotencyKey": "587c6c94-eead-4193-842c-580c0e808e73",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-10T07:50:40.672Z"
+  "lastUpdated": "2026-12-10T08:16:38.002Z"
 }
