@@ -36147,16 +36147,28 @@
       "phone": "",
       "social": "https://www.facebook.com/tom.maher.543",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-26",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-10-26",
-      "addedAt": "2026-10-26T12:07:40.454Z"
+      "addedAt": "2026-10-26T12:07:40.454Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "37c2acfc-d7bf-42a0-9ed4-468cf3bb0081",
+            "editedAt": "2026-12-10T11:54:13.244Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvp7q9wm9kdo682a4s",
@@ -45610,5 +45622,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:54:07.418Z"
+  "lastUpdated": "2026-12-10T11:54:13.244Z"
 }
