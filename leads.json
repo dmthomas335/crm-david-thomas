@@ -10315,12 +10315,23 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-10-16",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal Joined as 2WT / 511116 Joseph ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-06-15",
       "addedAt": "2026-06-15T11:13:06.949Z",
-      "customerSince": "2026-08-04"
+      "customerSince": "2026-08-04",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "1cc5dd3b-ef4d-48a6-9de8-2c62b441e6e6",
+            "editedAt": "2026-12-10T11:47:01.185Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mqf47dx1vjx4d4ckv8o",
@@ -45454,5 +45465,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T08:25:45.946Z"
+  "lastUpdated": "2026-12-10T11:47:01.185Z"
 }
