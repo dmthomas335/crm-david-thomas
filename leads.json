@@ -34354,16 +34354,28 @@
       "phone": "",
       "social": "https://www.facebook.com/jamie.leece.7",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-10",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:34:56.858Z"
+      "addedAt": "2026-10-15T09:34:56.858Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "a1e1b1a9-589a-4fdc-adbd-e0b332f95d2e",
+            "editedAt": "2026-12-10T11:51:40.744Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9cfcu805uyf6xpwgc",
@@ -45526,5 +45538,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:50:56.138Z"
+  "lastUpdated": "2026-12-10T11:51:40.744Z"
 }
