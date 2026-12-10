@@ -39269,16 +39269,28 @@
       "phone": "",
       "social": "https://facebook.com/tyla.rattray.2025",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-10",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-11-10",
-      "addedAt": "2026-11-10T09:48:49.793Z"
+      "addedAt": "2026-11-10T09:48:49.793Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "13be8ef2-f424-490c-936f-a7cfd3e89949",
+            "editedAt": "2026-12-10T12:10:44.310Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwaido5670n1pkm1vpv",
@@ -45641,5 +45653,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:10:37.345Z"
+  "lastUpdated": "2026-12-10T12:10:44.310Z"
 }
