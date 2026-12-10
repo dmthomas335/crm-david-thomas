@@ -38390,16 +38390,28 @@
       "phone": "",
       "social": "https://www.facebook.com/woeiseng",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-10",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-11-05",
-      "addedAt": "2026-11-05T12:21:08.739Z"
+      "addedAt": "2026-11-05T12:21:08.739Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "f0fc51cf-a45d-461b-82ef-9b3e38ff4c99",
+            "editedAt": "2026-12-10T11:53:28.209Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mw3ilrdsqmhhf2982jg",
@@ -45586,5 +45598,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:53:22.429Z"
+  "lastUpdated": "2026-12-10T11:53:28.209Z"
 }
