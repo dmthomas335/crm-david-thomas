@@ -40388,7 +40388,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": "2027-01-05",
       "notes": "Personal Birthday 510038 Toni Hull ",
       "lastModified": "2026-12-10",
       "dateAdded": "2026-11-13",
@@ -40405,6 +40405,13 @@
               "email",
               "phone",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "7dbb6103-dca2-472f-9d2c-1f47ab3393d2",
+            "editedAt": "2026-12-10T12:16:30.455Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -45765,5 +45772,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T12:15:53.680Z"
+  "lastUpdated": "2026-12-10T12:16:30.455Z"
 }
