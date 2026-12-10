@@ -36761,16 +36761,28 @@
       "phone": "",
       "social": "https://www.facebook.com/profile.php?id=100068960433932",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-29",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-12",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-10-29",
-      "addedAt": "2026-10-29T11:33:16.797Z"
+      "addedAt": "2026-10-29T11:33:16.797Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "62bb1ca9-90ca-4ce4-94fa-80c0c27405e5",
+            "editedAt": "2026-12-10T11:52:26.616Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvtgtasl1lfykajf27b",
@@ -45562,5 +45574,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:52:20.489Z"
+  "lastUpdated": "2026-12-10T11:52:26.616Z"
 }
