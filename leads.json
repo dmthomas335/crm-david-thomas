@@ -8466,9 +8466,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal joined as 2WT Soriano 681604 Always check his Discord status. ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-06-10",
       "addedAt": "2026-06-10T07:54:32.694Z",
       "customerSince": "2026-09-21",
@@ -8498,6 +8498,13 @@
           {
             "idempotencyKey": "647e6ca8-3342-417e-b4c6-2e0dea1f8449",
             "editedAt": "2026-11-21T11:09:02.798Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a29b86d0-610f-4b52-9f97-1ec1dfef297b",
+            "editedAt": "2026-12-10T11:48:51.891Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -45473,5 +45480,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:48:02.025Z"
+  "lastUpdated": "2026-12-10T11:48:51.891Z"
 }
