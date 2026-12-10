@@ -36986,16 +36986,28 @@
       "phone": "",
       "social": "https://www.facebook.com/jamie.bounty.71",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-10",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-10",
+      "lastModified": "2026-12-10",
       "dateAdded": "2026-10-30",
-      "addedAt": "2026-10-30T11:35:31.340Z"
+      "addedAt": "2026-10-30T11:35:31.340Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "a0d1564f-4e76-4be0-b7fa-2518d19c105d",
+            "editedAt": "2026-12-10T11:52:20.489Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvuwc20fj8we58g0hci",
@@ -45550,5 +45562,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T11:51:46.696Z"
+  "lastUpdated": "2026-12-10T11:52:20.489Z"
 }
