@@ -8913,9 +8913,9 @@
       "temperature": "Warm",
       "lastAction": "Closed",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2026-12-11",
       "notes": "Personal Jeff casmer 758133 ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-06-11",
       "addedAt": "2026-06-11T08:05:50.655Z",
       "customerSince": "2026-11-09",
@@ -8924,6 +8924,13 @@
           {
             "idempotencyKey": "4e6c974f-6e9c-4e61-9c6f-37b71cee49f3",
             "editedAt": "2026-11-24T08:02:05.015Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "4b058bbb-05b0-4c40-b410-aa7ab9739c41",
+            "editedAt": "2026-12-11T08:05:19.623Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -45880,5 +45887,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-10T20:20:00.470Z"
+  "lastUpdated": "2026-12-11T08:05:19.623Z"
 }
