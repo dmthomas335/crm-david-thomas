@@ -37505,16 +37505,28 @@
       "phone": "",
       "social": "https://www.facebook.com/abdirahman.mohamed.75",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-11-02",
-      "addedAt": "2026-11-02T13:14:59.083Z"
+      "addedAt": "2026-11-02T13:14:59.083Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ad15d1d9-798f-4c9e-a934-3911b038d0a2",
+            "editedAt": "2026-12-11T11:26:06.850Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvza8bv1a1xe19epa1e",
@@ -46058,5 +46070,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:25:44.934Z"
+  "lastUpdated": "2026-12-11T11:26:06.850Z"
 }
