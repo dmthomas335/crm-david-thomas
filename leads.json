@@ -37583,16 +37583,28 @@
       "phone": "",
       "social": "https://www.facebook.com/veselin.pavlov2",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-11-02",
-      "addedAt": "2026-11-02T13:16:50.143Z"
+      "addedAt": "2026-11-02T13:16:50.143Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "a4176285-4bfa-4052-871e-b610bc3431b3",
+            "editedAt": "2026-12-11T11:26:10.811Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvzaa3apyyl7qou052",
@@ -46070,5 +46082,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:26:06.850Z"
+  "lastUpdated": "2026-12-11T11:26:10.811Z"
 }
