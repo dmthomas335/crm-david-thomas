@@ -9240,9 +9240,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal 2WT 520349 Brucey",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-06-11",
       "addedAt": "2026-06-11T13:33:11.113Z",
       "customerSince": "2026-07-08",
@@ -9251,6 +9251,13 @@
           {
             "idempotencyKey": "538b951a-8173-472b-a630-433805b88887",
             "editedAt": "2026-11-21T11:09:08.042Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "d10d03cb-6402-486c-ae2f-7f34c557a5e3",
+            "editedAt": "2026-12-11T11:46:54.387Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -46283,5 +46290,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:43:50.796Z"
+  "lastUpdated": "2026-12-11T11:46:54.387Z"
 }
