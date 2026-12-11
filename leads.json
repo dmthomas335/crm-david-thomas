@@ -4926,9 +4926,9 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-10-12",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2027-01-19",
       "notes": "personal sent webinar ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-05-29",
       "addedAt": "2026-05-29T13:28:38.353Z",
       "muse": {
@@ -4960,6 +4960,13 @@
           {
             "idempotencyKey": "ccb72dc8-1290-42c1-8689-6e0d350aea7b",
             "editedAt": "2026-12-07T23:27:55.152Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a42b64b5-cb7b-477c-b800-26752aa056f8",
+            "editedAt": "2026-12-11T11:41:55.304Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -46269,5 +46276,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:41:33.051Z"
+  "lastUpdated": "2026-12-11T11:41:55.304Z"
 }
