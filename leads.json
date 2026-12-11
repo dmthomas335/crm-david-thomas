@@ -36493,14 +36493,14 @@
       "phone": "",
       "social": "https://www.facebook.com/apostlestephenclarke",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-09",
-      "nextFollowUp": "2026-12-24",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete ",
-      "lastModified": "2026-12-09",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-27",
       "addedAt": "2026-10-27T11:26:39.967Z",
       "muse": {
@@ -36510,6 +36510,14 @@
             "editedAt": "2026-12-09T09:49:30.645Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ef769834-f7ed-4ac3-9434-7dbdb8875673",
+            "editedAt": "2026-12-11T08:37:55.992Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -45887,5 +45895,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T08:05:19.623Z"
+  "lastUpdated": "2026-12-11T08:37:55.992Z"
 }
