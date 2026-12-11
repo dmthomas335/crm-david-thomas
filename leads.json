@@ -25653,11 +25653,22 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-01",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2027-02-01",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-10-22",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-09-01",
-      "addedAt": "2026-09-01T11:47:19.376Z"
+      "addedAt": "2026-09-01T11:47:19.376Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "25d958c4-4a2c-4f84-8f34-dd87accf1620",
+            "editedAt": "2026-12-11T11:13:37.382Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtjzy2nj0gow6f80a67w",
@@ -45921,5 +45932,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:06:53.333Z"
+  "lastUpdated": "2026-12-11T11:13:37.383Z"
 }
