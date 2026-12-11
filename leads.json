@@ -37283,16 +37283,28 @@
       "phone": "",
       "social": "https://www.facebook.com/nick.w.allen.9",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-30",
-      "addedAt": "2026-10-30T11:36:25.403Z"
+      "addedAt": "2026-10-30T11:36:25.403Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "7d652616-6d74-4fd7-bc8c-3ef02d215a94",
+            "editedAt": "2026-12-11T11:25:44.934Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvuwd2vbhnxn5hbn4n5",
@@ -46046,5 +46058,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:25:40.871Z"
+  "lastUpdated": "2026-12-11T11:25:44.934Z"
 }
