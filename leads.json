@@ -44037,9 +44037,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2027-01-12",
       "notes": "Personal 703934 Miguel Loza ",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-11-27",
       "addedAt": "2026-11-27T12:31:34.203Z",
       "muse": {
@@ -44066,6 +44066,13 @@
           {
             "idempotencyKey": "93549cb0-fa38-4a65-852d-1ed601fab073",
             "editedAt": "2026-12-04T09:51:47.696Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "541ca59d-3c78-47e9-a3f6-4fb69147117d",
+            "editedAt": "2026-12-11T11:46:58.194Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -46290,5 +46297,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:46:54.387Z"
+  "lastUpdated": "2026-12-11T11:46:58.194Z"
 }
