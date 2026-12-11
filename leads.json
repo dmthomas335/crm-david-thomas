@@ -36682,10 +36682,21 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2026-12-11",
-      "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-11",
+      "notes": "Personal still trade? ",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-27",
-      "addedAt": "2026-10-27T11:27:20.188Z"
+      "addedAt": "2026-10-27T11:27:20.188Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d2be56ec-4d75-4c7b-a53c-96436fce3575",
+            "editedAt": "2026-12-11T11:27:14.495Z",
+            "fields": [
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvrzb8sr6ripbg5dumh",
@@ -46089,5 +46100,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:27:07.212Z"
+  "lastUpdated": "2026-12-11T11:27:14.495Z"
 }
