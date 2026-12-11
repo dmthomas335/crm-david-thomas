@@ -30854,11 +30854,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-28",
-      "nextFollowUp": "2026-12-11",
-      "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "nextFollowUp": "2026-12-18",
+      "notes": "Personal still trade? delete ",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-09-28",
-      "addedAt": "2026-09-28T11:40:01.600Z"
+      "addedAt": "2026-09-28T11:40:01.600Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c0736a52-279c-4b82-93aa-9a79d0d66c8e",
+            "editedAt": "2026-12-11T11:14:34.845Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mul6eg3b2fpl9cmp9fa",
@@ -45944,5 +45956,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:14:11.604Z"
+  "lastUpdated": "2026-12-11T11:14:34.845Z"
 }
