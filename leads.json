@@ -8652,9 +8652,9 @@
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-07-31",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2027-02-03",
       "notes": "Personal joined as 2WT sent webinar ",
-      "lastModified": "2026-12-06",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-06-10",
       "addedAt": "2026-06-10T11:15:22.044Z",
       "muse": {
@@ -8667,6 +8667,13 @@
               "videoSent",
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "5560d757-5263-4949-992f-5a950be2526e",
+            "editedAt": "2026-12-11T11:43:50.796Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -46276,5 +46283,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:41:55.304Z"
+  "lastUpdated": "2026-12-11T11:43:50.796Z"
 }
