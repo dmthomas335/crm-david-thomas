@@ -9382,9 +9382,9 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 4",
       "lastContact": "2026-10-22",
-      "nextFollowUp": "2026-12-11",
-      "notes": "Personal delete still trade? ",
-      "lastModified": "2026-11-21",
+      "nextFollowUp": "2027-02-22",
+      "notes": "Personal delete still trade? trading still going good ",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-06-12",
       "addedAt": "2026-06-12T10:36:45.805Z",
       "muse": {
@@ -9394,6 +9394,14 @@
             "editedAt": "2026-11-21T11:09:13.737Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "9d92c6d2-ce69-4a91-8055-2a61258d4642",
+            "editedAt": "2026-12-11T11:06:53.333Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -45913,5 +45921,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:06:01.310Z"
+  "lastUpdated": "2026-12-11T11:06:53.333Z"
 }
