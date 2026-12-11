@@ -32734,16 +32734,28 @@
       "phone": "",
       "social": "https://www.facebook.com/eliot.cleversley",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-08",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-16",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-08",
-      "addedAt": "2026-10-08T09:49:04.261Z"
+      "addedAt": "2026-10-08T09:49:04.261Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d52630b9-d06c-4a07-a9e6-05a3b8c91af9",
+            "editedAt": "2026-12-11T11:14:51.255Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "muzcuftprip4u43w0w",
@@ -45956,5 +45968,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:14:34.845Z"
+  "lastUpdated": "2026-12-11T11:14:51.255Z"
 }
