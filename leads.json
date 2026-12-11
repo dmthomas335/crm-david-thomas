@@ -33209,16 +33209,28 @@
       "phone": "",
       "social": "https://www.facebook.com/jaimie.tod.5",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-09",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-10-22",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-09",
-      "addedAt": "2026-10-09T09:26:05.277Z"
+      "addedAt": "2026-10-09T09:26:05.277Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "d938e16e-18b3-47d0-9d7b-42bb7b9c228e",
+            "editedAt": "2026-12-11T11:17:49.572Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv0rgpr5aroedgog84p",
@@ -45987,5 +45999,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:17:04.436Z"
+  "lastUpdated": "2026-12-11T11:17:49.572Z"
 }
