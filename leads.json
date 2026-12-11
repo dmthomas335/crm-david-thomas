@@ -37879,14 +37879,14 @@
       "phone": "",
       "social": "https://www.instagram.com/ghughes207?psln=MTBwMHA4ZjZhZG02Mw==",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "786204 ashley IG cancelled ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-11",
       "customerSince": "2026-11-02",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:34:28.207Z",
@@ -37911,6 +37911,14 @@
             "editedAt": "2026-12-08T07:59:23.229Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6c99d5b9-e52d-440c-adc1-396628bff98f",
+            "editedAt": "2026-12-11T11:47:42.802Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -46297,5 +46305,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:46:58.194Z"
+  "lastUpdated": "2026-12-11T11:47:42.802Z"
 }
