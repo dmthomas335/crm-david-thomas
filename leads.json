@@ -36795,16 +36795,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/195KPwTkh2/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-28",
-      "addedAt": "2026-10-28T10:39:47.716Z"
+      "addedAt": "2026-10-28T10:39:47.716Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "158afb14-9100-4194-98d7-287b4f775e28",
+            "editedAt": "2026-12-11T11:25:05.697Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvrzgz0zde2vpzr6njf",
@@ -46022,5 +46034,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:24:48.738Z"
+  "lastUpdated": "2026-12-11T11:25:05.697Z"
 }
