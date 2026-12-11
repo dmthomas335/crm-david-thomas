@@ -34530,16 +34530,28 @@
       "phone": "",
       "social": "https://www.facebook.com/hussain.vadiwala.7",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-11",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:35:29.984Z"
+      "addedAt": "2026-10-15T09:35:29.984Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c8c52719-1b73-4e37-8c0d-64befdceb590",
+            "editedAt": "2026-12-11T11:17:04.436Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9cgeuvqjvev6zmcge",
@@ -45975,5 +45987,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:16:23.929Z"
+  "lastUpdated": "2026-12-11T11:17:04.436Z"
 }
