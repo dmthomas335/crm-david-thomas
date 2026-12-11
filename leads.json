@@ -44800,9 +44800,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
-      "nextFollowUp": "2026-12-11",
+      "nextFollowUp": "2026-12-18",
       "notes": "Dave Thomas Page ",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-11",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:12:46.147Z",
       "muse": {
@@ -44815,6 +44815,13 @@
             "editedAt": "2026-12-04T12:20:57.665Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "9ddeb9de-accf-4c6f-a488-df980f0e96b1",
+            "editedAt": "2026-12-11T11:49:08.911Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -46305,5 +46312,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-11T11:47:42.802Z"
+  "lastUpdated": "2026-12-11T11:49:08.911Z"
 }
