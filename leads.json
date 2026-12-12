@@ -16344,14 +16344,14 @@
       "phone": "",
       "social": "https://www.facebook.com/greg.muir.327088",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2027-02-16",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-12",
       "dateAdded": "2026-07-17",
       "addedAt": "2026-07-17T11:09:13.424Z",
       "muse": {
@@ -16361,6 +16361,14 @@
             "editedAt": "2026-12-11T11:24:28.711Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b0627c0f-fbbb-4713-8352-b62354deedc8",
+            "editedAt": "2026-12-12T11:13:07.225Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -46649,5 +46657,5 @@
       "prospectUploadedAt": "2026-12-11T11:56:51.197Z"
     }
   ],
-  "lastUpdated": "2026-12-12T10:54:57.505Z"
+  "lastUpdated": "2026-12-12T11:13:07.225Z"
 }
