@@ -37437,7 +37437,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
-      "nextFollowUp": "2026-12-13",
+      "nextFollowUp": "2026-12-17",
       "notes": "Personal 509047 Tommy Lawhorne ",
       "lastModified": "2026-12-12",
       "dateAdded": "2026-10-30",
@@ -37465,6 +37465,13 @@
               "email",
               "phone",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "b68ece5c-4918-463f-ba7c-0af5c6b05ea8",
+            "editedAt": "2026-12-12T10:54:57.505Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -46642,5 +46649,5 @@
       "prospectUploadedAt": "2026-12-11T11:56:51.197Z"
     }
   ],
-  "lastUpdated": "2026-12-12T10:54:28.330Z"
+  "lastUpdated": "2026-12-12T10:54:57.505Z"
 }
