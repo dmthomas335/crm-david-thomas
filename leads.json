@@ -37428,8 +37428,8 @@
     {
       "id": "mvuwenfh9wdv00lfji",
       "name": "David Eisenhofer",
-      "email": "",
-      "phone": "",
+      "email": "david.eisenhofer@gmail.com",
+      "phone": "07976737231",
       "social": "https://www.facebook.com/david.eisenhofer",
       "source": "Facebook",
       "status": "Customer",
@@ -37438,8 +37438,8 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
       "nextFollowUp": "2026-12-13",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-17",
+      "notes": "Personal 509047 Tommy Lawhorne ",
+      "lastModified": "2026-12-12",
       "dateAdded": "2026-10-30",
       "addedAt": "2026-10-30T11:37:59.069Z",
       "muse": {
@@ -37456,6 +37456,15 @@
             "editedAt": "2026-11-17T12:44:24.152Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a765ab03-96ee-4329-9770-308f0187d42a",
+            "editedAt": "2026-12-12T10:54:28.330Z",
+            "fields": [
+              "email",
+              "phone",
+              "notes"
             ]
           }
         ]
@@ -46633,5 +46642,5 @@
       "prospectUploadedAt": "2026-12-11T11:56:51.197Z"
     }
   ],
-  "lastUpdated": "2026-12-11T16:05:22.381Z"
+  "lastUpdated": "2026-12-12T10:54:28.330Z"
 }
