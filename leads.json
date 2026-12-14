@@ -18706,14 +18706,14 @@
       "phone": "",
       "social": "https://www.facebook.com/shoaib.khan.900",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-07-29",
       "addedAt": "2026-07-29T10:58:51.903Z",
       "muse": {
@@ -18729,6 +18729,14 @@
             "idempotencyKey": "e53d1872-7d37-40ec-8fbd-320128a28b76",
             "editedAt": "2026-11-21T11:09:30.243Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7b3d108d-ff50-4a74-b17b-ab7cc17cefd7",
+            "editedAt": "2026-12-14T08:39:55.022Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -46965,5 +46973,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:39:51.047Z"
+  "lastUpdated": "2026-12-14T08:39:55.022Z"
 }
