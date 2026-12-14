@@ -21862,14 +21862,14 @@
       "phone": "",
       "social": "https://www.facebook.com/dc.breezy.37",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-28",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Birthday still trade? Dave sent him the Wed Nov 25 webinar recording on 2026-11-27 (personal Messenger); webinar follow-up scheduled Sun Nov 29. Status changed from Not Interested at Dave's instruction 2026-11-28.",
-      "lastModified": "2026-11-28",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-08-13",
       "addedAt": "2026-08-13T11:59:15.082Z",
       "muse": {
@@ -21881,6 +21881,14 @@
               "status",
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "32940689-e9c8-47f6-8c02-444f96d1846a",
+            "editedAt": "2026-12-14T08:43:56.743Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
             ]
           }
         ]
@@ -47003,5 +47011,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:41:41.327Z"
+  "lastUpdated": "2026-12-14T08:43:56.744Z"
 }
