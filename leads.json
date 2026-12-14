@@ -20348,9 +20348,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-08-06",
-      "nextFollowUp": "2026-12-14",
-      "notes": "MAM 512377 Check Sub cancelled ",
-      "lastModified": "2026-12-09",
+      "nextFollowUp": "2026-12-21",
+      "notes": "MAM 512377 Check Sub cancelled delete cancel",
+      "lastModified": "2026-12-14",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
       "addedAt": "2026-08-06T12:20:33.826Z",
@@ -20359,6 +20359,14 @@
           {
             "idempotencyKey": "aec226c0-7125-408d-ba8c-c2f51fe4a192",
             "editedAt": "2026-12-09T11:19:04.494Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "c9709ff9-9a64-43c7-8c6c-2d65dd822acb",
+            "editedAt": "2026-12-14T08:48:58.156Z",
             "fields": [
               "nextFollowUp",
               "notes"
@@ -47095,5 +47103,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:48:11.486Z"
+  "lastUpdated": "2026-12-14T08:48:58.156Z"
 }
