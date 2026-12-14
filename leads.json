@@ -43808,9 +43808,9 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-27",
-      "nextFollowUp": "2026-12-14",
-      "notes": "Email only: gangu495@gmail.com\n\nMuse follow-up 1 sent 2026-11-27T07:22:00-05:00 with script followup-1. Message: Hi Siva, just following up on the video I sent you on Wednesday. Did you get a chance to watch it? If you would like, I can resend you the direct link to join, just let me know. God bless, David Thomas",
-      "lastModified": "2026-12-04",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Email only: gangu495@gmail.com\n\nMuse follow-up 1 sent 2026-11-27T07:22:00-05:00 with script followup-1. Message: Hi Siva, just following up on the video I sent you on Wednesday. Did you get a chance to watch it? If you would like, I can resend you the direct link to join, just let me know. God bless, David Thomas\n\nMuse follow-up 2 sent 2026-12-14 (email checking on the scanner videos sent Dec 6, no response). delete",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T09:44:39.286Z",
       "muse": {
@@ -43839,6 +43839,14 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "c1165170-c1cc-4818-9911-34b411f6a3ff",
+            "editedAt": "2026-12-14T09:03:19.483Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -47153,5 +47161,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T09:03:08.435Z"
+  "lastUpdated": "2026-12-14T09:03:19.483Z"
 }
