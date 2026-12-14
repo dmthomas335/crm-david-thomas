@@ -15901,9 +15901,9 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-14",
-      "notes": "Personal sent webinar ",
-      "lastModified": "2026-12-07",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal sent webinar delete",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-07-14",
       "addedAt": "2026-07-14T11:02:44.942Z",
       "muse": {
@@ -15937,6 +15937,14 @@
             "idempotencyKey": "8ea9086a-9d31-44b6-8326-3f5519b9bb2e",
             "editedAt": "2026-12-07T11:55:41.886Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a4d70a04-eb21-4500-9093-38140c3ab7b4",
+            "editedAt": "2026-12-14T11:43:41.005Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -47212,5 +47220,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T11:43:11.560Z"
+  "lastUpdated": "2026-12-14T11:43:41.005Z"
 }
