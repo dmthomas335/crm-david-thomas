@@ -38489,14 +38489,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1DvAcP9X9p/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-17",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-11-04",
       "addedAt": "2026-11-04T10:43:57.436Z",
       "muse": {
@@ -38512,6 +38512,14 @@
             "idempotencyKey": "b1f800de-ba47-4015-8bad-9122d5abc3b6",
             "editedAt": "2026-11-17T12:44:36.285Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "4e291360-b6d7-44fa-98ea-207c88d3c0e9",
+            "editedAt": "2026-12-14T08:46:05.667Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47053,5 +47061,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:46:02.236Z"
+  "lastUpdated": "2026-12-14T08:46:05.667Z"
 }
