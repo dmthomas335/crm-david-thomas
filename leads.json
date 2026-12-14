@@ -28225,20 +28225,34 @@
     {
       "id": "mu2lx23ysfmhhmd4ym",
       "name": "Courtney Brown",
-      "email": "",
-      "phone": "",
+      "email": "tapintowealth41@gmail.com",
+      "phone": "17014259759",
       "social": "https://www.facebook.com/courtney.brown.142240",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-09-15",
       "nextFollowUp": "2026-12-14",
-      "notes": "wanted SP alerts Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "notes": "wanted SP alerts Personal still trade? 517001 Casmer",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-09-15",
-      "addedAt": "2026-09-15T11:47:06.862Z"
+      "addedAt": "2026-09-15T11:47:06.862Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "4c7f3fa3-2d66-4cd8-8a61-481d313314e8",
+            "editedAt": "2026-12-14T08:45:43.621Z",
+            "fields": [
+              "status",
+              "email",
+              "phone",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mu40tqmkxfufjtlsm1",
@@ -47031,5 +47045,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:45:32.168Z"
+  "lastUpdated": "2026-12-14T08:45:43.621Z"
 }
