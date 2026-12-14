@@ -31182,16 +31182,28 @@
       "phone": "",
       "social": "https://www.facebook.com/logan.logie.503",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-29",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-16",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-09-29",
-      "addedAt": "2026-09-29T11:05:37.164Z"
+      "addedAt": "2026-09-29T11:05:37.164Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "43e0e738-8847-4ae7-aeff-bb0b6c8cd91e",
+            "editedAt": "2026-12-14T08:44:56.162Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mumkmg3asmwawstsps",
@@ -47011,5 +47023,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:43:56.744Z"
+  "lastUpdated": "2026-12-14T08:44:56.162Z"
 }
