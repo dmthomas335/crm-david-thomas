@@ -28245,7 +28245,7 @@
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-09-15",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": "2027-01-12",
       "notes": "wanted SP alerts Personal still trade? 517001 Casmer",
       "lastModified": "2026-12-14",
       "dateAdded": "2026-09-15",
@@ -28260,6 +28260,13 @@
               "email",
               "phone",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "d98a66e9-f352-4fdf-8c7a-27306849c43e",
+            "editedAt": "2026-12-14T08:48:11.486Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -47088,5 +47095,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:48:08.010Z"
+  "lastUpdated": "2026-12-14T08:48:11.486Z"
 }
