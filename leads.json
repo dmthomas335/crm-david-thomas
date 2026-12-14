@@ -15755,14 +15755,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1EMqdnDEgy/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 4",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "David T Page delete ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-07-14",
       "addedAt": "2026-07-14T07:16:18.304Z",
       "muse": {
@@ -15772,6 +15772,14 @@
             "editedAt": "2026-12-07T11:58:03.296Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "02c8de7a-61f8-4d75-bc31-bf374b494dd5",
+            "editedAt": "2026-12-14T08:39:51.046Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -46957,5 +46965,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:39:11.279Z"
+  "lastUpdated": "2026-12-14T08:39:51.047Z"
 }
