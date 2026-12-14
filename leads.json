@@ -33723,14 +33723,14 @@
       "phone": "",
       "social": "https://www.facebook.com/donny1",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "David T Page delete ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-10-13",
       "addedAt": "2026-10-13T11:05:32.447Z",
       "muse": {
@@ -33747,6 +33747,14 @@
             "editedAt": "2026-12-07T11:57:09.777Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "d1d45131-22b0-4247-81e0-8772a4cc3a28",
+            "editedAt": "2026-12-14T08:41:41.327Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -46995,5 +47003,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:41:27.419Z"
+  "lastUpdated": "2026-12-14T08:41:41.327Z"
 }
