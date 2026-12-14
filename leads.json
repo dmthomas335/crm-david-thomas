@@ -17141,11 +17141,22 @@
       "temperature": "Cold",
       "lastAction": "Follow-up 4",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": "2027-01-25",
       "notes": "David T Page",
-      "lastModified": "2026-11-13",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-07-21",
-      "addedAt": "2026-07-21T12:21:08.148Z"
+      "addedAt": "2026-07-21T12:21:08.148Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9d3ce6a0-b0f4-478d-95d7-430a3ec7be17",
+            "editedAt": "2026-12-14T09:03:08.435Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mrvr7bxjas08govksk5",
@@ -47142,5 +47153,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:58:21.349Z"
+  "lastUpdated": "2026-12-14T09:03:08.435Z"
 }
