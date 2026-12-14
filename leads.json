@@ -38036,14 +38036,14 @@
       "phone": "",
       "social": "https://www.facebook.com/carlosdish",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-17",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-11-03",
       "addedAt": "2026-11-03T12:42:05.157Z",
       "muse": {
@@ -38059,6 +38059,14 @@
             "idempotencyKey": "8efbb2cb-19a7-47a3-b14b-980acf3b22cb",
             "editedAt": "2026-11-17T12:44:29.925Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "35fd3edf-248c-44ff-a223-2bc4a5ae200e",
+            "editedAt": "2026-12-14T08:45:32.168Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47023,5 +47031,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:44:56.162Z"
+  "lastUpdated": "2026-12-14T08:45:32.168Z"
 }
