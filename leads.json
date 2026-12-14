@@ -7444,12 +7444,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": "2027-01-22",
       "notes": "Personal 753475 Casmer cancelled ",
-      "lastModified": "2026-11-13",
+      "lastModified": "2026-12-14",
       "customerSince": "2026-06-06",
       "dateAdded": "2026-06-06",
-      "addedAt": "2026-06-06T09:32:07.864Z"
+      "addedAt": "2026-06-06T09:32:07.864Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b96279a2-2c3e-46a4-b872-003028683bfa",
+            "editedAt": "2026-12-14T08:48:08.009Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq25xo3ln2xjb98ol6f",
@@ -47077,5 +47088,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:46:40.042Z"
+  "lastUpdated": "2026-12-14T08:48:08.010Z"
 }
