@@ -39416,14 +39416,14 @@
       "phone": "",
       "social": "https://facebook.com/DevonStearns74",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-17",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-11-10",
       "addedAt": "2026-11-10T09:06:23.442Z",
       "muse": {
@@ -39439,6 +39439,14 @@
             "idempotencyKey": "5b369288-5fee-4a98-9fa7-2505103ef561",
             "editedAt": "2026-11-17T12:44:48.057Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "5c110c34-0de0-4f45-827a-319b177fd71a",
+            "editedAt": "2026-12-14T08:46:40.042Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47069,5 +47077,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:46:20.810Z"
+  "lastUpdated": "2026-12-14T08:46:40.042Z"
 }
