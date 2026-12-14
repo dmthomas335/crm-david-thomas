@@ -20693,9 +20693,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-14",
+      "nextFollowUp": "2027-01-20",
       "notes": "Personal 519855 Miguel Loza Cancelled delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-14",
       "dateAdded": "2026-08-07",
       "addedAt": "2026-08-07T12:40:08.734Z",
       "muse": {
@@ -20703,6 +20703,13 @@
           {
             "idempotencyKey": "cd70f035-4249-416d-bf92-20e57275bb70",
             "editedAt": "2026-11-21T11:09:35.562Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "5d975786-999f-42f2-ac1a-73ca0e581b2c",
+            "editedAt": "2026-12-14T08:40:22.752Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -46973,5 +46980,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-14T08:39:55.022Z"
+  "lastUpdated": "2026-12-14T08:40:22.752Z"
 }
