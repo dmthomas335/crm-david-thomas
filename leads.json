@@ -40808,12 +40808,12 @@
       "phone": "",
       "social": "https://facebook.com/andre.million.503",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-12",
-      "nextFollowUp": "2027-02-02",
+      "nextFollowUp": null,
       "notes": "Personal still trade?",
       "lastModified": "2026-12-15",
       "dateAdded": "2026-11-12",
@@ -40827,6 +40827,14 @@
             "editedAt": "2026-12-15T12:18:59.418Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "89e80b7b-a9b9-42f5-b768-7f7b2727ff07",
+            "editedAt": "2026-12-15T12:21:59.493Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47905,5 +47913,5 @@
       "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:20:22.364Z"
+  "lastUpdated": "2026-12-15T12:21:59.493Z"
 }
