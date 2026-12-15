@@ -6628,8 +6628,8 @@
       "lastAction": "Nurture",
       "lastContact": "2026-06-30",
       "nextFollowUp": "2026-12-21",
-      "notes": "personal still trade? delete",
-      "lastModified": "2026-12-14",
+      "notes": "personal still trade? delete sent webinar",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-06-03",
       "addedAt": "2026-06-03T11:04:38.538Z",
       "muse": {
@@ -6640,6 +6640,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "bb4e345e-d3d3-4b83-8d13-d52ad2ec942c",
+            "editedAt": "2026-12-15T11:52:00.249Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -47456,5 +47463,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:31:57.539Z"
+  "lastUpdated": "2026-12-15T11:52:00.250Z"
 }
