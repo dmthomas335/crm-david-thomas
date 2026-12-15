@@ -9203,14 +9203,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1Ftma5W6o3/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 4",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-06-11",
       "addedAt": "2026-06-11T10:49:20.189Z",
       "muse": {
@@ -9227,6 +9227,14 @@
             "editedAt": "2026-12-01T12:44:18.401Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b12616d1-f557-4992-b584-8cf6ec032950",
+            "editedAt": "2026-12-15T09:08:07.094Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47360,5 +47368,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T08:01:32.671Z"
+  "lastUpdated": "2026-12-15T09:08:07.095Z"
 }
