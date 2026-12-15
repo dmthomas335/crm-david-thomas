@@ -10990,7 +10990,7 @@
       "temperature": "Warm",
       "lastAction": "Follow-up 6+",
       "lastContact": "2026-09-02",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": "2027-01-14",
       "notes": "Personal sent webinar",
       "lastModified": "2026-12-15",
       "dateAdded": "2026-06-18",
@@ -11020,6 +11020,13 @@
             "editedAt": "2026-12-15T09:08:10.965Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "f449f912-f147-4ea8-b1f4-a5b7a029fbe8",
+            "editedAt": "2026-12-15T12:51:05.488Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -47993,5 +48000,5 @@
       "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:25:50.108Z"
+  "lastUpdated": "2026-12-15T12:51:05.488Z"
 }
