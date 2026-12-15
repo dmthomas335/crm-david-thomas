@@ -34808,16 +34808,28 @@
       "phone": "",
       "social": "https://www.facebook.com/kelly.colling.71",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-06",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-10-15",
-      "addedAt": "2026-10-15T09:34:11.705Z"
+      "addedAt": "2026-10-15T09:34:11.705Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "406f6445-bd3a-45d1-92c5-745d6dcc4e24",
+            "editedAt": "2026-12-15T09:31:49.768Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mv9ce7ehenq2n1fyswt",
@@ -47422,5 +47434,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:16:49.498Z"
+  "lastUpdated": "2026-12-15T09:31:49.768Z"
 }
