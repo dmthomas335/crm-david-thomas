@@ -10952,8 +10952,8 @@
       "lastAction": "Follow-up 6+",
       "lastContact": "2026-09-02",
       "nextFollowUp": "2026-12-15",
-      "notes": "Personal delete sent webinar",
-      "lastModified": "2026-12-08",
+      "notes": "Personal sent webinar",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-06-18",
       "addedAt": "2026-06-18T07:13:31.409Z",
       "muse": {
@@ -10974,6 +10974,13 @@
               "videoSent",
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ccb48cbc-e69d-4a79-bc34-82fc76ecf73f",
+            "editedAt": "2026-12-15T09:08:10.965Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -47368,5 +47375,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:08:07.095Z"
+  "lastUpdated": "2026-12-15T09:08:10.965Z"
 }
