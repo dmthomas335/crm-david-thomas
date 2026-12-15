@@ -124,12 +124,23 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-08-06",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": "2027-01-14",
       "notes": "personal 752803 Casmer check sub\n\n",
-      "lastModified": "2026-10-07",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-05-18",
       "videoSent": false,
-      "customerSince": "2026-06-02"
+      "customerSince": "2026-06-02",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "45baedd8-0fc5-44cc-b53d-42efef5c4450",
+            "editedAt": "2026-12-15T09:16:21.479Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpbfkibrbzeil9273j",
@@ -47390,5 +47401,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:09:03.382Z"
+  "lastUpdated": "2026-12-15T09:16:21.479Z"
 }
