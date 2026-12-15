@@ -38494,14 +38494,14 @@
       "phone": "",
       "social": "https://www.facebook.com/dennis.blanchard.35",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-11-03",
       "addedAt": "2026-11-03T12:45:27.350Z",
       "muse": {
@@ -38511,6 +38511,14 @@
             "editedAt": "2026-12-07T11:53:41.802Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "988c8ddd-4bb7-4c75-9182-37bdb9d9b157",
+            "editedAt": "2026-12-15T09:09:03.382Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -47382,5 +47390,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:08:55.760Z"
+  "lastUpdated": "2026-12-15T09:09:03.382Z"
 }
