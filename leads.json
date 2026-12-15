@@ -27386,16 +27386,28 @@
       "phone": "",
       "social": "https://www.facebook.com/ed.glinecki",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-10",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": null,
       "notes": "Personal ",
-      "lastModified": "2026-09-25",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-09-10",
-      "addedAt": "2026-09-10T11:18:53.504Z"
+      "addedAt": "2026-09-10T11:18:53.504Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "00d26b90-316b-4690-8157-922e0a216fcc",
+            "editedAt": "2026-12-15T12:23:53.236Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtvfpxe8l9xi4f5v07",
@@ -47951,5 +47963,5 @@
       "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:23:49.653Z"
+  "lastUpdated": "2026-12-15T12:23:53.236Z"
 }
