@@ -45168,18 +45168,31 @@
       "phone": "",
       "social": "https://facebook.com/miren.shah.5",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
-      "nextFollowUp": "2026-12-15",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-01",
+      "nextFollowUp": "2027-01-25",
+      "notes": "Personal",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:11:28.763Z",
       "prospectSourceId": "prospect-mx4f4i6q-mpnt22",
-      "prospectUploadedAt": "2026-12-01T08:11:28.763Z"
+      "prospectUploadedAt": "2026-12-01T08:11:28.763Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "3819fb5d-7bd7-4e60-83dc-a328e300cfd3",
+            "editedAt": "2026-12-15T12:19:31.922Z",
+            "fields": [
+              "status",
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx4f4vuhiv1pa9dhyfw",
@@ -47885,5 +47898,5 @@
       "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
     }
   ],
-  "lastUpdated": "2026-12-15T12:19:28.079Z"
+  "lastUpdated": "2026-12-15T12:19:31.922Z"
 }
