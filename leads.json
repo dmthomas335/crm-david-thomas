@@ -5752,9 +5752,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-15",
+      "nextFollowUp": "2027-01-04",
       "notes": "Discord 700729 ",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-15",
       "dateAdded": "2026-05-31",
       "addedAt": "2026-05-31T11:38:41.947Z",
       "customerSince": "2026-11-05",
@@ -5785,6 +5785,13 @@
           {
             "idempotencyKey": "4d937a4e-c243-42a5-8c11-b0e02636dae1",
             "editedAt": "2026-12-01T12:52:03.161Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6f2b3008-f2f5-430f-8b95-36b58f9891b9",
+            "editedAt": "2026-12-15T09:16:25.896Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -47401,5 +47408,5 @@
       "prospectUploadedAt": "2026-12-14T08:39:11.279Z"
     }
   ],
-  "lastUpdated": "2026-12-15T09:16:21.479Z"
+  "lastUpdated": "2026-12-15T09:16:25.897Z"
 }
