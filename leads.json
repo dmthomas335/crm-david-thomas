@@ -39189,14 +39189,14 @@
       "phone": "",
       "social": "https://www.facebook.com/PatriotShieldApparel",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade?",
-      "lastModified": "2026-11-20",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-11-05",
       "addedAt": "2026-11-05T12:20:09.990Z",
       "muse": {
@@ -39206,6 +39206,14 @@
             "editedAt": "2026-11-20T09:49:22.055Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "e92aa2a7-ae14-47df-9164-273c2fec6c49",
+            "editedAt": "2026-12-16T08:39:47.152Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48102,5 +48110,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:39:42.852Z"
+  "lastUpdated": "2026-12-16T08:39:47.152Z"
 }
