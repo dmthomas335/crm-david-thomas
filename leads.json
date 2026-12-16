@@ -5811,9 +5811,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": "2027-01-11",
       "notes": "personal Linda Estelle 526531 ",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-16",
       "customerSince": "2026-05-31",
       "dateAdded": "2026-05-31",
       "addedAt": "2026-05-31T11:40:50.869Z",
@@ -5822,6 +5822,13 @@
           {
             "idempotencyKey": "df66b04c-b624-4a2a-a86a-449bdd44bbbd",
             "editedAt": "2026-11-18T13:24:11.490Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7e4cef4d-7b38-4bfe-bd5d-49b1b50ee57f",
+            "editedAt": "2026-12-16T11:20:45.501Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -48136,5 +48143,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T09:47:35.526Z"
+  "lastUpdated": "2026-12-16T11:20:45.501Z"
 }
