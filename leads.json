@@ -42521,12 +42521,12 @@
       "phone": "",
       "social": "https://facebook.com/melissa.testino",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-17",
-      "nextFollowUp": "2027-02-08",
+      "nextFollowUp": null,
       "notes": "Personal",
       "lastModified": "2026-12-16",
       "dateAdded": "2026-11-17",
@@ -42540,6 +42540,14 @@
             "editedAt": "2026-12-16T11:36:44.760Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "545118c6-8c11-4c70-82a4-1c5a0ce5f733",
+            "editedAt": "2026-12-16T13:33:41.739Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48634,5 +48642,5 @@
       "prospectUploadedAt": "2026-12-16T12:47:32.545Z"
     }
   ],
-  "lastUpdated": "2026-12-16T12:47:32.545Z"
+  "lastUpdated": "2026-12-16T13:33:41.744Z"
 }
