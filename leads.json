@@ -6822,12 +6822,23 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": "2027-01-22",
       "notes": "Personal joined as 2WT 518664 Simon R ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-06-04",
       "addedAt": "2026-06-04T09:07:08.905Z",
-      "customerSince": "2026-09-30"
+      "customerSince": "2026-09-30",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0eb33ae6-3369-4e08-ac10-e9909e5c83b7",
+            "editedAt": "2026-12-16T11:26:17.977Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpz9w8bqdcys8jq9ald",
@@ -48150,5 +48161,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T11:21:38.639Z"
+  "lastUpdated": "2026-12-16T11:26:17.977Z"
 }
