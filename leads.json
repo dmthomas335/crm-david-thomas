@@ -17724,14 +17724,14 @@
       "phone": "",
       "social": "https://www.facebook.com/shawn.skinner.16",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-04",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-07-24",
       "addedAt": "2026-07-24T11:09:23.744Z",
       "muse": {
@@ -17741,6 +17741,14 @@
             "editedAt": "2026-12-02T10:59:06.422Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b5db52d5-1896-45a9-a04e-4d00e9b9d78e",
+            "editedAt": "2026-12-16T08:34:45.269Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48023,5 +48031,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:17:18.544Z"
+  "lastUpdated": "2026-12-16T08:34:45.269Z"
 }
