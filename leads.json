@@ -35261,11 +35261,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-16",
-      "nextFollowUp": "2026-12-16",
-      "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-04",
+      "nextFollowUp": "2027-01-06",
+      "notes": "Personal Birthday delete",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-16",
-      "addedAt": "2026-10-16T09:53:15.212Z"
+      "addedAt": "2026-10-16T09:53:15.212Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c50706f0-6139-4bb3-9112-0c4731121af1",
+            "editedAt": "2026-12-16T11:28:48.790Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvasil05nimemtm1tps",
@@ -48180,5 +48192,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T11:28:44.390Z"
+  "lastUpdated": "2026-12-16T11:28:48.790Z"
 }
