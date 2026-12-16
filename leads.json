@@ -47998,7 +47998,30 @@
       "addedAt": "2026-12-15T12:11:20.436Z",
       "prospectSourceId": "prospect-mxonuth9-5zpvtz",
       "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
+    },
+    {
+      "id": "muse-mxpuxlvx-f8kq4l",
+      "name": "Troy Bell",
+      "email": "troyb100x@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "Discord",
+      "status": "Customer",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": "2026-12-18",
+      "notes": "Personal 735969 Jeffrey Casmer 507486",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T08:17:18.092Z",
+      "muse": {
+        "createdAt": "2026-12-16T08:17:18.092Z",
+        "idempotencyKey": "54618f8c-66cb-4c50-96ec-4e9c1c0846f0",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-15T12:51:05.488Z"
+  "lastUpdated": "2026-12-16T08:17:18.544Z"
 }
