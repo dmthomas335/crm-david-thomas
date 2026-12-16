@@ -33041,14 +33041,14 @@
       "phone": "",
       "social": "https://www.facebook.com/profile.php?id=100009852258768",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-07",
       "addedAt": "2026-10-07T11:35:43.066Z",
       "muse": {
@@ -33058,6 +33058,14 @@
             "editedAt": "2026-12-03T13:10:11.530Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "853c4a98-7c20-44b1-b37f-b7b878000abf",
+            "editedAt": "2026-12-16T08:37:30.932Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48054,5 +48062,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:37:17.998Z"
+  "lastUpdated": "2026-12-16T08:37:30.932Z"
 }
