@@ -48640,7 +48640,30 @@
       "addedAt": "2026-12-16T12:47:32.545Z",
       "prospectSourceId": "prospect-mxq4l8qz-e5ww5w",
       "prospectUploadedAt": "2026-12-16T12:47:32.545Z"
+    },
+    {
+      "id": "muse-mxqd08mx-uqw4kk",
+      "name": "Carl Morton",
+      "email": "Carlmorton01@hotmail.co.uk",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-16",
+      "nextFollowUp": "2026-12-21",
+      "notes": "Dave T Page webinar link sent Dec 16, 2026; replied TRADING to Test 3 campaign",
+      "lastModified": "2026-12-16",
+      "dateAdded": "2026-12-16",
+      "addedAt": "2026-12-16T16:43:13.953Z",
+      "muse": {
+        "createdAt": "2026-12-16T16:43:13.953Z",
+        "idempotencyKey": "a742dd41-4c1f-4107-96f0-322c7b704dd1",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-16T13:33:41.744Z"
+  "lastUpdated": "2026-12-16T16:43:14.461Z"
 }
