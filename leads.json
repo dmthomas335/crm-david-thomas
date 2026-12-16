@@ -28974,14 +28974,14 @@
       "phone": "",
       "social": "https://www.facebook.com/dave.gallagher.754",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-09-17",
       "addedAt": "2026-09-17T11:13:09.890Z",
       "muse": {
@@ -28990,6 +28990,14 @@
             "idempotencyKey": "d760c886-40b4-4fad-b12a-ea98f7889b54",
             "editedAt": "2026-11-21T11:09:56.794Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "988f5e51-5bea-43d3-b831-73fac960c088",
+            "editedAt": "2026-12-16T08:39:05.921Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48070,5 +48078,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:37:49.138Z"
+  "lastUpdated": "2026-12-16T08:39:05.921Z"
 }
