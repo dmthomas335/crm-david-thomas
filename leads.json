@@ -30728,14 +30728,14 @@
       "phone": "",
       "social": "https://www.facebook.com/scott.twait",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-09-24",
       "addedAt": "2026-09-24T11:40:16.868Z",
       "muse": {
@@ -30744,6 +30744,14 @@
             "idempotencyKey": "896d59cd-5e99-471a-aa8a-20f1c4dac53a",
             "editedAt": "2026-11-21T11:10:08.367Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b93f7e10-a30a-49cd-a818-e455e4a6a607",
+            "editedAt": "2026-12-16T08:37:17.997Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48046,5 +48054,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:36:36.019Z"
+  "lastUpdated": "2026-12-16T08:37:17.998Z"
 }
