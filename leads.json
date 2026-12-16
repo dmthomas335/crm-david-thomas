@@ -34913,14 +34913,14 @@
       "phone": "",
       "social": "https://www.facebook.com/travis.dunn.317159",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday delete ",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-15",
       "addedAt": "2026-10-15T09:33:40.450Z",
       "muse": {
@@ -34930,6 +34930,14 @@
             "editedAt": "2026-12-01T12:45:26.485Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "68aa1216-93a1-4ad2-8cc1-a2ef0a987273",
+            "editedAt": "2026-12-16T08:37:49.138Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48062,5 +48070,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:37:30.932Z"
+  "lastUpdated": "2026-12-16T08:37:49.138Z"
 }
