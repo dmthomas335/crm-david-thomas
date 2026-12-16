@@ -39457,16 +39457,28 @@
       "phone": "",
       "social": "https://facebook.com/bibiana.alexander",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-11-09",
-      "addedAt": "2026-11-09T12:52:31.715Z"
+      "addedAt": "2026-11-09T12:52:31.715Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "6a178135-3b2d-40ba-819b-8d130c28662d",
+            "editedAt": "2026-12-16T08:39:51.374Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mw99hygi5ul7c5k6cf",
@@ -48110,5 +48122,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:39:47.152Z"
+  "lastUpdated": "2026-12-16T08:39:51.374Z"
 }
