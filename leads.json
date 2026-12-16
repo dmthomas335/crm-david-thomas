@@ -37593,16 +37593,28 @@
       "phone": "",
       "social": "https://www.facebook.com/lilaustin.white",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-29",
-      "addedAt": "2026-10-29T11:34:01.714Z"
+      "addedAt": "2026-10-29T11:34:01.714Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "1031260c-bc2b-4007-8d7e-74759a5e48f8",
+            "editedAt": "2026-12-16T08:39:42.852Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvtgu691wsgp1zlruwm",
@@ -48090,5 +48102,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:39:09.928Z"
+  "lastUpdated": "2026-12-16T08:39:42.852Z"
 }
