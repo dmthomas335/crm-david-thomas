@@ -30081,14 +30081,14 @@
       "phone": "",
       "social": "https://www.facebook.com/junior.sosa.75",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-22",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-09-22",
       "addedAt": "2026-09-22T11:31:29.348Z",
       "muse": {
@@ -30098,6 +30098,14 @@
             "editedAt": "2026-12-02T10:36:41.927Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "0370984b-f381-449d-adde-b0377719359d",
+            "editedAt": "2026-12-16T08:35:58.012Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48031,5 +48039,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:34:45.269Z"
+  "lastUpdated": "2026-12-16T08:35:58.012Z"
 }
