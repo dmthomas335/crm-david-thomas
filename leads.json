@@ -32908,8 +32908,8 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2026-12-16",
-      "notes": "Personal also known as Ted Lambert enroller William Soriano ID 509451 new Facebook account name T.A. Lamli ",
-      "lastModified": "2026-12-10",
+      "notes": "Personal 509451 also known as Ted Lambert enroller William Soriano 507447 new Facebook account name T.A. Lamli",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-07",
       "addedAt": "2026-10-07T11:32:39.739Z",
       "muse": {
@@ -32959,6 +32959,13 @@
             "fields": [
               "notes",
               "social"
+            ]
+          },
+          {
+            "idempotencyKey": "b8223825-51d2-4037-a36d-1b1f35bfd07a",
+            "editedAt": "2026-12-16T09:47:35.526Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -48129,5 +48136,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T09:46:08.982Z"
+  "lastUpdated": "2026-12-16T09:47:35.526Z"
 }
