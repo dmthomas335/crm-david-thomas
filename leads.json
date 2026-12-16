@@ -45484,18 +45484,30 @@
       "phone": "",
       "social": "https://facebook.com/brent.wisniewski.52",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday ",
-      "lastModified": "2026-12-01",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:11:28.763Z",
       "prospectSourceId": "prospect-mx4f4i6q-gy37rt",
-      "prospectUploadedAt": "2026-12-01T08:11:28.763Z"
+      "prospectUploadedAt": "2026-12-01T08:11:28.763Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "2c860e9f-070b-480e-b9a5-f02ec85f61d7",
+            "editedAt": "2026-12-16T11:36:31.880Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx4f4vuhoszt2mmik9y",
@@ -48204,5 +48216,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T11:36:27.676Z"
+  "lastUpdated": "2026-12-16T11:36:31.880Z"
 }
