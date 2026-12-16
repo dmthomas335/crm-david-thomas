@@ -739,15 +739,27 @@
       "phone": "",
       "social": "https://www.facebook.com/jamarra.nelson",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-06-25",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "sent pres / David T Page",
-      "lastModified": "2026-10-05",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-05-19",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0950ea8b-06f2-4888-bc3c-73386d707c9c",
+            "editedAt": "2026-12-16T11:57:04.020Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpcmnhz43idbwmcayhw",
@@ -48342,5 +48354,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T11:56:34.842Z"
+  "lastUpdated": "2026-12-16T11:57:04.020Z"
 }
