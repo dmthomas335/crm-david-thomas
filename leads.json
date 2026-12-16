@@ -37271,16 +37271,28 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1A9SaWiqsq/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-06",
-      "nextFollowUp": "2026-12-16",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-06",
+      "lastModified": "2026-12-16",
       "dateAdded": "2026-10-28",
-      "addedAt": "2026-10-28T10:38:42.509Z"
+      "addedAt": "2026-10-28T10:38:42.509Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0a0a22d5-4fc9-4299-b322-78a55f8719d9",
+            "editedAt": "2026-12-16T08:39:09.928Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvrzfenakbiz8re82zb",
@@ -48078,5 +48090,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T08:39:05.921Z"
+  "lastUpdated": "2026-12-16T08:39:09.928Z"
 }
