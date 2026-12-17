@@ -44114,9 +44114,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": "2027-01-29",
       "notes": "Personal Birthday webinar sent ",
-      "lastModified": "2026-12-07",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T14:25:12.739Z",
       "prospectSourceId": "prospect-mwtcy81z-6mm6ks",
@@ -44142,6 +44142,13 @@
           {
             "idempotencyKey": "2974bf1d-9b26-4c05-9a61-3728d44e3c95",
             "editedAt": "2026-12-07T12:00:25.917Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "99713fd9-cac5-4d49-a2ff-1060e9e3de48",
+            "editedAt": "2026-12-17T11:27:05.995Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -49038,5 +49045,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T11:26:20.942Z"
+  "lastUpdated": "2026-12-17T11:27:05.995Z"
 }
