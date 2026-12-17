@@ -19409,14 +19409,14 @@
       "phone": "",
       "social": "https://www.facebook.com/1987ranjeet.kumar",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 3",
       "lastContact": "2026-11-04",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-07-30",
       "addedAt": "2026-07-30T12:35:06.398Z",
       "muse": {
@@ -19432,6 +19432,14 @@
             "idempotencyKey": "2e1055ca-0de9-4fdc-8d0f-cac288c0a61b",
             "editedAt": "2026-12-03T13:03:02.264Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "cf16ca29-673e-4df5-9c09-0b246c383a0a",
+            "editedAt": "2026-12-17T08:42:56.340Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48689,5 +48697,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:42:52.013Z"
+  "lastUpdated": "2026-12-17T08:42:56.340Z"
 }
