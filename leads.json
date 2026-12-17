@@ -42477,14 +42477,14 @@
       "phone": "",
       "social": "https://facebook.com/healdmike",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-17",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-17",
       "addedAt": "2026-11-17T11:57:37.921Z",
       "prospectSourceId": "prospect-mwkn1chm-ilwuri",
@@ -42496,6 +42496,14 @@
             "editedAt": "2026-12-10T12:13:44.067Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a62191b3-0f5f-434e-93a4-91f4894deb9f",
+            "editedAt": "2026-12-17T08:43:26.918Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48757,5 +48765,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:23.328Z"
+  "lastUpdated": "2026-12-17T08:43:26.918Z"
 }
