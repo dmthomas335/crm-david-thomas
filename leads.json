@@ -25142,16 +25142,28 @@
       "phone": "",
       "social": "https://www.facebook.com/hugo.boss.226917",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-27",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-08-27",
-      "addedAt": "2026-08-27T12:32:30.051Z"
+      "addedAt": "2026-08-27T12:32:30.051Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c995169b-c534-453e-9d45-8e97904f1be5",
+            "editedAt": "2026-12-17T08:43:01.390Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtcwzixlao4ik6cw0nq",
@@ -48697,5 +48709,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:42:56.340Z"
+  "lastUpdated": "2026-12-17T08:43:01.390Z"
 }
