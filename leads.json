@@ -45064,13 +45064,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
-      "nextFollowUp": "2026-12-17",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-25",
+      "nextFollowUp": "2027-02-08",
+      "notes": "Personal",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
       "prospectSourceId": "prospect-mwvztajv-c3tsst",
-      "prospectUploadedAt": "2026-11-25T10:40:39.588Z"
+      "prospectUploadedAt": "2026-11-25T10:40:39.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "0f0b0cd1-2735-4571-a202-767a609f1ef4",
+            "editedAt": "2026-12-17T11:22:38.579Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwvztrilanby2rrwg7a",
@@ -48897,5 +48909,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T11:22:35.173Z"
+  "lastUpdated": "2026-12-17T11:22:38.579Z"
 }
