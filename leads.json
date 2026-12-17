@@ -45949,7 +45949,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
       "nextFollowUp": "2027-02-10",
-      "notes": "Personal",
+      "notes": "Personal still trade? ",
       "lastModified": "2026-12-17",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:11:28.763Z",
@@ -45963,6 +45963,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "2b565b64-0c68-4112-9593-eb5d579b1610",
+            "editedAt": "2026-12-17T11:25:41.362Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -49001,5 +49008,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T11:25:35.511Z"
+  "lastUpdated": "2026-12-17T11:25:41.362Z"
 }
