@@ -30508,14 +30508,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1Df4dC6eVF/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-23",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? delete ",
-      "lastModified": "2026-12-03",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-09-23",
       "addedAt": "2026-09-23T10:57:39.504Z",
       "muse": {
@@ -30532,6 +30532,14 @@
             "editedAt": "2026-12-03T13:09:33.248Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "de711c37-4082-45a0-b34d-be8b37acfb0f",
+            "editedAt": "2026-12-17T08:43:04.938Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48709,5 +48717,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:01.390Z"
+  "lastUpdated": "2026-12-17T08:43:04.938Z"
 }
