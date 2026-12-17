@@ -32770,14 +32770,14 @@
       "phone": "",
       "social": "https://www.facebook.com/chishamiso.tiriwabaye.3",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-10-06",
       "addedAt": "2026-10-06T10:18:20.852Z",
       "muse": {
@@ -32786,6 +32786,14 @@
             "idempotencyKey": "f47d5888-8158-4d63-86ee-f8bdcd9451a2",
             "editedAt": "2026-11-21T11:10:25.657Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "9628207d-6fef-4701-9846-521d52d48056",
+            "editedAt": "2026-12-17T08:43:15.779Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48733,5 +48741,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:12.319Z"
+  "lastUpdated": "2026-12-17T08:43:15.779Z"
 }
