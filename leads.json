@@ -16451,9 +16451,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-26",
-      "nextFollowUp": "2027-01-11",
+      "nextFollowUp": "2026-12-18",
       "notes": "Personal Soriano 771169 no response",
-      "lastModified": "2026-12-09",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-07-17",
       "addedAt": "2026-07-17T11:07:14.216Z",
       "customerSince": "2026-08-30",
@@ -16469,6 +16469,13 @@
           {
             "idempotencyKey": "97f1b09b-e4fe-429b-af01-13892b510e32",
             "editedAt": "2026-12-09T11:15:04.937Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "f9bc187a-451a-4a9c-bf8d-b012d23e06cb",
+            "editedAt": "2026-12-17T08:12:00.875Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -48674,5 +48681,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-16T16:43:44.584Z"
+  "lastUpdated": "2026-12-17T08:12:00.875Z"
 }
