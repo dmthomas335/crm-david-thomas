@@ -25240,9 +25240,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-30",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal MAM 794250 ",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-08-28",
       "addedAt": "2026-08-28T12:15:55.803Z",
       "muse": {
@@ -25260,6 +25260,13 @@
           {
             "idempotencyKey": "95c6d232-4cee-400d-9659-b7139be519c2",
             "editedAt": "2026-12-04T09:48:03.059Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "72caaa0c-bbee-4133-a1f0-7938e06b3c74",
+            "editedAt": "2026-12-17T09:41:38.428Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -48806,5 +48813,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T09:40:47.760Z"
+  "lastUpdated": "2026-12-17T09:41:38.428Z"
 }
