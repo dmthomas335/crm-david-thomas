@@ -12058,9 +12058,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-08-25",
-      "nextFollowUp": "2027-02-22",
+      "nextFollowUp": "2027-01-21",
       "notes": "Personal Joined as 2WT still trade? delete",
-      "lastModified": "2026-12-14",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-06-24",
       "addedAt": "2026-06-24T07:25:25.280Z",
       "muse": {
@@ -12078,6 +12078,13 @@
             "editedAt": "2026-12-14T11:33:52.879Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "59e0d113-0229-4d1c-a484-81e6b7da21f0",
+            "editedAt": "2026-12-17T18:57:09.962Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -49068,5 +49075,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T13:23:52.432Z"
+  "lastUpdated": "2026-12-17T18:57:09.962Z"
 }
