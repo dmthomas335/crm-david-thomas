@@ -43355,14 +43355,14 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100001112775319",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-20",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-20",
       "addedAt": "2026-11-20T12:18:50.232Z",
       "prospectSourceId": "prospect-mwoy47ys-k0qmyk",
@@ -43374,6 +43374,14 @@
             "editedAt": "2026-12-10T12:13:50.360Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "4e15ecd6-664f-4258-b1de-3d754cceb4b4",
+            "editedAt": "2026-12-17T08:43:34.899Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48773,5 +48781,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:30.622Z"
+  "lastUpdated": "2026-12-17T08:43:34.899Z"
 }
