@@ -38098,9 +38098,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": "2027-02-01",
       "notes": "Personal 509047 Tommy Lawhorne ",
-      "lastModified": "2026-12-12",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-10-30",
       "addedAt": "2026-10-30T11:37:59.069Z",
       "muse": {
@@ -38131,6 +38131,13 @@
           {
             "idempotencyKey": "b68ece5c-4918-463f-ba7c-0af5c6b05ea8",
             "editedAt": "2026-12-12T10:54:57.505Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "e0a4ac55-2064-4f07-8809-883a63f2fd76",
+            "editedAt": "2026-12-17T09:40:47.760Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -48799,5 +48806,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T09:38:21.975Z"
+  "lastUpdated": "2026-12-17T09:40:47.760Z"
 }
