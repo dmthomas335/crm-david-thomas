@@ -42993,14 +42993,14 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100000367827013",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-18",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal sent webinar delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-18",
       "addedAt": "2026-11-18T10:38:15.337Z",
       "prospectSourceId": "prospect-mwlzn60h-y7vb3q",
@@ -43022,6 +43022,14 @@
             "editedAt": "2026-12-10T12:14:04.065Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "5e3124ad-25c5-4c49-84e1-017a55aa91b2",
+            "editedAt": "2026-12-17T08:43:30.622Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48765,5 +48773,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:26.918Z"
+  "lastUpdated": "2026-12-17T08:43:30.622Z"
 }
