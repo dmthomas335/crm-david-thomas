@@ -47542,15 +47542,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-10",
-      "nextFollowUp": "2026-12-17",
-      "notes": "Email sent webinar",
-      "lastModified": "2026-12-10",
+      "nextFollowUp": "2027-01-07",
+      "notes": "Email sent webinar Christmas email scheduled Dec 25",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-12-10",
       "addedAt": "2026-12-10T08:16:37.575Z",
       "muse": {
         "createdAt": "2026-12-10T08:16:37.575Z",
         "idempotencyKey": "587c6c94-eead-4193-842c-580c0e808e73",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "6a9fb628-a4f4-4e29-9355-9a697d6c7eb7",
+            "editedAt": "2026-12-17T09:38:21.975Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
       }
     },
     {
@@ -48789,5 +48799,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:38.763Z"
+  "lastUpdated": "2026-12-17T09:38:21.975Z"
 }
