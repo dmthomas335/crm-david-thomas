@@ -41099,14 +41099,14 @@
       "phone": "",
       "social": "https://facebook.com/kedrell.vitatoe.5",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-12",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal Birthday delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-12",
       "addedAt": "2026-11-12T11:34:38.152Z",
       "prospectSourceId": "prospect-mwdgxz03-eupl5m",
@@ -41125,6 +41125,14 @@
             "editedAt": "2026-12-10T12:11:06.367Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "b3670a3a-c873-415a-b34c-617e66bf3dd9",
+            "editedAt": "2026-12-17T08:43:19.158Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48741,5 +48749,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:15.779Z"
+  "lastUpdated": "2026-12-17T08:43:19.158Z"
 }
