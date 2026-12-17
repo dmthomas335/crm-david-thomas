@@ -19287,16 +19287,28 @@
       "phone": "",
       "social": "https://www.facebook.com/leo.cordero.27",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-30",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal merry chrsitmas",
-      "lastModified": "2026-10-14",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-07-30",
-      "addedAt": "2026-07-30T11:31:37.802Z"
+      "addedAt": "2026-07-30T11:31:37.802Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9260d4f5-ed1b-4bb4-8964-3175a48d18b2",
+            "editedAt": "2026-12-17T11:26:20.941Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ms7folsxutft7uen8z",
@@ -49026,5 +49038,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T11:25:59.045Z"
+  "lastUpdated": "2026-12-17T11:26:20.942Z"
 }
