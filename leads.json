@@ -42046,14 +42046,14 @@
       "phone": "",
       "social": "https://facebook.com/eric.sineath.9",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-11-16",
       "addedAt": "2026-11-16T12:00:54.220Z",
       "prospectSourceId": "prospect-mwj7pnjq-3xy3ox",
@@ -42065,6 +42065,14 @@
             "editedAt": "2026-12-10T12:13:37.827Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "9f5101e0-0d48-4dc1-bd1b-c66cb139ffff",
+            "editedAt": "2026-12-17T08:43:23.328Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48749,5 +48757,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:19.158Z"
+  "lastUpdated": "2026-12-17T08:43:23.328Z"
 }
