@@ -49043,7 +49043,30 @@
           }
         ]
       }
+    },
+    {
+      "id": "muse-mxrlbp2f-jlh1fg",
+      "name": "Robert Lamar Mooney Jr",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/robertlamarmooneyjr",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-17",
+      "nextFollowUp": "2026-12-24",
+      "notes": "David T Page webinar sent Dec 17, 2026",
+      "lastModified": "2026-12-17",
+      "dateAdded": "2026-12-17",
+      "addedAt": "2026-12-17T13:23:51.557Z",
+      "muse": {
+        "createdAt": "2026-12-17T13:23:51.557Z",
+        "idempotencyKey": "907d533a-42e7-49ba-890d-3c30a9162e06",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-17T11:27:05.995Z"
+  "lastUpdated": "2026-12-17T13:23:52.432Z"
 }
