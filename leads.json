@@ -31138,14 +31138,14 @@
       "phone": "",
       "social": "https://www.facebook.com/armando.lang.2025",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
-      "nextFollowUp": "2026-12-17",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-17",
       "dateAdded": "2026-09-25",
       "addedAt": "2026-09-25T12:05:39.206Z",
       "muse": {
@@ -31154,6 +31154,14 @@
             "idempotencyKey": "5e302df0-e197-4464-b984-4f4bdba86981",
             "editedAt": "2026-11-21T11:10:13.928Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "d88350ea-623b-4370-829b-d4d62f5df345",
+            "editedAt": "2026-12-17T08:43:08.503Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -48717,5 +48725,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-17T08:43:04.938Z"
+  "lastUpdated": "2026-12-17T08:43:08.503Z"
 }
