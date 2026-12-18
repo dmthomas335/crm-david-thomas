@@ -46593,8 +46593,8 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-02",
-      "nextFollowUp": "2026-12-18",
-      "notes": "Personal still trade? 685143 enroller Joseph Thomas ",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal 685143 enroller Joseph Thomas ",
       "lastModified": "2026-12-18",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T10:12:34.658Z",
@@ -46639,6 +46639,14 @@
             "editedAt": "2026-12-18T11:24:16.800Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "3213ab87-40d7-46bb-82aa-b5acdbce3608",
+            "editedAt": "2026-12-18T11:26:09.503Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
             ]
           }
         ]
@@ -49591,5 +49599,5 @@
       "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
     }
   ],
-  "lastUpdated": "2026-12-18T11:24:20.788Z"
+  "lastUpdated": "2026-12-18T11:26:09.503Z"
 }
