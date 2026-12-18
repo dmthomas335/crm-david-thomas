@@ -33294,14 +33294,14 @@
       "phone": "",
       "social": "https://www.facebook.com/bryan.rose.9699",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-18",
+      "nextFollowUp": null,
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-18",
       "dateAdded": "2026-10-07",
       "addedAt": "2026-10-07T11:36:01.958Z",
       "muse": {
@@ -33310,6 +33310,14 @@
             "idempotencyKey": "db4a589f-8c4e-4fa9-9428-48811d541269",
             "editedAt": "2026-11-21T11:10:31.143Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "18c91db7-058e-4569-afaf-89cd23b77794",
+            "editedAt": "2026-12-18T11:19:07.721Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -49405,5 +49413,5 @@
       "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
     }
   ],
-  "lastUpdated": "2026-12-18T11:15:06.636Z"
+  "lastUpdated": "2026-12-18T11:19:07.721Z"
 }
