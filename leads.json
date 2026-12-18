@@ -31469,14 +31469,14 @@
       "phone": "",
       "social": "https://www.facebook.com/john.beaumontclarke",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-28",
-      "nextFollowUp": "2026-12-18",
+      "nextFollowUp": null,
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-18",
       "dateAdded": "2026-09-28",
       "addedAt": "2026-09-28T11:40:01.600Z",
       "muse": {
@@ -31486,6 +31486,14 @@
             "editedAt": "2026-12-11T11:14:34.845Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7e8bc543-efa6-4598-a121-690f30b8ea3b",
+            "editedAt": "2026-12-18T11:14:11.667Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -49082,5 +49090,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-18T10:43:21.056Z"
+  "lastUpdated": "2026-12-18T11:14:11.668Z"
 }
