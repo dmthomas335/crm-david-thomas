@@ -49706,7 +49706,30 @@
       "addedAt": "2026-12-18T11:15:06.636Z",
       "prospectSourceId": "prospect-mxsw62xn-s3pb69",
       "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
+    },
+    {
+      "id": "muse-mxt59hux-g9u53x",
+      "name": "Callum Fradgley",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/callum.fradgley.98",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-21",
+      "notes": "Dave T Page webinar link sent Dec 18, 2026; replied TRADING to Test 3 campaign",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T15:29:47.433Z",
+      "muse": {
+        "createdAt": "2026-12-18T15:29:47.433Z",
+        "idempotencyKey": "a4fdbe94-3937-4916-91e2-afaac28cc310",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-18T14:46:43.432Z"
+  "lastUpdated": "2026-12-18T15:29:47.991Z"
 }
