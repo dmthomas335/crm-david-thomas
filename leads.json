@@ -46563,12 +46563,23 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-02",
       "nextFollowUp": "2026-12-18",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-02",
+      "notes": "Personal still trade? ",
+      "lastModified": "2026-12-18",
       "dateAdded": "2026-12-02",
       "addedAt": "2026-12-02T10:12:34.658Z",
       "prospectSourceId": "prospect-mx5yw2um-sl5pvh",
-      "prospectUploadedAt": "2026-12-02T10:12:34.658Z"
+      "prospectUploadedAt": "2026-12-02T10:12:34.658Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c68aa34e-91a9-43d3-a1be-c9f79d38dd68",
+            "editedAt": "2026-12-18T11:24:13.379Z",
+            "fields": [
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx5ywekdxqkt4pl9jq5",
@@ -49562,5 +49573,5 @@
       "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
     }
   ],
-  "lastUpdated": "2026-12-18T11:24:08.804Z"
+  "lastUpdated": "2026-12-18T11:24:13.379Z"
 }
