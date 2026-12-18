@@ -49729,7 +49729,30 @@
         "idempotencyKey": "a4fdbe94-3937-4916-91e2-afaac28cc310",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxt82b52-jvyzam",
+      "name": "Nikketra Mitchell",
+      "email": "Nikketram@gmail.com",
+      "phone": "",
+      "social": "https://www.instagram.com/mitchellnikketra",
+      "source": "Instagram",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-21",
+      "notes": "Instagram interview link sent Dec 18, 2026",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-18T16:48:10.950Z",
+      "muse": {
+        "createdAt": "2026-12-18T16:48:10.950Z",
+        "idempotencyKey": "cc48aaf6-c133-4d89-9b00-59dfc63c1550",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-18T15:29:47.991Z"
+  "lastUpdated": "2026-12-18T16:48:11.828Z"
 }
