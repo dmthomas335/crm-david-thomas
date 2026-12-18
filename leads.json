@@ -33942,14 +33942,14 @@
       "phone": "",
       "social": "https://www.facebook.com/paul.orlando.917778",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-18",
+      "nextFollowUp": null,
       "notes": "Personal delete ",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-18",
       "dateAdded": "2026-10-09",
       "addedAt": "2026-10-09T09:27:31.021Z",
       "muse": {
@@ -33966,6 +33966,14 @@
             "editedAt": "2026-12-04T12:18:10.030Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "0f1d3570-972b-4e3a-aa74-70b53f301235",
+            "editedAt": "2026-12-18T11:14:15.826Z",
+            "fields": [
+              "status",
               "nextFollowUp"
             ]
           }
@@ -49090,5 +49098,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-18T11:14:11.668Z"
+  "lastUpdated": "2026-12-18T11:14:15.826Z"
 }
