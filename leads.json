@@ -34021,7 +34021,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-25",
+      "nextFollowUp": "2026-12-28",
       "notes": "Personal 780136 MAM Check sub cancelled",
       "lastModified": "2026-12-18",
       "dateAdded": "2026-10-09",
@@ -34041,6 +34041,13 @@
             "editedAt": "2026-12-18T11:32:06.304Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "47615810-33cf-4b14-825a-2dcdbcc3cfc1",
+            "editedAt": "2026-12-18T11:32:16.811Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -49694,5 +49701,5 @@
       "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
     }
   ],
-  "lastUpdated": "2026-12-18T11:32:06.304Z"
+  "lastUpdated": "2026-12-18T11:32:16.812Z"
 }
