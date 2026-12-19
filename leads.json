@@ -49477,18 +49477,31 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100000091202352",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Sent Video",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-18",
-      "nextFollowUp": "2027-01-05",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-18",
+      "nextFollowUp": "2026-12-22",
+      "notes": "Personal Birthday webinar sent Dec 19, 2026",
+      "lastModified": "2026-12-19",
       "dateAdded": "2026-12-18",
       "addedAt": "2026-12-18T11:15:06.636Z",
       "prospectSourceId": "prospect-mxsw62xn-b4woh4",
-      "prospectUploadedAt": "2026-12-18T11:15:06.636Z"
+      "prospectUploadedAt": "2026-12-18T11:15:06.636Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ba6ddec4-f3ad-422a-9565-6bddca417515",
+            "editedAt": "2026-12-19T16:57:23.288Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxsw6ajwrh07a256ccr",
@@ -49867,5 +49880,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-19T14:12:11.030Z"
+  "lastUpdated": "2026-12-19T16:57:23.289Z"
 }
