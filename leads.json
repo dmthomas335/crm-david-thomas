@@ -2422,16 +2422,28 @@
       "phone": "",
       "social": "https://www.facebook.com/bebout",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-09-30",
-      "nextFollowUp": null,
+      "nextFollowUp": "2027-01-20",
       "notes": "Personal ",
-      "lastModified": "2026-10-14",
+      "lastModified": "2026-12-19",
       "dateAdded": "2026-05-23",
       "addedAt": "2026-05-23T11:57:51.318Z",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "c75fd527-40de-47a1-9354-3b9ca6ee3336",
+            "editedAt": "2026-12-19T10:17:29.851Z",
+            "fields": [
+              "status",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpiapni8cvevzpehi67",
@@ -49777,5 +49789,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-19T00:49:06.787Z"
+  "lastUpdated": "2026-12-19T10:17:29.851Z"
 }
