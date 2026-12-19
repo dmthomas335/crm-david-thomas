@@ -49482,7 +49482,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-18",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday webinar sent Dec 19, 2026",
       "lastModified": "2026-12-19",
       "dateAdded": "2026-12-18",
@@ -49498,6 +49498,13 @@
               "status",
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "6e002cfe-2d6d-4ebe-bd44-8bf6de7c8817",
+            "editedAt": "2026-12-19T16:57:36.380Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -49880,5 +49887,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-19T16:57:23.289Z"
+  "lastUpdated": "2026-12-19T16:57:36.380Z"
 }
