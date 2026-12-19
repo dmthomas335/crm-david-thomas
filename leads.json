@@ -49803,7 +49803,7 @@
     {
       "id": "muse-mxu9x86c-y9n20q",
       "name": "Terek Moss",
-      "email": "",
+      "email": "terekmoss@hotmail.com",
       "phone": "8327761696",
       "social": "https://www.facebook.com/687084255",
       "source": "Facebook",
@@ -49820,9 +49820,18 @@
       "muse": {
         "createdAt": "2026-12-19T10:27:59.268Z",
         "idempotencyKey": "62b6bec5-7cbf-4f32-8025-8f06c7855795",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "40d33f00-82ab-419e-8ead-4708c5163950",
+            "editedAt": "2026-12-19T10:51:37.027Z",
+            "fields": [
+              "email"
+            ]
+          }
+        ]
       }
     }
   ],
-  "lastUpdated": "2026-12-19T10:27:59.743Z"
+  "lastUpdated": "2026-12-19T10:51:37.027Z"
 }
