@@ -49799,7 +49799,30 @@
         "idempotencyKey": "b108506c-2b5a-4072-8f1c-f989ad7fd0fb",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxu9x86c-y9n20q",
+      "name": "Terek Moss",
+      "email": "",
+      "phone": "8327761696",
+      "social": "https://www.facebook.com/687084255",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-19",
+      "nextFollowUp": "2026-12-23",
+      "notes": "Personal 518798 Ashley Thomas 504212 cancel",
+      "lastModified": "2026-12-19",
+      "dateAdded": "2026-12-19",
+      "addedAt": "2026-12-19T10:27:59.268Z",
+      "muse": {
+        "createdAt": "2026-12-19T10:27:59.268Z",
+        "idempotencyKey": "62b6bec5-7cbf-4f32-8025-8f06c7855795",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-19T10:17:32.893Z"
+  "lastUpdated": "2026-12-19T10:27:59.743Z"
 }
