@@ -49752,7 +49752,30 @@
         "idempotencyKey": "cc48aaf6-c133-4d89-9b00-59dfc63c1550",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxtp8s0i-uggjzd",
+      "name": "Christopher Puranen",
+      "email": "",
+      "phone": "",
+      "social": "https://www.instagram.com/cpuranen96",
+      "source": "Instagram",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-18",
+      "nextFollowUp": "2026-12-21",
+      "notes": "Instagram interview link sent Dec 18, 2026",
+      "lastModified": "2026-12-18",
+      "dateAdded": "2026-12-18",
+      "addedAt": "2026-12-19T00:49:06.229Z",
+      "muse": {
+        "createdAt": "2026-12-19T00:49:06.229Z",
+        "idempotencyKey": "b108506c-2b5a-4072-8f1c-f989ad7fd0fb",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-18T16:48:11.828Z"
+  "lastUpdated": "2026-12-19T00:49:06.787Z"
 }
