@@ -35155,8 +35155,8 @@
       "phone": "",
       "social": "https://www.facebook.com/todd.krygier",
       "source": "Facebook",
-      "status": "Not Interested",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
@@ -35180,6 +35180,14 @@
             "editedAt": "2026-12-20T10:57:33.118Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a7774596-7eec-42e7-bb2d-346e103d480b",
+            "editedAt": "2026-12-20T10:57:56.585Z",
+            "fields": [
+              "status",
+              "videoSent"
             ]
           }
         ]
@@ -49903,5 +49911,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-20T10:57:33.119Z"
+  "lastUpdated": "2026-12-20T10:57:56.585Z"
 }
