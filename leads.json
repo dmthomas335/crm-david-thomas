@@ -35159,9 +35159,9 @@
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-11-03",
+      "lastContact": "2026-12-20",
       "nextFollowUp": "2027-01-25",
-      "notes": "Personal Birthday still trade? ",
+      "notes": "Personal replied Dec 19, 2026 on personal Messenger, Christian too, asked how trading is going and whether Dave still offers training and coaching; Dave sent voice note Dec 20, 2026",
       "lastModified": "2026-12-20",
       "dateAdded": "2026-10-15",
       "addedAt": "2026-10-15T09:32:03.122Z",
@@ -35188,6 +35188,14 @@
             "fields": [
               "status",
               "videoSent"
+            ]
+          },
+          {
+            "idempotencyKey": "df0fc3fa-f7c7-4aa4-9000-caef37652f30",
+            "editedAt": "2026-12-20T11:09:11.449Z",
+            "fields": [
+              "lastContact",
+              "notes"
             ]
           }
         ]
@@ -49957,5 +49965,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-20T11:07:42.056Z"
+  "lastUpdated": "2026-12-20T11:09:11.449Z"
 }
