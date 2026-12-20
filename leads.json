@@ -49963,7 +49963,30 @@
         "idempotencyKey": "c176a45c-645c-48ca-9333-3a116ab0f64c",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxwf52r4-lpu0fb",
+      "name": "Jason Wright",
+      "email": "Jasonwr54@gmail.com",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-20",
+      "nextFollowUp": "2026-12-23",
+      "notes": "Dave T Page webinar link sent 2026-12-20; replied TRADING to Test 3 campaign",
+      "lastModified": "2026-12-20",
+      "dateAdded": "2026-12-20",
+      "addedAt": "2026-12-20T22:29:35.920Z",
+      "muse": {
+        "createdAt": "2026-12-20T22:29:35.920Z",
+        "idempotencyKey": "c0060dbe-e4b6-47ac-8e64-12ac3259294e",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-20T11:09:11.449Z"
+  "lastUpdated": "2026-12-20T22:29:36.401Z"
 }
