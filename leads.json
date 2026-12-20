@@ -49909,7 +49909,30 @@
         "idempotencyKey": "4aa58144-e4b7-45ae-8a42-77f2c0d5691e",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxvqs2ft-wvltn8",
+      "name": "Wioletta Lewandowska",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/wioletta.lewandowska.7169",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-20",
+      "nextFollowUp": "2026-12-23",
+      "notes": "webinar sent Dec 20, 2026 Dave Thomas Page",
+      "lastModified": "2026-12-20",
+      "dateAdded": "2026-12-20",
+      "addedAt": "2026-12-20T11:07:38.177Z",
+      "muse": {
+        "createdAt": "2026-12-20T11:07:38.177Z",
+        "idempotencyKey": "179cff83-a54b-44a8-8d60-ea530b886670",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-20T10:57:56.585Z"
+  "lastUpdated": "2026-12-20T11:07:38.635Z"
 }
