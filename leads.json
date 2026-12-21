@@ -34366,14 +34366,14 @@
       "phone": "",
       "social": "https://www.facebook.com/chris.beattie.1650",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
       "nextFollowUp": "2026-12-21",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-10-12",
       "addedAt": "2026-10-12T11:36:11.282Z",
       "muse": {
@@ -34383,6 +34383,13 @@
             "editedAt": "2026-11-21T11:10:53.008Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "chris-beattie-not-interested-20261221",
+            "editedAt": "2026-12-21T08:40:35.800Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -50355,5 +50362,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:39:00.211Z"
+  "lastUpdated": "2026-12-21T08:40:35.800Z"
 }
