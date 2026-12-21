@@ -1253,9 +1253,9 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-07-03",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal delete ",
-      "lastModified": "2026-12-07",
+      "nextFollowUp": "2027-02-26",
+      "notes": "Personal",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-05-20",
       "videoSent": false,
       "muse": {
@@ -1263,6 +1263,14 @@
           {
             "idempotencyKey": "b2252edf-87e5-4d56-b00e-93d95c5053eb",
             "editedAt": "2026-12-07T12:00:18.004Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "daniel-blankenship-undelete-feb26-20261221",
+            "editedAt": "2026-12-21T08:36:07.554Z",
             "fields": [
               "notes",
               "nextFollowUp"
@@ -50309,5 +50317,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:31:42.942Z"
+  "lastUpdated": "2026-12-21T08:36:07.555Z"
 }
