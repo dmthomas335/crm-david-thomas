@@ -27105,7 +27105,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2026-12-28",
       "notes": "Personal Soriano 789412 cancelled delete",
       "lastModified": "2026-12-21",
       "dateAdded": "2026-09-08",
@@ -27140,6 +27140,13 @@
             "editedAt": "2026-12-21T08:48:05.096Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "charlee-biel-plus-week-20261221",
+            "editedAt": "2026-12-21T08:49:14.597Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -50433,5 +50440,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:49:10.699Z"
+  "lastUpdated": "2026-12-21T08:49:14.597Z"
 }
