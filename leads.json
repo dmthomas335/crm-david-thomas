@@ -50687,7 +50687,30 @@
         "idempotencyKey": "lisamarie-williams-add-20261221",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mxxwdu00-o8z51m",
+      "name": "Dee Asha",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/100010424024137",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": "2026-12-24",
+      "notes": "Dave Thomas Page webinar sent 2026-12-21. Replied 'Hi Dave, Sure' to the Test 3 video follow-up; Dave sent the webinar link himself.",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T23:20:04.128Z",
+      "muse": {
+        "createdAt": "2026-12-21T23:20:04.128Z",
+        "idempotencyKey": "dee-asha-add-2026-12-21c",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-21T14:52:23.179Z"
+  "lastUpdated": "2026-12-21T23:20:04.685Z"
 }
