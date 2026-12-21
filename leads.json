@@ -6749,9 +6749,9 @@
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-06-30",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-03-10",
       "notes": "personal sent webinar",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-06-03",
       "addedAt": "2026-06-03T11:04:38.538Z",
       "muse": {
@@ -6783,6 +6783,13 @@
             "editedAt": "2026-12-15T11:52:42.433Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "chris-hache-mar10-20261221",
+            "editedAt": "2026-12-21T12:45:10.391Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -50644,5 +50651,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:44:08.122Z"
+  "lastUpdated": "2026-12-21T12:45:10.391Z"
 }
