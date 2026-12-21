@@ -169,9 +169,9 @@
       "status": "Sent Video",
       "temperature": "Warm",
       "lastAction": "Nurture",
-      "lastContact": "2026-10-22",
+      "lastContact": "2026-12-21",
       "nextFollowUp": "2027-03-01",
-      "notes": "personal delete ",
+      "notes": "Personal video sent",
       "lastModified": "2026-12-21",
       "dateAdded": "2026-05-18",
       "videoSent": true,
@@ -184,6 +184,14 @@
               "nextFollowUp",
               "status",
               "videoSent"
+            ]
+          },
+          {
+            "idempotencyKey": "dino-j-tam-cleanup-20261221",
+            "editedAt": "2026-12-21T08:31:42.942Z",
+            "fields": [
+              "notes",
+              "lastContact"
             ]
           }
         ]
@@ -50301,5 +50309,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:23:27.975Z"
+  "lastUpdated": "2026-12-21T08:31:42.942Z"
 }
