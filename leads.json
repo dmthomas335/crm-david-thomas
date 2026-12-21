@@ -45713,13 +45713,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-25",
+      "nextFollowUp": "2027-01-29",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
       "prospectSourceId": "prospect-mwvztajv-qge05p",
-      "prospectUploadedAt": "2026-11-25T10:40:39.588Z"
+      "prospectUploadedAt": "2026-11-25T10:40:39.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "craig-poulin-still-trade-20261221",
+            "editedAt": "2026-12-21T12:42:12.741Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwvztrilnhe2hewofg2",
@@ -50565,5 +50577,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:09.409Z"
+  "lastUpdated": "2026-12-21T12:42:12.741Z"
 }
