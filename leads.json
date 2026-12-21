@@ -24191,16 +24191,27 @@
       "phone": "",
       "social": "https://www.facebook.com/richard.brown.9885",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-08-24",
       "nextFollowUp": "2026-12-21",
       "notes": "Personal Birthday ",
-      "lastModified": "2026-09-08",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-08-24",
-      "addedAt": "2026-08-24T12:19:27.409Z"
+      "addedAt": "2026-08-24T12:19:27.409Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "richard-brown-not-interested-20261221",
+            "editedAt": "2026-12-21T12:41:53.775Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mt77eczlpw555lx3s2n",
@@ -50506,5 +50517,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T11:51:21.637Z"
+  "lastUpdated": "2026-12-21T12:41:53.775Z"
 }
