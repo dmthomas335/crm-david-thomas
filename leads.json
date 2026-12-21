@@ -35687,14 +35687,14 @@
       "phone": "",
       "social": "https://www.facebook.com/oldhead67",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-04",
       "nextFollowUp": "2026-12-21",
       "notes": "Personal delete ",
-      "lastModified": "2026-12-04",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-10-16",
       "addedAt": "2026-10-16T09:56:29.048Z",
       "muse": {
@@ -35705,6 +35705,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "thornton-atlas-not-interested-20261221b",
+            "editedAt": "2026-12-21T08:38:42.605Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -50341,5 +50348,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:38:10.449Z"
+  "lastUpdated": "2026-12-21T08:38:42.605Z"
 }
