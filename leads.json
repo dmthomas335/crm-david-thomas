@@ -5260,9 +5260,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-08-27",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-02-25",
       "notes": "Personal / joined at 2WT customer ",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-05-30",
       "addedAt": "2026-05-30T11:17:08.990Z",
       "muse": {
@@ -5270,6 +5270,13 @@
           {
             "idempotencyKey": "eb163a6e-6192-4342-845e-71dfff0bd549",
             "editedAt": "2026-11-18T13:23:45.182Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "stewart-laing-feb25-20261221",
+            "editedAt": "2026-12-21T12:43:26.635Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -50625,5 +50632,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:27.413Z"
+  "lastUpdated": "2026-12-21T12:43:26.635Z"
 }
