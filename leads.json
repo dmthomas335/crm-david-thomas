@@ -44717,13 +44717,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-23",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-23",
+      "nextFollowUp": "2027-01-27",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-11-23",
       "addedAt": "2026-11-23T14:25:12.739Z",
       "prospectSourceId": "prospect-mwtcy81z-vvsy21",
-      "prospectUploadedAt": "2026-11-23T14:25:12.739Z"
+      "prospectUploadedAt": "2026-11-23T14:25:12.739Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "david-guzman-still-trade-20261221",
+            "editedAt": "2026-12-21T12:42:05.328Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwtcydxyhu01fh8xglt",
@@ -50541,5 +50553,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:01.375Z"
+  "lastUpdated": "2026-12-21T12:42:05.328Z"
 }
