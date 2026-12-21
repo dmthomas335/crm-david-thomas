@@ -18625,7 +18625,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
-      "nextFollowUp": "2027-01-25",
+      "nextFollowUp": "2026-12-30",
       "notes": "Personal sent webinar delete",
       "lastModified": "2026-12-21",
       "dateAdded": "2026-07-27",
@@ -18661,6 +18661,13 @@
             "editedAt": "2026-12-21T12:46:22.275Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "coach-brett-dec30-20261221",
+            "editedAt": "2026-12-21T14:52:23.179Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -50682,5 +50689,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-21T14:50:29.683Z"
+  "lastUpdated": "2026-12-21T14:52:23.179Z"
 }
