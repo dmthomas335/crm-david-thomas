@@ -47527,13 +47527,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-04",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-04",
+      "nextFollowUp": "2027-02-03",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-12-04",
       "addedAt": "2026-12-04T12:12:47.674Z",
       "prospectSourceId": "prospect-mx8y2bh6-46nb1x",
-      "prospectUploadedAt": "2026-12-04T12:12:47.674Z"
+      "prospectUploadedAt": "2026-12-04T12:12:47.674Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "james-hawtin-still-trade-20261221",
+            "editedAt": "2026-12-21T12:42:23.522Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx8y2ii6l7ufbf5xgyg",
@@ -50601,5 +50613,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:19.795Z"
+  "lastUpdated": "2026-12-21T12:42:23.522Z"
 }
