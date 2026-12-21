@@ -8742,9 +8742,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-01-20",
       "notes": "Email 699700 Cam Corresponds via email. Email her Merry Christmas on Dec 20.",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-06-10",
       "addedAt": "2026-06-10T10:56:09.249Z",
       "customerSince": "2026-08-06",
@@ -8760,6 +8760,13 @@
           {
             "idempotencyKey": "6cfd2054-ffa8-4875-940f-6a16054ee518",
             "editedAt": "2026-12-02T10:46:12.565Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "michaela-thomas-jan20-20261221",
+            "editedAt": "2026-12-21T08:46:21.456Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -50397,5 +50404,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:43:30.220Z"
+  "lastUpdated": "2026-12-21T08:46:21.456Z"
 }
