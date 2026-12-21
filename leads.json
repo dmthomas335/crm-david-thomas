@@ -31022,11 +31022,23 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-24",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal still trade? ",
-      "lastModified": "2026-10-15",
+      "nextFollowUp": "2027-01-14",
+      "notes": "Personal still trade? delete",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-09-24",
-      "addedAt": "2026-09-24T11:40:52.029Z"
+      "addedAt": "2026-09-24T11:40:52.029Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "kehma-selvaraju-delete-jan14-20261221",
+            "editedAt": "2026-12-21T08:40:46.573Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mugv5vkw6ld4se9idiw",
@@ -50362,5 +50374,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:40:35.800Z"
+  "lastUpdated": "2026-12-21T08:40:46.573Z"
 }
