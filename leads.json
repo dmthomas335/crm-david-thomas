@@ -47830,13 +47830,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-07",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-07",
+      "nextFollowUp": "2027-02-04",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-12-07",
       "addedAt": "2026-12-07T12:02:43.065Z",
       "prospectSourceId": "prospect-mxd810zy-fvsuiw",
-      "prospectUploadedAt": "2026-12-07T12:02:43.065Z"
+      "prospectUploadedAt": "2026-12-07T12:02:43.065Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "chris-patton-still-trade-20261221",
+            "editedAt": "2026-12-21T12:42:27.413Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxd81hbwub52iejqaa8",
@@ -50613,5 +50625,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:23.522Z"
+  "lastUpdated": "2026-12-21T12:42:27.413Z"
 }
