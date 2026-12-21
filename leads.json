@@ -20774,9 +20774,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-08-06",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2026-12-28",
       "notes": "MAM 512377 Check Sub cancelled delete cancel",
-      "lastModified": "2026-12-14",
+      "lastModified": "2026-12-21",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
       "addedAt": "2026-08-06T12:20:33.826Z",
@@ -20796,6 +20796,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "david-isaly-plus-week-20261221",
+            "editedAt": "2026-12-21T08:49:10.699Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -50426,5 +50433,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:49:07.028Z"
+  "lastUpdated": "2026-12-21T08:49:10.699Z"
 }
