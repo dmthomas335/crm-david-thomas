@@ -49594,9 +49594,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-16",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-01-11",
       "notes": "Dave T Page webinar link sent Dec 16, 2026; replied TRADING to Test 3 campaign",
-      "lastModified": "2026-12-16",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-12-16",
       "addedAt": "2026-12-16T16:43:13.953Z",
       "muse": {
@@ -49609,6 +49609,13 @@
             "editedAt": "2026-12-16T16:43:44.584Z",
             "fields": [
               "social"
+            ]
+          },
+          {
+            "idempotencyKey": "8fb9d749-f586-4e0a-8153-fa8230e12ab7",
+            "editedAt": "2026-12-21T11:51:17.361Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -50490,5 +50497,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T11:51:13.486Z"
+  "lastUpdated": "2026-12-21T11:51:17.361Z"
 }
