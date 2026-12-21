@@ -46615,13 +46615,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-01",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-01",
+      "nextFollowUp": "2027-02-02",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-12-01",
       "addedAt": "2026-12-01T08:11:28.763Z",
       "prospectSourceId": "prospect-mx4f4i6q-xnhoqm",
-      "prospectUploadedAt": "2026-12-01T08:11:28.763Z"
+      "prospectUploadedAt": "2026-12-01T08:11:28.763Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "kris-j-prater-still-trade-20261221",
+            "editedAt": "2026-12-21T12:42:19.795Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mx4f4vuhjq3mwoxo9ni",
@@ -50589,5 +50601,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T12:42:16.182Z"
+  "lastUpdated": "2026-12-21T12:42:19.795Z"
 }
