@@ -30590,9 +30590,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-09-23",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-01-05",
       "notes": "Personal still trade? delete",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-09-23",
       "addedAt": "2026-09-23T10:56:14.909Z",
       "muse": {
@@ -30622,6 +30622,13 @@
           {
             "idempotencyKey": "ca002583-cbc1-4f5d-b1da-a75a0acb45ed",
             "editedAt": "2026-12-18T11:14:19.337Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ewelina-godlewska-jan5-20261221",
+            "editedAt": "2026-12-21T08:38:10.448Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -50334,5 +50341,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:37:08.338Z"
+  "lastUpdated": "2026-12-21T08:38:10.449Z"
 }
