@@ -50657,7 +50657,30 @@
       "addedAt": "2026-12-21T07:55:57.406Z",
       "prospectSourceId": "prospect-mxwzdiss-e17fxq",
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
+    },
+    {
+      "id": "muse-mxxe6i0q-ncgc4m",
+      "name": "LisaMarie Perkins Bell Williams",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/EISHESCHAYILLOOSED",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-21",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal sent webinar sent interview",
+      "lastModified": "2026-12-21",
+      "dateAdded": "2026-12-21",
+      "addedAt": "2026-12-21T14:50:28.894Z",
+      "muse": {
+        "createdAt": "2026-12-21T14:50:28.894Z",
+        "idempotencyKey": "lisamarie-williams-add-20261221",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-21T12:46:22.275Z"
+  "lastUpdated": "2026-12-21T14:50:29.683Z"
 }
