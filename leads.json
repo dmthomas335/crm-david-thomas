@@ -18560,14 +18560,14 @@
       "phone": "",
       "social": "https://www.facebook.com/brett.harding.9887",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
       "nextFollowUp": "2026-12-21",
-      "notes": "Personal delete",
-      "lastModified": "2026-12-14",
+      "notes": "Personal sent webinar",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-07-27",
       "addedAt": "2026-07-27T12:11:54.322Z",
       "muse": {
@@ -18585,6 +18585,15 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "brett-harding-sent-webinar-20261221",
+            "editedAt": "2026-12-21T08:37:08.338Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "notes"
             ]
           }
         ]
@@ -50325,5 +50334,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:36:42.601Z"
+  "lastUpdated": "2026-12-21T08:37:08.338Z"
 }
