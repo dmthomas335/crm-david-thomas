@@ -50045,15 +50045,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-18",
-      "nextFollowUp": "2026-12-21",
+      "nextFollowUp": "2027-01-08",
       "notes": "Instagram interview link sent Dec 18, 2026",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-12-18",
       "addedAt": "2026-12-19T00:49:06.229Z",
       "muse": {
         "createdAt": "2026-12-19T00:49:06.229Z",
         "idempotencyKey": "b108506c-2b5a-4072-8f1c-f989ad7fd0fb",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "8b26f0b0-7687-4f9c-8e7b-071a4eefa88e",
+            "editedAt": "2026-12-21T11:51:13.486Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -50481,5 +50490,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T11:51:09.088Z"
+  "lastUpdated": "2026-12-21T11:51:13.486Z"
 }
