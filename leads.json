@@ -9145,9 +9145,9 @@
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-08-07",
-      "nextFollowUp": "2026-12-21",
-      "notes": "David T Page delete",
-      "lastModified": "2026-11-18",
+      "nextFollowUp": "2027-02-25",
+      "notes": "David T Page still trade. Feb 25: message her one last time about helping her with trading this year.",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-06-11",
       "addedAt": "2026-06-11T08:08:14.351Z",
       "muse": {
@@ -9164,6 +9164,14 @@
             "idempotencyKey": "035cb966-f4c1-4aa6-8dba-fa661c16b87d",
             "editedAt": "2026-11-18T13:27:17.397Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "carmen-rivera-stokes-feb25-20261221",
+            "editedAt": "2026-12-21T08:36:42.601Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -50317,5 +50325,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:36:07.555Z"
+  "lastUpdated": "2026-12-21T08:36:42.601Z"
 }
