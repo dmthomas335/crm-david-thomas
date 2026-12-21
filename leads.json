@@ -19969,9 +19969,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-22",
-      "nextFollowUp": "2026-12-21",
-      "notes": "Personal 513571 Ashley ",
-      "lastModified": "2026-12-10",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal 513571 Ashley delete",
+      "lastModified": "2026-12-21",
       "dateAdded": "2026-08-02",
       "addedAt": "2026-08-02T12:35:42.122Z",
       "customerSince": "2026-08-17",
@@ -19981,6 +19981,14 @@
             "idempotencyKey": "91d7e6dc-4169-46ff-aa12-e995bca25d15",
             "editedAt": "2026-12-10T11:48:57.723Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "scotty-thompson-delete-plus-week-20261221",
+            "editedAt": "2026-12-21T08:49:07.027Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -50418,5 +50426,5 @@
       "prospectUploadedAt": "2026-12-21T07:55:57.406Z"
     }
   ],
-  "lastUpdated": "2026-12-21T08:48:05.096Z"
+  "lastUpdated": "2026-12-21T08:49:07.028Z"
 }
