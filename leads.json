@@ -31201,11 +31201,22 @@
       "temperature": "Cold",
       "lastAction": "Nurture",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2027-01-29",
       "notes": "702923 Casmer \t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t cancelled Personal ",
-      "lastModified": "2026-10-28",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-09-25",
-      "addedAt": "2026-09-25T11:14:41.312Z"
+      "addedAt": "2026-09-25T11:14:41.312Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "luis-fu-20270129",
+            "editedAt": "2026-12-22T08:57:28.198Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mugvoo7e2nteh7n36o",
@@ -51076,5 +51087,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:54:54.509Z"
+  "lastUpdated": "2026-12-22T08:57:28.198Z"
 }
