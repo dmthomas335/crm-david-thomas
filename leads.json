@@ -47395,7 +47395,7 @@
     {
       "id": "mx5ywekdkeox04yagg5",
       "name": "Dutchie Dutch",
-      "email": "",
+      "email": "hoogiestrading@gmail.com",
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100001700272305",
       "source": "Facebook",
@@ -47418,6 +47418,13 @@
             "editedAt": "2026-12-22T11:06:38.499Z",
             "fields": [
               "status"
+            ]
+          },
+          {
+            "idempotencyKey": "dutchie-email-20261222",
+            "editedAt": "2026-12-22T11:06:42.800Z",
+            "fields": [
+              "email"
             ]
           }
         ]
@@ -51367,5 +51374,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:06:38.499Z"
+  "lastUpdated": "2026-12-22T11:06:42.800Z"
 }
