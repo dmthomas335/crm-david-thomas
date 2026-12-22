@@ -38720,14 +38720,14 @@
       "phone": "",
       "social": "https://www.facebook.com/daniel.dick.144",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal Birthday delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:16:23.732Z",
       "muse": {
@@ -38738,6 +38738,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-mvza8rhw0qbjpf5iiffp-20261222",
+            "editedAt": "2026-12-22T08:46:51.770Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51013,5 +51020,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:46:48.033Z"
+  "lastUpdated": "2026-12-22T08:46:51.770Z"
 }
