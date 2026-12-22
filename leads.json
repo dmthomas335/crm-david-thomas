@@ -46531,7 +46531,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-30",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2027-02-22",
       "notes": "Personal Paul Johnson 507447",
       "lastModified": "2026-12-22",
       "dateAdded": "2026-11-30",
@@ -46559,6 +46559,13 @@
             "editedAt": "2026-12-22T11:07:47.495Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "bill-fu-20270222",
+            "editedAt": "2026-12-22T11:07:51.042Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -51413,5 +51420,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:07:47.495Z"
+  "lastUpdated": "2026-12-22T11:07:51.042Z"
 }
