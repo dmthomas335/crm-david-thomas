@@ -46522,7 +46522,7 @@
     {
       "id": "mx38jgdq19nhn39v64c",
       "name": "Bill Soriano",
-      "email": "",
+      "email": "bill@sorianoblueprint.com",
       "phone": "",
       "social": "https://facebook.com/billsoriano",
       "source": "Facebook",
@@ -46545,6 +46545,13 @@
             "editedAt": "2026-12-22T11:07:38.960Z",
             "fields": [
               "status"
+            ]
+          },
+          {
+            "idempotencyKey": "bill-email-20261222",
+            "editedAt": "2026-12-22T11:07:43.558Z",
+            "fields": [
+              "email"
             ]
           }
         ]
@@ -51399,5 +51406,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:07:38.960Z"
+  "lastUpdated": "2026-12-22T11:07:43.558Z"
 }
