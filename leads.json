@@ -35145,14 +35145,14 @@
       "phone": "",
       "social": "https://www.facebook.com/AKABigAL",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-14",
       "addedAt": "2026-10-14T11:29:26.826Z",
       "muse": {
@@ -35162,6 +35162,13 @@
             "editedAt": "2026-11-21T11:11:09.658Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-mv8121ii4j5i7pqi09y-20261222b",
+            "editedAt": "2026-12-22T08:48:26.419Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51027,5 +51034,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:48:22.451Z"
+  "lastUpdated": "2026-12-22T08:48:26.419Z"
 }
