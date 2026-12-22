@@ -7233,11 +7233,22 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-10-05",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2027-01-25",
       "notes": "personal",
-      "lastModified": "2026-11-04",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-06-04",
-      "addedAt": "2026-06-04T10:30:52.899Z"
+      "addedAt": "2026-06-04T10:30:52.899Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "george-fu-20270125",
+            "editedAt": "2026-12-22T11:09:19.846Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mq0lthenq3rww75v1tq",
@@ -51434,5 +51445,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:09:15.125Z"
+  "lastUpdated": "2026-12-22T11:09:19.846Z"
 }
