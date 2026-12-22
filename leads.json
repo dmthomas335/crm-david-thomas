@@ -49988,15 +49988,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-17",
-      "nextFollowUp": "2026-12-24",
+      "nextFollowUp": "2027-01-25",
       "notes": "David T Page webinar sent Dec 17, 2026",
-      "lastModified": "2026-12-17",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-12-17",
       "addedAt": "2026-12-17T13:23:51.557Z",
       "muse": {
         "createdAt": "2026-12-17T13:23:51.557Z",
         "idempotencyKey": "907d533a-42e7-49ba-890d-3c30a9162e06",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "fu-muse-mxrlbp2f-jlh1fg-2027-01-25",
+            "editedAt": "2026-12-22T09:07:02.801Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -51212,5 +51221,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T09:06:55.942Z"
+  "lastUpdated": "2026-12-22T09:07:02.801Z"
 }
