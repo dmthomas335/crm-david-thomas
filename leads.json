@@ -50360,15 +50360,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-19",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2026-12-28",
       "notes": "Instagram interview link sent Dec 19, 2026",
-      "lastModified": "2026-12-19",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T14:12:10.467Z",
       "muse": {
         "createdAt": "2026-12-19T14:12:10.467Z",
         "idempotencyKey": "4aa58144-e4b7-45ae-8a42-77f2c0d5691e",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "ricky-fu-20261228",
+            "editedAt": "2026-12-22T08:54:54.509Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -51067,5 +51076,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:53:41.473Z"
+  "lastUpdated": "2026-12-22T08:54:54.509Z"
 }
