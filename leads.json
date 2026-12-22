@@ -38894,8 +38894,8 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
       "nextFollowUp": "2026-12-22",
-      "notes": "Personal Birthday still trade?",
-      "lastModified": "2026-11-18",
+      "notes": "Personal Birthday delete",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:17:57.463Z",
       "muse": {
@@ -38905,6 +38905,13 @@
             "editedAt": "2026-11-18T13:21:00.392Z",
             "fields": [
               "nextFollowUp",
+              "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "jeremy-notes-20261222",
+            "editedAt": "2026-12-22T11:09:11.387Z",
+            "fields": [
               "notes"
             ]
           }
@@ -51420,5 +51427,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:07:51.042Z"
+  "lastUpdated": "2026-12-22T11:09:11.387Z"
 }
