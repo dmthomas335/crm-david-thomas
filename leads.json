@@ -34862,14 +34862,14 @@
       "phone": "",
       "social": "https://www.facebook.com/gerard.kane.58",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-29",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-13",
       "addedAt": "2026-10-13T11:16:42.428Z",
       "muse": {
@@ -34879,6 +34879,13 @@
             "editedAt": "2026-11-21T11:11:03.835Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-mv6l5t189a8yp1rwzeg-20261222b",
+            "editedAt": "2026-12-22T08:48:22.451Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51020,5 +51027,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:46:51.770Z"
+  "lastUpdated": "2026-12-22T08:48:22.451Z"
 }
