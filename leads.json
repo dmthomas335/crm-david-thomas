@@ -45999,12 +45999,23 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
       "nextFollowUp": "2026-12-22",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-11-25",
+      "notes": "Personal still trade",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
       "prospectSourceId": "prospect-mwvztajv-9ui9hp",
-      "prospectUploadedAt": "2026-11-25T10:40:39.588Z"
+      "prospectUploadedAt": "2026-11-25T10:40:39.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "bday-notes-mwvztrilnhe2hewofg2",
+            "editedAt": "2026-12-22T11:04:36.893Z",
+            "fields": [
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mwvztril9kj4n4tsrwc",
@@ -51304,5 +51315,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:04:33.550Z"
+  "lastUpdated": "2026-12-22T11:04:36.893Z"
 }
