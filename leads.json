@@ -32520,14 +32520,14 @@
       "phone": "",
       "social": "https://www.facebook.com/russell.pearce.188",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-23",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal delete ",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-02",
       "addedAt": "2026-10-02T12:53:37.891Z",
       "muse": {
@@ -32553,6 +32553,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-muqys2xv4ljj2lbtczq-20261222",
+            "editedAt": "2026-12-22T08:46:44.340Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -50999,5 +51006,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:43:15.760Z"
+  "lastUpdated": "2026-12-22T08:46:44.340Z"
 }
