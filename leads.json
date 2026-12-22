@@ -3173,9 +3173,9 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-10-27",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2026-12-23",
       "notes": "joined 2WT. Approved in Abundance Trade House Discord on 2026-11-27 for 30 days; Jifu ID 682201, active Preferred Customer, enroller Steve Grant 507742, email irrdgroup@gmail.com, no autoship, last order Nov 27 2026 shipped",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-05-25",
       "addedAt": "2026-05-25T12:45:36.187Z",
       "videoSent": false,
@@ -3209,6 +3209,13 @@
           {
             "idempotencyKey": "luke-marshall-tomorrow-20261221",
             "editedAt": "2026-12-21T08:43:30.220Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "luke-fu-20261223",
+            "editedAt": "2026-12-22T08:51:15.819Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -51052,5 +51059,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:48:33.408Z"
+  "lastUpdated": "2026-12-22T08:51:15.819Z"
 }
