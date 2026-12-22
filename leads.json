@@ -38518,16 +38518,27 @@
       "phone": "",
       "social": "https://www.facebook.com/aurio.semedo",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-30",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-16",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-30",
-      "addedAt": "2026-10-30T11:37:29.327Z"
+      "addedAt": "2026-10-30T11:37:29.327Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "ni-mvuwe0hb7idel2161sp-20261222b",
+            "editedAt": "2026-12-22T08:48:33.408Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mvuwenfh9wdv00lfji",
@@ -51041,5 +51052,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:48:29.657Z"
+  "lastUpdated": "2026-12-22T08:48:33.408Z"
 }
