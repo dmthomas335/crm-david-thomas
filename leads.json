@@ -16609,9 +16609,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-26",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2027-01-06",
       "notes": "Personal Soriano 771169 no response",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-07-17",
       "addedAt": "2026-07-17T11:07:14.216Z",
       "customerSince": "2026-08-30",
@@ -16648,6 +16648,13 @@
           {
             "idempotencyKey": "peter-lazarus-tomorrow-20261221",
             "editedAt": "2026-12-21T08:51:50.439Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "peter-fu-20270106",
+            "editedAt": "2026-12-22T11:30:37.710Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -51445,5 +51452,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:09:19.846Z"
+  "lastUpdated": "2026-12-22T11:30:37.710Z"
 }
