@@ -25666,9 +25666,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-10-28",
-      "nextFollowUp": "2026-12-22",
-      "notes": "Personal Me 771304",
-      "lastModified": "2026-12-15",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal Me 771304 cancelled",
+      "lastModified": "2026-12-22",
       "customerSince": "2026-08-31",
       "dateAdded": "2026-08-31",
       "addedAt": "2026-08-31T11:09:24.731Z",
@@ -25685,6 +25685,14 @@
             "idempotencyKey": "21d36707-8fe3-4400-b990-049bb48b2aa5",
             "editedAt": "2026-12-15T09:16:49.498Z",
             "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "andre-cancel-fu1228",
+            "editedAt": "2026-12-22T08:53:41.473Z",
+            "fields": [
+              "notes",
               "nextFollowUp"
             ]
           }
@@ -51059,5 +51067,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:51:15.819Z"
+  "lastUpdated": "2026-12-22T08:53:41.473Z"
 }
