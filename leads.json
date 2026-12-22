@@ -32726,14 +32726,14 @@
       "phone": "",
       "social": "https://www.facebook.com/carl.w.kershaw",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-05",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-05",
       "addedAt": "2026-10-05T11:42:41.501Z",
       "muse": {
@@ -32744,6 +32744,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-muv6keotfa16c4endsh-20261222",
+            "editedAt": "2026-12-22T08:46:48.033Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51006,5 +51013,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:46:44.340Z"
+  "lastUpdated": "2026-12-22T08:46:48.033Z"
 }
