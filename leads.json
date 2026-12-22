@@ -46532,7 +46532,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-30",
       "nextFollowUp": "2026-12-22",
-      "notes": "Personal Birthday ",
+      "notes": "Personal Paul Johnson 507447",
       "lastModified": "2026-12-22",
       "dateAdded": "2026-11-30",
       "addedAt": "2026-11-30T12:19:06.288Z",
@@ -46552,6 +46552,13 @@
             "editedAt": "2026-12-22T11:07:43.558Z",
             "fields": [
               "email"
+            ]
+          },
+          {
+            "idempotencyKey": "bill-notes-20261222",
+            "editedAt": "2026-12-22T11:07:47.495Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -51406,5 +51413,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:07:43.558Z"
+  "lastUpdated": "2026-12-22T11:07:47.495Z"
 }
