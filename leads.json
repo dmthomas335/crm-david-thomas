@@ -38893,7 +38893,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-22",
+      "nextFollowUp": "2027-01-05",
       "notes": "Personal Birthday delete",
       "lastModified": "2026-12-22",
       "dateAdded": "2026-11-02",
@@ -38913,6 +38913,13 @@
             "editedAt": "2026-12-22T11:09:11.387Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "jeremy-fu-20270105",
+            "editedAt": "2026-12-22T11:09:15.125Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -51427,5 +51434,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T11:09:11.387Z"
+  "lastUpdated": "2026-12-22T11:09:15.125Z"
 }
