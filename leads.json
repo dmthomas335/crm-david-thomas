@@ -50802,15 +50802,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-21",
-      "nextFollowUp": "2026-12-24",
+      "nextFollowUp": "2027-01-15",
       "notes": "Dave Thomas Page webinar sent 2026-12-21. Replied 'Hi Dave, Sure' to the Test 3 video follow-up; Dave sent the webinar link himself.",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-12-21",
       "addedAt": "2026-12-21T23:20:04.128Z",
       "muse": {
         "createdAt": "2026-12-21T23:20:04.128Z",
         "idempotencyKey": "dee-asha-add-2026-12-21c",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "fu-muse-mxxwdu00-o8z51m-2027-01-15",
+            "editedAt": "2026-12-22T09:06:00.998Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -51094,5 +51103,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T09:05:30.938Z"
+  "lastUpdated": "2026-12-22T09:06:00.998Z"
 }
