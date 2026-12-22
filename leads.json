@@ -36289,14 +36289,14 @@
       "phone": "",
       "social": "https://www.facebook.com/ropuche",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
       "nextFollowUp": "2026-12-22",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-22",
       "dateAdded": "2026-10-20",
       "addedAt": "2026-10-20T11:16:11.122Z",
       "muse": {
@@ -36306,6 +36306,13 @@
             "editedAt": "2026-11-21T11:11:14.833Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ni-mvgl83jmn4324nm8sz-20261222b",
+            "editedAt": "2026-12-22T08:48:29.657Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51034,5 +51041,5 @@
       "prospectUploadedAt": "2026-12-22T08:25:17.577Z"
     }
   ],
-  "lastUpdated": "2026-12-22T08:48:26.419Z"
+  "lastUpdated": "2026-12-22T08:48:29.657Z"
 }
