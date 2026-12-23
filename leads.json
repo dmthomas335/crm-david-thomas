@@ -36760,9 +36760,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-02",
-      "nextFollowUp": "2026-12-23",
+      "nextFollowUp": "2027-02-15",
       "notes": "Personal Birthday still trade? delete ",
-      "lastModified": "2026-12-02",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-10-21",
       "addedAt": "2026-10-21T11:38:00.675Z",
       "muse": {
@@ -36772,6 +36772,13 @@
             "editedAt": "2026-12-02T10:40:55.843Z",
             "fields": [
               "notes",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "greg-stampley-followup-2027-02-15",
+            "editedAt": "2026-12-23T11:30:24.226Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -51549,5 +51556,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:30:19.710Z"
+  "lastUpdated": "2026-12-23T11:30:24.226Z"
 }
