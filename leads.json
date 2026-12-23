@@ -39107,13 +39107,13 @@
       "phone": "",
       "social": "https://www.facebook.com/altair.mclean",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-11-02",
-      "nextFollowUp": "2027-01-11",
-      "notes": "Personal delete",
+      "lastContact": "2026-12-23",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal webinar sent Dec 23, 2026",
       "lastModified": "2026-12-23",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:20:16.383Z",
@@ -39133,6 +39133,17 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "altair-webinar-sent-20261223",
+            "editedAt": "2026-12-23T16:44:44.545Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "nextFollowUp",
+              "lastContact",
+              "notes"
             ]
           }
         ]
@@ -51776,5 +51787,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:56:54.811Z"
+  "lastUpdated": "2026-12-23T16:44:44.545Z"
 }
