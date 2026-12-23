@@ -44312,9 +44312,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-20",
-      "nextFollowUp": "2026-12-23",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-11-20",
       "addedAt": "2026-11-20T12:18:50.232Z",
       "prospectSourceId": "prospect-mwoy47ys-oo3j1u",
@@ -44332,6 +44332,13 @@
           {
             "idempotencyKey": "44d617e5-805b-41f5-8066-d3ecc4ba552e",
             "editedAt": "2026-12-18T14:46:43.432Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "kyle-dunnam-followup-2027-01-11",
+            "editedAt": "2026-12-23T11:51:51.257Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -51726,5 +51733,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:48:45.019Z"
+  "lastUpdated": "2026-12-23T11:51:51.257Z"
 }
