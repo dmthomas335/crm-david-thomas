@@ -51011,15 +51011,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-20",
-      "nextFollowUp": "2026-12-23",
-      "notes": "webinar sent Dec 20, 2026 Dave Thomas Page",
-      "lastModified": "2026-12-20",
+      "nextFollowUp": "2027-01-11",
+      "notes": "webinar sent Dec 20, 2026 Dave T Page",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-12-20",
       "addedAt": "2026-12-20T11:07:41.431Z",
       "muse": {
         "createdAt": "2026-12-20T11:07:41.431Z",
         "idempotencyKey": "c176a45c-645c-48ca-9333-3a116ab0f64c",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "move-muse-mxvqs4xj-yk56ux-2026-12-23",
+            "editedAt": "2026-12-23T11:56:16.106Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -51750,5 +51760,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:56:11.773Z"
+  "lastUpdated": "2026-12-23T11:56:16.106Z"
 }
