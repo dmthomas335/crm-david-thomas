@@ -42215,14 +42215,14 @@
       "phone": "",
       "social": "https://facebook.com/neil.belgrave",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-13",
       "nextFollowUp": "2027-01-18",
       "notes": "Personal ",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-11-13",
       "addedAt": "2026-11-13T12:57:14.964Z",
       "prospectSourceId": "prospect-mwez5h8t-e1mbxr",
@@ -42250,6 +42250,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "neil-belgrave-not-interested-20261223",
+            "editedAt": "2026-12-23T20:25:03.168Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52067,5 +52074,5 @@
       "prospectUploadedAt": "2026-12-23T18:52:58.587Z"
     }
   ],
-  "lastUpdated": "2026-12-23T18:52:58.587Z"
+  "lastUpdated": "2026-12-23T20:25:03.169Z"
 }
