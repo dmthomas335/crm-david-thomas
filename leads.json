@@ -30552,14 +30552,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1FFLehcJoQ/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-12",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal still trade? delete ",
-      "lastModified": "2026-12-16",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-09-23",
       "addedAt": "2026-09-23T10:47:42.158Z",
       "muse": {
@@ -30583,6 +30583,13 @@
             "editedAt": "2026-12-16T08:36:36.019Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "not-interested-Edward-Nichols-2026-12-23",
+            "editedAt": "2026-12-23T11:30:08.780Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51521,5 +51528,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T10:47:04.717Z"
+  "lastUpdated": "2026-12-23T11:30:08.781Z"
 }
