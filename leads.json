@@ -51044,15 +51044,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-20",
-      "nextFollowUp": "2026-12-23",
+      "nextFollowUp": "2027-01-07",
       "notes": "Dave T Page webinar link sent 2026-12-20; replied TRADING to Test 3 campaign",
-      "lastModified": "2026-12-20",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-12-20",
       "addedAt": "2026-12-20T22:29:35.920Z",
       "muse": {
         "createdAt": "2026-12-20T22:29:35.920Z",
         "idempotencyKey": "c0060dbe-e4b6-47ac-8e64-12ac3259294e",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "jason-wright-followup-2027-01-07",
+            "editedAt": "2026-12-23T11:56:26.866Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -51760,5 +51769,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:56:16.106Z"
+  "lastUpdated": "2026-12-23T11:56:26.866Z"
 }
