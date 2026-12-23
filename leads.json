@@ -38753,14 +38753,14 @@
       "phone": "",
       "social": "https://www.facebook.com/miguel.naranjo.1614",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal Birthday delete ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:14:30.739Z",
       "muse": {
@@ -38771,6 +38771,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "not-interested-Mikey-Naranjo-2026-12-23",
+            "editedAt": "2026-12-23T11:30:19.710Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51542,5 +51549,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:30:15.708Z"
+  "lastUpdated": "2026-12-23T11:30:19.710Z"
 }
