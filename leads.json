@@ -52072,7 +52072,30 @@
       "addedAt": "2026-12-23T18:52:58.587Z",
       "prospectSourceId": "prospect-my0hq61h-82sjmx",
       "prospectUploadedAt": "2026-12-23T18:52:58.587Z"
+    },
+    {
+      "id": "muse-my0lqoqa-47j5cm",
+      "name": "Nik Carney",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/nik.carney.7",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-23",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Facebook webinar sent Dec 23, 2026 Dave Thomas Page",
+      "lastModified": "2026-12-23",
+      "dateAdded": "2026-12-23",
+      "addedAt": "2026-12-23T20:45:26.552Z",
+      "muse": {
+        "createdAt": "2026-12-23T20:45:26.552Z",
+        "idempotencyKey": "nik-carney-sent-video-20261223",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-23T20:25:03.169Z"
+  "lastUpdated": "2026-12-23T20:45:27.233Z"
 }
