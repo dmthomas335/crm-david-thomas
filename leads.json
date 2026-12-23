@@ -31583,16 +31583,27 @@
       "phone": "",
       "social": "https://www.facebook.com/tom.webb.3363334",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-06",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-06",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-09-25",
-      "addedAt": "2026-09-25T12:07:31.201Z"
+      "addedAt": "2026-09-25T12:07:31.201Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "not-interested-Tom-Webb-2026-12-23",
+            "editedAt": "2026-12-23T11:35:16.604Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mul69wsk4xjw8qzvykl",
@@ -51556,5 +51567,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:30:24.226Z"
+  "lastUpdated": "2026-12-23T11:35:16.604Z"
 }
