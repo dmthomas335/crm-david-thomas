@@ -39268,14 +39268,14 @@
       "phone": "",
       "social": "https://www.facebook.com/andrew.bedwell.12",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-03",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal Birthday Personal Birthday still trade?",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-11-03",
       "addedAt": "2026-11-03T12:42:29.895Z",
       "muse": {
@@ -39286,6 +39286,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "not-interested-Andrew-Bedwell-2026-12-23",
+            "editedAt": "2026-12-23T11:35:24.345Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51574,5 +51581,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:35:20.137Z"
+  "lastUpdated": "2026-12-23T11:35:24.345Z"
 }
