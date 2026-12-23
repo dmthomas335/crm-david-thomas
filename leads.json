@@ -32483,14 +32483,14 @@
       "phone": "",
       "social": "https://www.facebook.com/william.f.jones.10",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-02",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal delete ",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-10-02",
       "addedAt": "2026-10-02T12:49:43.463Z",
       "muse": {
@@ -32501,6 +32501,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "not-interested-William-F-Jones-2026-12-23",
+            "editedAt": "2026-12-23T11:30:15.708Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51535,5 +51542,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:30:12.327Z"
+  "lastUpdated": "2026-12-23T11:30:15.708Z"
 }
