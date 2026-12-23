@@ -36663,14 +36663,14 @@
       "phone": "",
       "social": "https://www.facebook.com/tony.scar.395",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
       "nextFollowUp": "2026-12-23",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-21",
+      "lastModified": "2026-12-23",
       "dateAdded": "2026-10-21",
       "addedAt": "2026-10-21T11:36:26.882Z",
       "muse": {
@@ -36680,6 +36680,13 @@
             "editedAt": "2026-11-21T11:11:20.124Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "not-interested-Anthony-Scarbrough-2026-12-23",
+            "editedAt": "2026-12-23T11:35:20.137Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -51567,5 +51574,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-23T11:35:16.604Z"
+  "lastUpdated": "2026-12-23T11:35:20.137Z"
 }
