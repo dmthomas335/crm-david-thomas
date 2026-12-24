@@ -52095,7 +52095,30 @@
         "idempotencyKey": "nik-carney-sent-video-20261223",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-my1idd3b-x5ok8m",
+      "name": "Ernesto Andrade",
+      "email": "blazingrapture@proton.me",
+      "phone": "",
+      "social": "",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-24",
+      "nextFollowUp": "2026-12-29",
+      "notes": "Dave T Page came through the Page flow Dec 24, 2026 and gave his email for the info",
+      "lastModified": "2026-12-24",
+      "dateAdded": "2026-12-24",
+      "addedAt": "2026-12-24T11:58:52.269Z",
+      "muse": {
+        "createdAt": "2026-12-24T11:58:52.269Z",
+        "idempotencyKey": "ernesto-andrade-20261224",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-23T20:45:27.233Z"
+  "lastUpdated": "2026-12-24T11:58:52.753Z"
 }
