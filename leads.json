@@ -2200,10 +2200,10 @@
       "status": "Customer",
       "temperature": "Hot",
       "lastAction": "Closed",
-      "lastContact": "2026-10-08",
-      "nextFollowUp": "2027-01-25",
-      "notes": "Joined as 2WT customer / IG 509527 cancelled ",
-      "lastModified": "2026-12-03",
+      "lastContact": "2026-12-24",
+      "nextFollowUp": "2026-12-29",
+      "notes": "Joined as 2WT customer / IG 509527 cancelled / Active customer again, per Dave Dec 24, 2026",
+      "lastModified": "2026-12-24",
       "dateAdded": "2026-05-23",
       "addedAt": "2026-05-23T11:20:20.713Z",
       "videoSent": true,
@@ -2215,6 +2215,16 @@
             "editedAt": "2026-12-03T13:06:16.059Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "mark-whitworth-active-20261224",
+            "editedAt": "2026-12-24T14:27:16.720Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "lastContact",
+              "notes"
             ]
           }
         ]
@@ -52120,5 +52130,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-24T11:58:52.753Z"
+  "lastUpdated": "2026-12-24T14:27:16.721Z"
 }
