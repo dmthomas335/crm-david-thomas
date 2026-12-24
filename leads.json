@@ -224,12 +224,25 @@
       "status": "Not Interested",
       "temperature": "Warm",
       "lastAction": "Nurture",
-      "lastContact": "2026-07-23",
-      "nextFollowUp": null,
-      "notes": "sent biz pres / personal",
-      "lastModified": "2026-10-06",
+      "lastContact": "2026-12-24",
+      "nextFollowUp": "2026-12-30",
+      "notes": "sent biz pres / personal / Dave sent The Blank Slate Trader PDF on personal Messenger Dec 24, 2026",
+      "lastModified": "2026-12-24",
       "dateAdded": "2026-05-18",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "jennifer-hinton-followup-20261224",
+            "editedAt": "2026-12-24T14:34:37.509Z",
+            "fields": [
+              "nextFollowUp",
+              "lastContact",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpbfuu65qjv1yym2ur",
@@ -52145,5 +52158,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-24T14:31:47.924Z"
+  "lastUpdated": "2026-12-24T14:34:37.509Z"
 }
