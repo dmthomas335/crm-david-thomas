@@ -52163,7 +52163,30 @@
         "idempotencyKey": "ernesto-andrade-20261224",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-my1sa9cq-dydmls",
+      "name": "Hosea Dixon",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/hosea.dixon.1",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-24",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Webinar sent Dec 24, 2026, David T Page. He asked for the new information and Dave sent the ShowTell webinar link himself.",
+      "lastModified": "2026-12-24",
+      "dateAdded": "2026-12-24",
+      "addedAt": "2026-12-24T16:36:23.614Z",
+      "muse": {
+        "createdAt": "2026-12-24T16:36:23.614Z",
+        "idempotencyKey": "hosea-dixon-add-2026-12-24",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-24T14:49:08.287Z"
+  "lastUpdated": "2026-12-24T16:36:24.117Z"
 }
