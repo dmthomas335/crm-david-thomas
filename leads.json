@@ -221,7 +221,7 @@
       "phone": "",
       "social": "https://www.facebook.com/jennifer.hinton.921",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-12-24",
@@ -239,6 +239,13 @@
               "nextFollowUp",
               "lastContact",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "jennifer-hinton-sent-video-20261224",
+            "editedAt": "2026-12-24T14:49:08.287Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52158,5 +52165,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-24T14:34:37.509Z"
+  "lastUpdated": "2026-12-24T14:49:08.287Z"
 }
