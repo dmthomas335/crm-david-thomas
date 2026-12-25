@@ -23187,14 +23187,14 @@
       "phone": "",
       "social": "https://www.facebook.com/johnathan.whiteman",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-08-17",
+      "lastContact": "2026-12-25",
       "nextFollowUp": "2027-02-09",
-      "notes": "Personal ",
-      "lastModified": "2026-12-02",
+      "notes": "Personal Dave sent The Blank Slate Trader PDF himself on personal Messenger Dec 25, 2026.",
+      "lastModified": "2026-12-25",
       "dateAdded": "2026-08-17",
       "addedAt": "2026-08-17T12:39:37.962Z",
       "muse": {
@@ -23204,6 +23204,16 @@
             "editedAt": "2026-12-02T10:52:35.446Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "johnathan-sw-sentvideo-20261225",
+            "editedAt": "2026-12-25T11:41:18.229Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "lastContact",
+              "notes"
             ]
           }
         ]
@@ -52285,5 +52295,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-25T11:41:14.570Z"
+  "lastUpdated": "2026-12-25T11:41:18.229Z"
 }
