@@ -52251,7 +52251,30 @@
         "idempotencyKey": "d2d9fd15-f1f9-4323-9053-2a56be01a416",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-my2x6ayd-rlhtm4",
+      "name": "Mitranand Bipat",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/mitranand.bipat.7",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-25",
+      "nextFollowUp": null,
+      "notes": "Personal Dave sent The Blank Slate Trader PDF himself on personal Messenger Dec 25, 2026 after Mitranand commented GUIDE.",
+      "lastModified": "2026-12-25",
+      "dateAdded": "2026-12-25",
+      "addedAt": "2026-12-25T11:41:03.348Z",
+      "muse": {
+        "createdAt": "2026-12-25T11:41:03.348Z",
+        "idempotencyKey": "360c6877-cf2b-4fdb-90e4-fb86fca59c0b",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-25T11:30:14.463Z"
+  "lastUpdated": "2026-12-25T11:41:03.842Z"
 }
