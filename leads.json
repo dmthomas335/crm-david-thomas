@@ -19791,16 +19791,31 @@
       "phone": "",
       "social": "https://www.facebook.com/synicka.nash",
       "source": "Facebook",
-      "status": "Not Interested",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
-      "lastContact": "2026-07-31",
-      "nextFollowUp": null,
-      "notes": "Personal ",
-      "lastModified": "2026-08-31",
+      "lastContact": "2026-12-25",
+      "nextFollowUp": "2026-12-28",
+      "notes": "Personal Interview link sent Dec 25, 2026, Instagram. She replied Yes please to the interview video offer Dec 24, 2026.",
+      "lastModified": "2026-12-25",
       "dateAdded": "2026-07-31",
-      "addedAt": "2026-07-31T14:24:57.480Z"
+      "addedAt": "2026-07-31T14:24:57.480Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "synicka-nash-interview-20261225",
+            "editedAt": "2026-12-25T11:10:20.009Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "lastContact",
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "ms91bdsjm4r9okkp6o",
@@ -52203,5 +52218,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-24T19:53:15.740Z"
+  "lastUpdated": "2026-12-25T11:10:20.009Z"
 }
