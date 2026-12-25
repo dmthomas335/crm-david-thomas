@@ -52228,7 +52228,30 @@
         "idempotencyKey": "hosea-dixon-add-2026-12-24",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-my2wsdxx-imj9qe",
+      "name": "Mateo Tasler",
+      "email": "Mtasler1997@gmail.com",
+      "phone": "",
+      "social": "https://www.facebook.com/mateo.tasler",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-25",
+      "nextFollowUp": null,
+      "notes": "Added Dec 25, 2026 at Dave instruction. Dave Thomas Page contact, campaign ledger row 4563. Email given by Dave.",
+      "lastModified": "2026-12-25",
+      "dateAdded": "2026-12-25",
+      "addedAt": "2026-12-25T11:30:14.010Z",
+      "muse": {
+        "createdAt": "2026-12-25T11:30:14.010Z",
+        "idempotencyKey": "d2d9fd15-f1f9-4323-9053-2a56be01a416",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-25T11:25:07.459Z"
+  "lastUpdated": "2026-12-25T11:30:14.463Z"
 }
