@@ -52264,7 +52264,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-25",
-      "nextFollowUp": null,
+      "nextFollowUp": "2026-12-28",
       "notes": "Personal Dave sent The Blank Slate Trader PDF himself on personal Messenger Dec 25, 2026 after Mitranand commented GUIDE.",
       "lastModified": "2026-12-25",
       "dateAdded": "2026-12-25",
@@ -52272,9 +52272,18 @@
       "muse": {
         "createdAt": "2026-12-25T11:41:03.348Z",
         "idempotencyKey": "360c6877-cf2b-4fdb-90e4-fb86fca59c0b",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "mitranand-bipat-followup-20261225",
+            "editedAt": "2026-12-25T11:41:14.570Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     }
   ],
-  "lastUpdated": "2026-12-25T11:41:03.842Z"
+  "lastUpdated": "2026-12-25T11:41:14.570Z"
 }
