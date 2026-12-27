@@ -20721,9 +20721,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2026-12-28",
+      "nextFollowUp": "2027-01-04",
       "notes": "Personal Me 766170 cancelled",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-27",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
       "addedAt": "2026-08-06T11:03:22.352Z",
@@ -20732,6 +20732,13 @@
           {
             "idempotencyKey": "6421af05-468f-4425-a2dd-3e28f9df8b18",
             "editedAt": "2026-11-18T10:05:24.915Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "d7569e92-a1f6-402d-907d-627b86c92491",
+            "editedAt": "2026-12-27T12:26:18.088Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -52303,5 +52310,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-25T12:32:18.187Z"
+  "lastUpdated": "2026-12-27T12:26:18.088Z"
 }
