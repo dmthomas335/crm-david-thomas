@@ -39287,9 +39287,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-23",
-      "nextFollowUp": "2026-12-28",
-      "notes": "Personal webinar sent Dec 23, 2026",
-      "lastModified": "2026-12-23",
+      "nextFollowUp": "2027-01-01",
+      "notes": "Personal webinar sent Dec 23, 2026 Delete",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:20:16.383Z",
       "muse": {
@@ -39318,6 +39318,14 @@
               "videoSent",
               "nextFollowUp",
               "lastContact",
+              "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "20efb890-921e-47c8-a614-5244dd2e310f",
+            "editedAt": "2026-12-28T12:11:31.110Z",
+            "fields": [
+              "nextFollowUp",
               "notes"
             ]
           }
@@ -52973,5 +52981,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:10:46.582Z"
+  "lastUpdated": "2026-12-28T12:11:31.110Z"
 }
