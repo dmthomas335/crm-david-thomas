@@ -51447,14 +51447,14 @@
       "phone": "",
       "social": "https://www.instagram.com/tylertruckingllc",
       "source": "Instagram",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-19",
       "nextFollowUp": "2026-12-28",
       "notes": "Instagram interview link sent Dec 19, 2026",
-      "lastModified": "2026-12-22",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-19",
       "addedAt": "2026-12-19T14:12:10.467Z",
       "muse": {
@@ -51467,6 +51467,13 @@
             "editedAt": "2026-12-22T08:54:54.509Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a65ec00d-562b-43ca-b929-4cf77862d234",
+            "editedAt": "2026-12-28T12:14:48.839Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -53005,5 +53012,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:13:27.214Z"
+  "lastUpdated": "2026-12-28T12:14:48.839Z"
 }
