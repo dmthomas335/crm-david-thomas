@@ -51867,15 +51867,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-21",
-      "nextFollowUp": "2026-12-28",
+      "nextFollowUp": "2027-01-05",
       "notes": "Personal sent webinar sent interview",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-21",
       "addedAt": "2026-12-21T14:50:28.894Z",
       "muse": {
         "createdAt": "2026-12-21T14:50:28.894Z",
         "idempotencyKey": "lisamarie-williams-add-20261221",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "dd90b4b2-b254-43e4-82ae-cc0956523ee4",
+            "editedAt": "2026-12-28T12:10:46.582Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -52964,5 +52973,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:10:42.758Z"
+  "lastUpdated": "2026-12-28T12:10:46.582Z"
 }
