@@ -49312,9 +49312,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-08",
-      "nextFollowUp": "2026-12-28",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-10",
+      "nextFollowUp": "2027-02-15",
+      "notes": "Personal Still Trading",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-08",
       "addedAt": "2026-12-08T11:19:14.083Z",
       "prospectSourceId": "prospect-mxelwuxo-7m3lgd",
@@ -49326,6 +49326,14 @@
             "editedAt": "2026-12-10T19:48:24.883Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "4ecead76-3a68-492b-a783-c99d5d1198bb",
+            "editedAt": "2026-12-28T12:10:09.627Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -52891,5 +52899,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:10:04.907Z"
+  "lastUpdated": "2026-12-28T12:10:09.628Z"
 }
