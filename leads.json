@@ -41111,14 +41111,14 @@
       "phone": "",
       "social": "https://facebook.com/david.tillis.12",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-10",
       "addedAt": "2026-11-10T09:47:03.723Z",
       "muse": {
@@ -41129,6 +41129,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "d2659d55-3c2e-42e3-a551-c9f67977a1ca",
+            "editedAt": "2026-12-28T11:06:49.014Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52422,5 +52429,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:44.720Z"
+  "lastUpdated": "2026-12-28T11:06:49.014Z"
 }
