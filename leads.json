@@ -20144,14 +20144,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1DoKPtki3n/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-22",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal 513571 Ashley delete",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-08-02",
       "addedAt": "2026-08-02T12:35:42.122Z",
       "customerSince": "2026-08-17",
@@ -20170,6 +20170,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7a3aaac9-243d-41dc-8bb7-fb64287f3c1e",
+            "editedAt": "2026-12-28T11:03:46.142Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52317,5 +52324,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:03:42.370Z"
+  "lastUpdated": "2026-12-28T11:03:46.145Z"
 }
