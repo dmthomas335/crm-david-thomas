@@ -40313,14 +40313,14 @@
       "phone": "",
       "social": "https://www.facebook.com/nbrammeier",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday still trade?",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-05",
       "addedAt": "2026-11-05T12:21:31.744Z",
       "muse": {
@@ -40338,6 +40338,13 @@
             "editedAt": "2026-12-10T19:48:21.215Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ac8b5c4a-92f7-4af1-bd30-2e3e9f3565e1",
+            "editedAt": "2026-12-28T11:06:17.939Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52373,5 +52380,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:13.514Z"
+  "lastUpdated": "2026-12-28T11:06:17.939Z"
 }
