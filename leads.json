@@ -21428,11 +21428,22 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-09-09",
-      "nextFollowUp": null,
+      "nextFollowUp": "2027-01-13",
       "notes": "Personal 518898 Ashley Cancelled\n",
-      "lastModified": "2026-10-09",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-08-07",
-      "addedAt": "2026-08-07T12:43:11.341Z"
+      "addedAt": "2026-08-07T12:43:11.341Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "f099c310-ac34-455a-8e3f-69bdc688f5ed",
+            "editedAt": "2026-12-28T12:10:33.978Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "msn4zrx5q8pu6i2q1m",
@@ -52935,5 +52946,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:10:20.290Z"
+  "lastUpdated": "2026-12-28T12:10:33.978Z"
 }
