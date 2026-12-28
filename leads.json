@@ -20970,14 +20970,14 @@
       "phone": "",
       "social": "https://www.facebook.com/david.isaly.3",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-08-06",
       "nextFollowUp": "2026-12-28",
       "notes": "MAM 512377 Check Sub cancelled delete cancel",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-28",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
       "addedAt": "2026-08-06T12:20:33.826Z",
@@ -21004,6 +21004,13 @@
             "editedAt": "2026-12-21T08:49:10.699Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "2ac97095-35f8-4c55-8335-7db078a60c02",
+            "editedAt": "2026-12-28T11:03:49.798Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52324,5 +52331,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:03:46.145Z"
+  "lastUpdated": "2026-12-28T11:03:49.798Z"
 }
