@@ -49085,9 +49085,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-24",
-      "nextFollowUp": "2026-12-28",
-      "notes": "Personal Birthday Dave sent The Blank Slate Trader PDF himself on personal Messenger Dec 24, 2026.",
-      "lastModified": "2026-12-24",
+      "nextFollowUp": "2027-02-12",
+      "notes": "Personal Still Trading Dave sent The Blank Slate Trader PDF himself on personal Messenger Dec 24, 2026.",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-07",
       "addedAt": "2026-12-07T12:02:43.065Z",
       "prospectSourceId": "prospect-mxd810zy-6re9g5",
@@ -49101,6 +49101,14 @@
               "status",
               "videoSent",
               "lastContact",
+              "nextFollowUp",
+              "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "d4d341cd-5f88-4efd-9acf-e7937058e8c2",
+            "editedAt": "2026-12-28T12:10:04.907Z",
+            "fields": [
               "nextFollowUp",
               "notes"
             ]
@@ -52883,5 +52891,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:09:57.024Z"
+  "lastUpdated": "2026-12-28T12:10:04.907Z"
 }
