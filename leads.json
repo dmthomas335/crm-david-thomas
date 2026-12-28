@@ -50350,9 +50350,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-16",
-      "nextFollowUp": "2026-12-28",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal 735969 Jeffrey Casmer 507486",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-16",
       "addedAt": "2026-12-16T08:17:18.092Z",
       "muse": {
@@ -50363,6 +50363,13 @@
           {
             "idempotencyKey": "36466c6c-eef2-4fcb-bc3d-cc88f9fe8b03",
             "editedAt": "2026-12-18T11:30:11.283Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "2a4dfaad-1bbb-4c20-b9fb-d1d670835007",
+            "editedAt": "2026-12-28T11:43:36.549Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -52750,5 +52757,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T11:42:26.926Z"
+  "lastUpdated": "2026-12-28T11:43:36.549Z"
 }
