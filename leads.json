@@ -48606,9 +48606,9 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-04",
-      "nextFollowUp": "2026-12-28",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-08",
+      "nextFollowUp": "2027-02-09",
+      "notes": "Personal Still Trading",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-04",
       "addedAt": "2026-12-04T12:12:47.674Z",
       "prospectSourceId": "prospect-mx8y2bh6-ljtwq5",
@@ -48620,6 +48620,14 @@
             "editedAt": "2026-12-09T00:15:53.095Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ca74f82e-f5b6-42d7-b491-6eacd6e244f2",
+            "editedAt": "2026-12-28T12:09:48.958Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -52851,5 +52859,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:09:45.004Z"
+  "lastUpdated": "2026-12-28T12:09:48.958Z"
 }
