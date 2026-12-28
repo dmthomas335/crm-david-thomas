@@ -40035,14 +40035,14 @@
       "phone": "",
       "social": "https://www.facebook.com/drich1963",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-24",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-05",
       "addedAt": "2026-11-05T12:18:55.094Z",
       "muse": {
@@ -40053,6 +40053,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "b4372a63-7d7e-4a0e-808f-1c0ffb2899b0",
+            "editedAt": "2026-12-28T11:06:09.131Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52359,5 +52366,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:04.437Z"
+  "lastUpdated": "2026-12-28T11:06:09.131Z"
 }
