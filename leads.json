@@ -52274,20 +52274,29 @@
       "phone": "",
       "social": "https://www.instagram.com/bigsboy2",
       "source": "Instagram",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-23",
       "nextFollowUp": "2026-12-28",
       "notes": "Instagram bigsboy2 webinar sent Dave Thomas Page",
-      "lastModified": "2026-12-23",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-23",
       "addedAt": "2026-12-23T10:47:04.201Z",
       "muse": {
         "createdAt": "2026-12-23T10:47:04.201Z",
         "idempotencyKey": "bigsboy2-sent-video-2026-12-23",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "a8322d15-658b-4064-9521-ed4777aaa0e2",
+            "editedAt": "2026-12-28T12:15:10.259Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
       }
     },
     {
@@ -53012,5 +53021,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:14:48.839Z"
+  "lastUpdated": "2026-12-28T12:15:10.259Z"
 }
