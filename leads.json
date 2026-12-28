@@ -39162,14 +39162,14 @@
       "phone": "",
       "social": "https://www.facebook.com/jerremy.hague",
       "source": "Facebook",
-      "status": "New Lead",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
-      "lastAction": "Initial Contact",
-      "lastContact": "2026-11-02",
-      "nextFollowUp": "2027-01-05",
-      "notes": "Personal Birthday delete",
-      "lastModified": "2026-12-22",
+      "lastAction": "Webinar link sent",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": "2026-12-31",
+      "notes": "Personal Birthday delete; Webinar sent, personal Messenger, 2026-12-28",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:17:57.463Z",
       "muse": {
@@ -39194,6 +39194,18 @@
             "editedAt": "2026-12-22T11:09:15.125Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "0a16a4e7-8816-48fd-a577-292c182335fa",
+            "editedAt": "2026-12-28T17:51:17.676Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "nextFollowUp",
+              "notes",
+              "lastAction",
+              "lastContact"
             ]
           }
         ]
@@ -53071,5 +53083,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T17:17:23.716Z"
+  "lastUpdated": "2026-12-28T17:51:17.677Z"
 }
