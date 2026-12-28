@@ -34481,14 +34481,14 @@
       "phone": "",
       "social": "https://www.facebook.com/kon.kippo",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-28",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal 780136 MAM Check sub cancelled",
-      "lastModified": "2026-12-18",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-10-09",
       "addedAt": "2026-10-09T09:28:53.353Z",
       "customerSince": "2026-10-28",
@@ -34514,6 +34514,13 @@
             "editedAt": "2026-12-18T11:32:16.811Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "286fd32f-d38d-4f94-8d29-bd04247d04b1",
+            "editedAt": "2026-12-28T11:13:56.464Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52729,5 +52736,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T11:10:25.897Z"
+  "lastUpdated": "2026-12-28T11:13:56.464Z"
 }
