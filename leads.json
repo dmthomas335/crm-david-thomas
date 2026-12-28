@@ -40763,14 +40763,14 @@
       "phone": "",
       "social": "https://facebook.com/Chris.Hot.Chocolate.Smith",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-09",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-23",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-09",
       "addedAt": "2026-11-09T12:58:11.597Z",
       "muse": {
@@ -40781,6 +40781,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "142f124e-da57-4165-85b5-1cca59874b39",
+            "editedAt": "2026-12-28T11:06:31.522Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52394,5 +52401,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:27.289Z"
+  "lastUpdated": "2026-12-28T11:06:31.522Z"
 }
