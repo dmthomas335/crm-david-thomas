@@ -19843,14 +19843,14 @@
       "phone": "",
       "social": "https://www.facebook.com/synicka.nash",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-25",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Interview link sent Dec 25, 2026, Instagram. She replied Yes please to the interview video offer Dec 24, 2026.",
-      "lastModified": "2026-12-25",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-07-31",
       "addedAt": "2026-07-31T14:24:57.480Z",
       "muse": {
@@ -19864,6 +19864,13 @@
               "lastContact",
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "207c588e-18d7-4151-b1f7-657a458b8e3e",
+            "editedAt": "2026-12-28T12:11:47.918Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52981,5 +52988,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:11:31.110Z"
+  "lastUpdated": "2026-12-28T12:11:47.918Z"
 }
