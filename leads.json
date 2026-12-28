@@ -53046,7 +53046,30 @@
       "addedAt": "2026-12-28T11:10:25.897Z",
       "prospectSourceId": "prospect-my76eknm-rjmp51",
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
+    },
+    {
+      "id": "muse-my7jidqj-da1j8l",
+      "name": "Molly Bennett",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/molly.bennett.31/",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Webinar link sent",
+      "lastContact": "2026-12-28",
+      "nextFollowUp": "2026-12-31",
+      "notes": "Webinar sent, Dave Thomas Page, Test 4",
+      "lastModified": "2026-12-28",
+      "dateAdded": "2026-12-28",
+      "addedAt": "2026-12-28T17:17:23.049Z",
+      "muse": {
+        "createdAt": "2026-12-28T17:17:23.049Z",
+        "idempotencyKey": "611c48bd-9464-440c-bd06-11a8af35af99",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-28T12:17:08.645Z"
+  "lastUpdated": "2026-12-28T17:17:23.716Z"
 }
