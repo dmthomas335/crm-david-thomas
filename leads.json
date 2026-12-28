@@ -52251,20 +52251,29 @@
       "phone": "",
       "social": "https://www.instagram.com/nextlvl_homepros",
       "source": "Instagram",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-22",
       "nextFollowUp": "2026-12-28",
       "notes": "Instagram nextlvl_homepros webinar sent Dave Thomas Page",
-      "lastModified": "2026-12-22",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-22",
       "addedAt": "2026-12-22T23:39:44.138Z",
       "muse": {
         "createdAt": "2026-12-22T23:39:44.138Z",
         "idempotencyKey": "moody-nextlvl-sent-video-2026-12-22",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "359ffc0e-cb70-47b5-ba55-fe74f13148b2",
+            "editedAt": "2026-12-28T12:15:36.182Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
       }
     },
     {
@@ -53021,5 +53030,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:15:10.259Z"
+  "lastUpdated": "2026-12-28T12:15:36.182Z"
 }
