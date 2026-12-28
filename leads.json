@@ -40072,14 +40072,14 @@
       "phone": "",
       "social": "https://www.facebook.com/kimberly.stone.7370",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-05",
       "addedAt": "2026-11-05T12:19:18.860Z",
       "muse": {
@@ -40090,6 +40090,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "a85594a3-34cf-4418-b434-d4198fe91030",
+            "editedAt": "2026-12-28T11:06:13.514Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52366,5 +52373,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:09.131Z"
+  "lastUpdated": "2026-12-28T11:06:13.514Z"
 }
