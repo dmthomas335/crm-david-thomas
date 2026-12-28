@@ -52604,20 +52604,29 @@
       "phone": "",
       "social": "https://www.facebook.com/nik.carney.7",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-23",
       "nextFollowUp": "2026-12-28",
       "notes": "Facebook webinar sent Dec 23, 2026 Dave Thomas Page",
-      "lastModified": "2026-12-23",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-23",
       "addedAt": "2026-12-23T20:45:26.552Z",
       "muse": {
         "createdAt": "2026-12-23T20:45:26.552Z",
         "idempotencyKey": "nik-carney-sent-video-20261223",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "14c9b410-1e53-401c-9546-498507d624c5",
+            "editedAt": "2026-12-28T12:17:08.645Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
       }
     },
     {
@@ -53039,5 +53048,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:16:31.799Z"
+  "lastUpdated": "2026-12-28T12:17:08.645Z"
 }
