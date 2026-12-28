@@ -3044,12 +3044,23 @@
       "temperature": "Hot",
       "lastAction": "Nurture",
       "lastContact": "2026-09-24",
-      "nextFollowUp": null,
+      "nextFollowUp": "2027-01-05",
       "notes": "Message on TG / joined as 2WT customer",
-      "lastModified": "2026-10-29",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-05-25",
       "addedAt": "2026-05-25T11:29:35.343Z",
-      "videoSent": true
+      "videoSent": true,
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "824ed912-a83c-4144-abe1-d26d5d520b8c",
+            "editedAt": "2026-12-28T12:10:42.758Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpl4k1qo1zvq56l3pka",
@@ -52953,5 +52964,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:10:38.047Z"
+  "lastUpdated": "2026-12-28T12:10:42.758Z"
 }
