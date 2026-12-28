@@ -16243,14 +16243,14 @@
       "phone": "",
       "social": "https://www.facebook.com/mario.carrasquillo.5",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-23",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal sent webinar delete",
-      "lastModified": "2026-12-14",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-07-14",
       "addedAt": "2026-07-14T11:02:44.942Z",
       "muse": {
@@ -16293,6 +16293,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "72cb33ee-6f70-4e87-bb19-f265460c65dc",
+            "editedAt": "2026-12-28T11:03:42.370Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52310,5 +52317,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-27T12:26:18.088Z"
+  "lastUpdated": "2026-12-28T11:03:42.370Z"
 }
