@@ -40483,14 +40483,14 @@
       "phone": "",
       "social": "https://facebook.com/sarah.throop",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-09",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal still trade? ",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-09",
       "addedAt": "2026-11-09T12:53:14.802Z",
       "muse": {
@@ -40508,6 +40508,13 @@
             "editedAt": "2026-12-09T00:15:49.268Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "ffe11073-a875-4a21-9117-460e94f0bf54",
+            "editedAt": "2026-12-28T11:06:27.289Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52387,5 +52394,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:06:22.437Z"
+  "lastUpdated": "2026-12-28T11:06:27.289Z"
 }
