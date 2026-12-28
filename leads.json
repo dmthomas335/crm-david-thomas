@@ -39961,14 +39961,14 @@
       "phone": "",
       "social": "https://www.facebook.com/TheFlowStateLife",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-05",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-05",
       "addedAt": "2026-11-05T12:18:09.477Z",
       "muse": {
@@ -39986,6 +39986,13 @@
             "editedAt": "2026-12-10T19:48:16.892Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "7eb06ac1-30e1-4cc7-9cfe-2805bb154f62",
+            "editedAt": "2026-12-28T11:06:04.437Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52352,5 +52359,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:05:59.657Z"
+  "lastUpdated": "2026-12-28T11:06:04.437Z"
 }
