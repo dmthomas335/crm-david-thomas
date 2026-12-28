@@ -45902,14 +45902,14 @@
       "phone": "",
       "social": "",
       "source": "Email",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Follow-up 1",
       "lastContact": "2026-11-27",
       "nextFollowUp": "2026-12-28",
       "notes": "Email only: gangu495@gmail.com\n\nMuse follow-up 1 sent 2026-11-27T07:22:00-05:00 with script followup-1. Message: Hi Siva, just following up on the video I sent you on Wednesday. Did you get a chance to watch it? If you would like, I can resend you the direct link to join, just let me know. God bless, David Thomas\n\nMuse follow-up 2 sent 2026-12-14 (email checking on the scanner videos sent Dec 6, no response). delete",
-      "lastModified": "2026-12-14",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T09:44:39.286Z",
       "muse": {
@@ -45946,6 +45946,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "53deebda-e538-41a6-b248-a0cd22432f8b",
+            "editedAt": "2026-12-28T11:03:57.221Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52338,5 +52345,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:03:53.564Z"
+  "lastUpdated": "2026-12-28T11:03:57.221Z"
 }
