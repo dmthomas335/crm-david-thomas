@@ -27356,14 +27356,14 @@
       "phone": "",
       "social": "https://www.facebook.com/charlee.biel",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-16",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Soriano 789412 cancelled delete",
-      "lastModified": "2026-12-21",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-09-08",
       "addedAt": "2026-09-08T11:08:15.486Z",
       "customerSince": "2026-11-16",
@@ -27403,6 +27403,13 @@
             "editedAt": "2026-12-21T08:49:14.597Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "6b02dbf4-0ca9-4c6b-bcd9-bb165f8ea664",
+            "editedAt": "2026-12-28T11:03:53.564Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52331,5 +52338,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T11:03:49.798Z"
+  "lastUpdated": "2026-12-28T11:03:53.564Z"
 }
