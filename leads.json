@@ -9219,14 +9219,14 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1D98aQhM5S/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Customer",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Warm",
       "lastAction": "Closed",
       "lastContact": "2026-11-10",
       "nextFollowUp": "2026-12-28",
       "notes": "Personal Jeff casmer 758133 ",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-06-11",
       "addedAt": "2026-06-11T08:05:50.655Z",
       "customerSince": "2026-11-09",
@@ -9251,6 +9251,13 @@
             "editedAt": "2026-12-11T11:50:07.276Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "eb6ca41a-3bac-4f6b-899f-1cb1fcbd71b7",
+            "editedAt": "2026-12-28T12:01:46.349Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -52764,5 +52771,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T11:43:40.000Z"
+  "lastUpdated": "2026-12-28T12:01:46.349Z"
 }
