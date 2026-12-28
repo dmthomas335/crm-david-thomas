@@ -52621,15 +52621,25 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-24",
-      "nextFollowUp": "2026-12-28",
-      "notes": "Webinar sent Dec 24, 2026, David T Page. He asked for the new information and Dave sent the ShowTell webinar link himself.",
-      "lastModified": "2026-12-24",
+      "nextFollowUp": "2027-01-01",
+      "notes": "Webinar sent Dec 24, 2026, David T Page. He asked for the new information and Dave sent the ShowTell webinar link himself. Delete",
+      "lastModified": "2026-12-28",
       "dateAdded": "2026-12-24",
       "addedAt": "2026-12-24T16:36:23.614Z",
       "muse": {
         "createdAt": "2026-12-24T16:36:23.614Z",
         "idempotencyKey": "hosea-dixon-add-2026-12-24",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "3c623391-a4ad-42bf-bbac-5cc300b5f625",
+            "editedAt": "2026-12-28T12:13:21.498Z",
+            "fields": [
+              "nextFollowUp",
+              "notes"
+            ]
+          }
+        ]
       }
     },
     {
@@ -52988,5 +52998,5 @@
       "prospectUploadedAt": "2026-12-28T11:10:25.897Z"
     }
   ],
-  "lastUpdated": "2026-12-28T12:11:47.918Z"
+  "lastUpdated": "2026-12-28T12:13:21.498Z"
 }
