@@ -53603,7 +53603,30 @@
       "addedAt": "2026-12-29T12:16:04.167Z",
       "prospectSourceId": "prospect-my8o6u38-mekvql",
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
+    },
+    {
+      "id": "muse-my8v2wwl-qpxllt",
+      "name": "Patrick Smith",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/patrick.smith.496518/",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": "2027-01-01",
+      "notes": "Webinar sent, Dave Thomas Page, 2026-12-29",
+      "lastModified": "2026-12-29",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T15:29:02.971Z",
+      "muse": {
+        "createdAt": "2026-12-29T15:29:02.971Z",
+        "idempotencyKey": "41abfefb-d12f-4d63-a2e7-5d06ec690a4a",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-29T13:52:02.418Z"
+  "lastUpdated": "2026-12-29T15:29:03.491Z"
 }
