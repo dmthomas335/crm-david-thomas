@@ -50351,18 +50351,29 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=1225099918",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
       "nextFollowUp": "2026-12-29",
       "notes": "Personal Birthday ",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-12-15",
       "addedAt": "2026-12-15T12:11:20.436Z",
       "prospectSourceId": "prospect-mxonuth9-8ihy4i",
-      "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
+      "prospectUploadedAt": "2026-12-15T12:11:20.436Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "9d5dcdff-2698-489f-9cba-4ea3788d0f5a",
+            "editedAt": "2026-12-29T13:49:54.556Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxonv0r1e1p69ruzcxv",
@@ -53463,5 +53474,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:46:36.611Z"
+  "lastUpdated": "2026-12-29T13:49:54.556Z"
 }
