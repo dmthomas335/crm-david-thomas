@@ -52866,15 +52866,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-24",
-      "nextFollowUp": "2026-12-29",
+      "nextFollowUp": "2027-01-05",
       "notes": "Dave T Page came through the Page flow Dec 24, 2026 and gave his email for the info",
-      "lastModified": "2026-12-24",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-12-24",
       "addedAt": "2026-12-24T11:58:52.269Z",
       "muse": {
         "createdAt": "2026-12-24T11:58:52.269Z",
         "idempotencyKey": "ernesto-andrade-20261224",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "2e89f4f0-e2a2-44e8-bfb4-3ca4dec63702",
+            "editedAt": "2026-12-29T13:52:02.418Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -53596,5 +53605,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:51:57.737Z"
+  "lastUpdated": "2026-12-29T13:52:02.418Z"
 }
