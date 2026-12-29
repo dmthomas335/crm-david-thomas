@@ -41159,14 +41159,14 @@
       "phone": "",
       "social": "https://facebook.com/awad.elfaituri",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-10",
       "nextFollowUp": "2026-12-29",
       "notes": "Personal still trade? ",
-      "lastModified": "2026-11-23",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-11-10",
       "addedAt": "2026-11-10T09:11:01.372Z",
       "muse": {
@@ -41177,6 +41177,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "e25485c3-f1d3-4481-a463-be9f806a3095",
+            "editedAt": "2026-12-29T13:44:51.971Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -53413,5 +53420,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:43:33.014Z"
+  "lastUpdated": "2026-12-29T13:44:51.971Z"
 }
