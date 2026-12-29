@@ -47262,7 +47262,7 @@
       "phone": "",
       "social": "https://facebook.com/conner.hunt.106",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "New Lead",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
@@ -47279,6 +47279,13 @@
           {
             "idempotencyKey": "a1c0cd74-71c0-4461-9d57-0ed1ce7c8020",
             "editedAt": "2026-12-29T13:46:25.990Z",
+            "fields": [
+              "status"
+            ]
+          },
+          {
+            "idempotencyKey": "c60d629c-4e8f-4345-9a27-609d1efda64d",
+            "editedAt": "2026-12-29T13:46:32.850Z",
             "fields": [
               "status"
             ]
@@ -53445,5 +53452,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:46:25.991Z"
+  "lastUpdated": "2026-12-29T13:46:32.850Z"
 }
