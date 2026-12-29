@@ -41399,14 +41399,14 @@
       "phone": "",
       "social": "https://facebook.com/travian.chatman.2025",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2026-12-29",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-11-11",
       "addedAt": "2026-11-11T12:18:57.909Z",
       "prospectSourceId": "prospect-mwc34yje-fnsgyc",
@@ -41419,6 +41419,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "00780603-6c75-4c49-8d8b-03f774452126",
+            "editedAt": "2026-12-29T13:44:56.039Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -53420,5 +53427,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:44:51.971Z"
+  "lastUpdated": "2026-12-29T13:44:56.039Z"
 }
