@@ -41502,14 +41502,14 @@
       "phone": "",
       "social": "https://facebook.com/mitchell.head.9",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2026-12-29",
       "notes": "Personal Birthday still trade?",
-      "lastModified": "2026-11-18",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-11-11",
       "addedAt": "2026-11-11T12:19:30.994Z",
       "prospectSourceId": "prospect-mwc34yje-r39th0",
@@ -41522,6 +41522,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "e18d052e-8fdd-4299-85eb-281aa2bb7bf3",
+            "editedAt": "2026-12-29T13:45:00.015Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -53427,5 +53434,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:44:56.039Z"
+  "lastUpdated": "2026-12-29T13:45:00.015Z"
 }
