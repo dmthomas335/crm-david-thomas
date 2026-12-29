@@ -2221,9 +2221,9 @@
       "temperature": "Hot",
       "lastAction": "Closed",
       "lastContact": "2026-12-24",
-      "nextFollowUp": "2026-12-29",
+      "nextFollowUp": "2027-01-07",
       "notes": "Joined as 2WT customer / IG Jifu ID 509527, enroller Dave (503614) / Active again, LP 1.0, last order Dec 23, 2026 USD185 shipped, autoship next Jan 20, 2027 (per back office Dec 24, 2026)",
-      "lastModified": "2026-12-24",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-05-23",
       "addedAt": "2026-05-23T11:20:20.713Z",
       "videoSent": true,
@@ -2260,6 +2260,13 @@
             "editedAt": "2026-12-24T14:31:47.924Z",
             "fields": [
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "3e920f3e-8bb1-4d18-bb4e-b75130039dfa",
+            "editedAt": "2026-12-29T11:28:22.185Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -53083,5 +53090,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-28T17:51:17.677Z"
+  "lastUpdated": "2026-12-29T11:28:22.185Z"
 }
