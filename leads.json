@@ -17559,16 +17559,31 @@
       "phone": "",
       "social": "https://www.facebook.com/mlvaquilina",
       "source": "Facebook",
-      "status": "Not Interested",
-      "videoSent": false,
+      "status": "Sent Video",
+      "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Nurture",
-      "lastContact": "2026-11-05",
-      "nextFollowUp": null,
-      "notes": "Personal ",
-      "lastModified": "2026-11-12",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": "2027-01-04",
+      "notes": "Personal; Sent The Blank Slate Trader (GUIDE PDF), personal Messenger, 2026-12-29",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-07-21",
-      "addedAt": "2026-07-21T11:22:52.732Z"
+      "addedAt": "2026-07-21T11:22:52.732Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "3a79d7b7-9210-4455-8fd3-e30876e27c72",
+            "editedAt": "2026-12-29T12:08:49.658Z",
+            "fields": [
+              "status",
+              "videoSent",
+              "nextFollowUp",
+              "lastContact",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mrukesdha0tgmxik4mm",
@@ -53090,5 +53105,5 @@
       }
     }
   ],
-  "lastUpdated": "2026-12-29T11:28:22.185Z"
+  "lastUpdated": "2026-12-29T12:08:49.658Z"
 }
