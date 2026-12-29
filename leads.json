@@ -53626,7 +53626,30 @@
         "idempotencyKey": "41abfefb-d12f-4d63-a2e7-5d06ec690a4a",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-my8v2zkh-z9m2gf",
+      "name": "Somsap Khongman",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/somsap.khongman.1/",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-29",
+      "nextFollowUp": "2027-01-01",
+      "notes": "Webinar sent, Dave Thomas Page, 2026-12-29",
+      "lastModified": "2026-12-29",
+      "dateAdded": "2026-12-29",
+      "addedAt": "2026-12-29T15:29:06.449Z",
+      "muse": {
+        "createdAt": "2026-12-29T15:29:06.449Z",
+        "idempotencyKey": "ae2d550b-a38f-4664-b1ce-cf692e4bcf74",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-29T15:29:03.491Z"
+  "lastUpdated": "2026-12-29T15:29:07.032Z"
 }
