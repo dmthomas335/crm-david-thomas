@@ -46691,18 +46691,29 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=100089284886983",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-25",
       "nextFollowUp": "2026-12-29",
       "notes": "Personal Birthday ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-29",
       "dateAdded": "2026-11-25",
       "addedAt": "2026-11-25T10:40:39.588Z",
       "prospectSourceId": "prospect-mwvztajv-09eq8j",
-      "prospectUploadedAt": "2026-11-25T10:40:39.588Z"
+      "prospectUploadedAt": "2026-11-25T10:40:39.588Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "704b64be-9266-4048-b5f9-9cf9751526f9",
+            "editedAt": "2026-12-29T13:46:36.611Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "muse-mwwgvlq4-qgupzv",
@@ -53452,5 +53463,5 @@
       "prospectUploadedAt": "2026-12-29T12:16:04.167Z"
     }
   ],
-  "lastUpdated": "2026-12-29T13:46:32.850Z"
+  "lastUpdated": "2026-12-29T13:46:36.611Z"
 }
