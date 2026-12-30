@@ -10306,9 +10306,9 @@
       "temperature": "Warm",
       "lastAction": "Follow-up 2",
       "lastContact": "2026-07-17",
-      "nextFollowUp": "2026-12-30",
+      "nextFollowUp": "2027-01-11",
       "notes": "Personal ",
-      "lastModified": "2026-12-25",
+      "lastModified": "2026-12-30",
       "dateAdded": "2026-06-13",
       "addedAt": "2026-06-13T09:20:58.193Z",
       "muse": {
@@ -10318,6 +10318,13 @@
             "editedAt": "2026-12-25T11:25:07.459Z",
             "fields": [
               "status",
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "02fc277d-f4db-44fa-9c74-1310aff99564",
+            "editedAt": "2026-12-30T12:02:33.554Z",
+            "fields": [
               "nextFollowUp"
             ]
           }
@@ -54145,5 +54152,5 @@
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
     }
   ],
-  "lastUpdated": "2026-12-30T12:02:27.649Z"
+  "lastUpdated": "2026-12-30T12:02:33.554Z"
 }
