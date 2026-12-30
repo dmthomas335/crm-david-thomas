@@ -53659,7 +53659,30 @@
         "idempotencyKey": "ae2d550b-a38f-4664-b1ce-cf692e4bcf74",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mya1pc3f-h3jiiw",
+      "name": "Quinton Leslie",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/QLP2012",
+      "source": "Facebook",
+      "status": "New Lead",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-06",
+      "notes": "",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T11:22:12.967Z",
+      "muse": {
+        "createdAt": "2026-12-30T11:22:12.967Z",
+        "idempotencyKey": "cffd9e54-130e-42b4-8f80-3ad72c089a7e",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-30T11:12:40.400Z"
+  "lastUpdated": "2026-12-30T11:22:13.516Z"
 }
