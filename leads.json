@@ -50547,18 +50547,29 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=599260069",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
       "nextFollowUp": "2026-12-30",
       "notes": "Personal Birthday ",
-      "lastModified": "2026-12-15",
+      "lastModified": "2026-12-30",
       "dateAdded": "2026-12-15",
       "addedAt": "2026-12-15T12:11:20.436Z",
       "prospectSourceId": "prospect-mxonuth9-okhgyo",
-      "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
+      "prospectUploadedAt": "2026-12-15T12:11:20.436Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "86a5fcee-1350-409d-aa2b-ac1118c03e0f",
+            "editedAt": "2026-12-30T11:52:19.048Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxonv0r1b38z2exqiic",
@@ -54017,5 +54028,5 @@
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
     }
   ],
-  "lastUpdated": "2026-12-30T11:52:12.759Z"
+  "lastUpdated": "2026-12-30T11:52:19.048Z"
 }
