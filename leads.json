@@ -225,9 +225,9 @@
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-12-24",
-      "nextFollowUp": "2026-12-30",
+      "nextFollowUp": "2027-01-11",
       "notes": "sent biz pres / personal / Dave sent The Blank Slate Trader PDF on personal Messenger Dec 24, 2026",
-      "lastModified": "2026-12-24",
+      "lastModified": "2026-12-30",
       "dateAdded": "2026-05-18",
       "videoSent": true,
       "muse": {
@@ -246,6 +246,13 @@
             "editedAt": "2026-12-24T14:49:08.287Z",
             "fields": [
               "status"
+            ]
+          },
+          {
+            "idempotencyKey": "ffb037cf-50ec-4d31-a84d-4311b9b4199b",
+            "editedAt": "2026-12-30T12:02:27.649Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -54138,5 +54145,5 @@
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
     }
   ],
-  "lastUpdated": "2026-12-30T11:56:10.294Z"
+  "lastUpdated": "2026-12-30T12:02:27.649Z"
 }
