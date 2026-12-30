@@ -49664,18 +49664,29 @@
       "phone": "",
       "social": "https://facebook.com/profile.php?id=1058318211",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-08",
       "nextFollowUp": "2026-12-30",
       "notes": "Personal Birthday ",
-      "lastModified": "2026-12-08",
+      "lastModified": "2026-12-30",
       "dateAdded": "2026-12-08",
       "addedAt": "2026-12-08T11:19:14.083Z",
       "prospectSourceId": "prospect-mxelwuxo-f6pzzw",
-      "prospectUploadedAt": "2026-12-08T11:19:14.083Z"
+      "prospectUploadedAt": "2026-12-08T11:19:14.083Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "b80f1b26-06c0-428e-a5d2-f9c970f3ee8e",
+            "editedAt": "2026-12-30T11:52:12.759Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxelx2ujfbhc0g731fk",
@@ -54006,5 +54017,5 @@
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
     }
   ],
-  "lastUpdated": "2026-12-30T11:46:19.032Z"
+  "lastUpdated": "2026-12-30T11:52:12.759Z"
 }
