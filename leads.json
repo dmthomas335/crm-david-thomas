@@ -41582,7 +41582,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2027-01-13",
-      "notes": "Personal Birthday delete",
+      "notes": "Personal delete",
       "lastModified": "2026-12-30",
       "dateAdded": "2026-11-11",
       "addedAt": "2026-11-11T12:19:39.285Z",
@@ -41604,6 +41604,13 @@
             "fields": [
               "notes",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "add74c5f-07c8-4718-8873-4b2f54009df4",
+            "editedAt": "2026-12-30T11:46:19.032Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -53999,5 +54006,5 @@
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
     }
   ],
-  "lastUpdated": "2026-12-30T11:45:37.027Z"
+  "lastUpdated": "2026-12-30T11:46:19.032Z"
 }
