@@ -54150,7 +54150,30 @@
       "addedAt": "2026-12-30T11:45:37.027Z",
       "prospectSourceId": "prospect-mya2jjex-okwg7e",
       "prospectUploadedAt": "2026-12-30T11:45:37.027Z"
+    },
+    {
+      "id": "muse-myaac012-rdcd1f",
+      "name": "Jack Holbrook",
+      "email": "",
+      "phone": "",
+      "social": "https://www.facebook.com/jack.holbrook.98",
+      "source": "Facebook",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-30",
+      "nextFollowUp": "2027-01-04",
+      "notes": "Webinar sent, Dave Thomas Page, 2026-12-30",
+      "lastModified": "2026-12-30",
+      "dateAdded": "2026-12-30",
+      "addedAt": "2026-12-30T15:23:47.366Z",
+      "muse": {
+        "createdAt": "2026-12-30T15:23:47.366Z",
+        "idempotencyKey": "10ab1659-2d1b-40ee-ac35-03db6b98ab9e",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-30T12:02:33.554Z"
+  "lastUpdated": "2026-12-30T15:23:47.839Z"
 }
