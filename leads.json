@@ -50785,22 +50785,35 @@
     {
       "id": "mxonv0r1b38z2exqiic",
       "name": "Jeff Sollars",
-      "email": "",
+      "email": "jeff.sollars@outlook.com",
       "phone": "",
       "social": "https://facebook.com/profile.php?id=1423370505",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
       "nextFollowUp": "2026-12-31",
-      "notes": "Personal Birthday ",
-      "lastModified": "2026-12-15",
+      "notes": "Personal Jifu 794222, enroller Michael Martin 502947",
+      "lastModified": "2026-12-31",
       "dateAdded": "2026-12-15",
       "addedAt": "2026-12-15T12:11:20.436Z",
       "prospectSourceId": "prospect-mxonuth9-y09dcf",
-      "prospectUploadedAt": "2026-12-15T12:11:20.436Z"
+      "prospectUploadedAt": "2026-12-15T12:11:20.436Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "06113ec6-8b1f-4f69-ba24-d46c4fd702bd",
+            "editedAt": "2026-12-31T11:58:21.540Z",
+            "fields": [
+              "status",
+              "email",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mxonv0r1rl7j6v6u7ou",
@@ -54618,5 +54631,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:54:58.712Z"
+  "lastUpdated": "2026-12-31T11:58:21.540Z"
 }
