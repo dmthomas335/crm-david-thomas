@@ -53577,20 +53577,29 @@
       "phone": "",
       "social": "https://www.facebook.com/molly.bennett.31/",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Webinar link sent",
       "lastContact": "2026-12-28",
       "nextFollowUp": "2026-12-31",
       "notes": "Webinar sent, Dave Thomas Page, Test 4",
-      "lastModified": "2026-12-28",
+      "lastModified": "2026-12-31",
       "dateAdded": "2026-12-28",
       "addedAt": "2026-12-28T17:17:23.049Z",
       "muse": {
         "createdAt": "2026-12-28T17:17:23.049Z",
         "idempotencyKey": "611c48bd-9464-440c-bd06-11a8af35af99",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "6efc5a52-5ce4-41dd-a086-c64bd1f00300",
+            "editedAt": "2026-12-31T11:54:58.712Z",
+            "fields": [
+              "status"
+            ]
+          }
+        ]
       }
     },
     {
@@ -54609,5 +54618,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:54:55.405Z"
+  "lastUpdated": "2026-12-31T11:54:58.712Z"
 }
