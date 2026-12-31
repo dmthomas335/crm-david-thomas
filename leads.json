@@ -50794,7 +50794,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-15",
-      "nextFollowUp": "2026-12-31",
+      "nextFollowUp": "2027-02-09",
       "notes": "Personal Jifu 794222, enroller Michael Martin 502947",
       "lastModified": "2026-12-31",
       "dateAdded": "2026-12-15",
@@ -50810,6 +50810,13 @@
               "status",
               "email",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "8a1cdc69-5d0b-4ecd-a06f-935f3aa4363c",
+            "editedAt": "2026-12-31T11:59:21.631Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -54631,5 +54638,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:58:21.540Z"
+  "lastUpdated": "2026-12-31T11:59:21.631Z"
 }
