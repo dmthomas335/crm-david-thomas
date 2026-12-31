@@ -41787,14 +41787,14 @@
       "phone": "",
       "social": "https://facebook.com/evan.grant104",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Not Interested",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-11-11",
       "nextFollowUp": "2026-12-31",
       "notes": "Personal Birthday still trade? ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2026-12-31",
       "dateAdded": "2026-11-11",
       "addedAt": "2026-11-11T12:20:21.141Z",
       "prospectSourceId": "prospect-mwc34yje-uy8g54",
@@ -41807,6 +41807,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "4fdf856f-9a1a-44ae-ba50-7d55aa1a42c5",
+            "editedAt": "2026-12-31T11:49:53.649Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -54506,5 +54513,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:49:49.782Z"
+  "lastUpdated": "2026-12-31T11:49:53.649Z"
 }
