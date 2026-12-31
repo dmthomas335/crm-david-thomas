@@ -39260,9 +39260,9 @@
       "temperature": "Cold",
       "lastAction": "Webinar link sent",
       "lastContact": "2026-12-28",
-      "nextFollowUp": "2026-12-31",
-      "notes": "Personal Birthday delete; Webinar sent, personal Messenger, 2026-12-28",
-      "lastModified": "2026-12-28",
+      "nextFollowUp": "2027-01-14",
+      "notes": "Personal Birthday; Webinar sent, personal Messenger, 2026-12-28",
+      "lastModified": "2026-12-31",
       "dateAdded": "2026-11-02",
       "addedAt": "2026-11-02T13:17:57.463Z",
       "muse": {
@@ -39299,6 +39299,14 @@
               "notes",
               "lastAction",
               "lastContact"
+            ]
+          },
+          {
+            "idempotencyKey": "d3efe235-e596-4c7d-8852-ef4453fbcb06",
+            "editedAt": "2026-12-31T11:49:49.782Z",
+            "fields": [
+              "notes",
+              "nextFollowUp"
             ]
           }
         ]
@@ -54498,5 +54506,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:41:14.878Z"
+  "lastUpdated": "2026-12-31T11:49:49.782Z"
 }
