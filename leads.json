@@ -54173,7 +54173,30 @@
         "idempotencyKey": "10ab1659-2d1b-40ee-ac35-03db6b98ab9e",
         "createdBy": "muse"
       }
+    },
+    {
+      "id": "muse-mybhr9sr-daewzk",
+      "name": "Solwyn Bowker",
+      "email": "soljane2001@yahoo.co.uk",
+      "phone": "",
+      "social": "",
+      "source": "Email",
+      "status": "Sent Video",
+      "videoSent": true,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2026-12-31",
+      "nextFollowUp": "2027-01-01",
+      "notes": "Webinar sent by email, 2026-12-31; he emailed asking for the webinar link and Dave sent the ShowTell link",
+      "lastModified": "2026-12-31",
+      "dateAdded": "2026-12-31",
+      "addedAt": "2026-12-31T11:39:23.328Z",
+      "muse": {
+        "createdAt": "2026-12-31T11:39:23.328Z",
+        "idempotencyKey": "40dcdda7-d7c5-4bb5-bbdb-ea2c3f8e2619",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2026-12-30T15:23:47.839Z"
+  "lastUpdated": "2026-12-31T11:39:23.834Z"
 }
