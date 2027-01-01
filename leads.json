@@ -53220,14 +53220,14 @@
       "phone": "",
       "social": "https://www.facebook.com/hosea.dixon.1",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Not Interested",
       "videoSent": true,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-24",
       "nextFollowUp": "2027-01-01",
       "notes": "Webinar sent Dec 24, 2026, David T Page. He asked for the new information and Dave sent the ShowTell webinar link himself. Delete",
-      "lastModified": "2026-12-28",
+      "lastModified": "2027-01-01",
       "dateAdded": "2026-12-24",
       "addedAt": "2026-12-24T16:36:23.614Z",
       "muse": {
@@ -53241,6 +53241,13 @@
             "fields": [
               "nextFollowUp",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "8f82653c-2b39-4bc3-bb0a-8a8a8b421d45",
+            "editedAt": "2027-01-01T12:38:13.028Z",
+            "fields": [
+              "status"
             ]
           }
         ]
@@ -54679,5 +54686,5 @@
       }
     }
   ],
-  "lastUpdated": "2027-01-01T12:38:09.704Z"
+  "lastUpdated": "2027-01-01T12:38:13.028Z"
 }
