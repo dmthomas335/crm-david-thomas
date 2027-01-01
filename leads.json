@@ -15468,9 +15468,9 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-10-30",
-      "nextFollowUp": "2027-01-01",
+      "nextFollowUp": "2027-02-10",
       "notes": "Toni 760586 no response",
-      "lastModified": "2026-12-02",
+      "lastModified": "2027-01-01",
       "customerSince": "2026-07-07",
       "dateAdded": "2026-07-07",
       "addedAt": "2026-07-07T12:40:38.261Z",
@@ -15479,6 +15479,13 @@
           {
             "idempotencyKey": "996eab15-cc65-46d3-8d33-87496109fbc8",
             "editedAt": "2026-12-02T10:47:36.615Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "f11b1c72-2328-4214-bfd6-c5b37eef3a34",
+            "editedAt": "2027-01-01T13:05:54.219Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -55174,5 +55181,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T12:54:04.857Z"
+  "lastUpdated": "2027-01-01T13:05:54.219Z"
 }
