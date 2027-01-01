@@ -54122,15 +54122,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-29",
-      "nextFollowUp": "2027-01-01",
+      "nextFollowUp": "2027-03-02",
       "notes": "Webinar sent, Dave Thomas Page, 2026-12-29",
-      "lastModified": "2026-12-29",
+      "lastModified": "2027-01-01",
       "dateAdded": "2026-12-29",
       "addedAt": "2026-12-29T15:29:06.449Z",
       "muse": {
         "createdAt": "2026-12-29T15:29:06.449Z",
         "idempotencyKey": "ae2d550b-a38f-4664-b1ce-cf692e4bcf74",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "924add2f-6a6c-4480-bfa1-661e78a29ab9",
+            "editedAt": "2027-01-01T12:50:44.235Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -55126,5 +55135,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T12:47:05.904Z"
+  "lastUpdated": "2027-01-01T12:50:44.235Z"
 }
