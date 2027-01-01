@@ -54516,15 +54516,24 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-31",
-      "nextFollowUp": "2027-01-01",
+      "nextFollowUp": "2027-01-04",
       "notes": "Webinar sent by email, 2026-12-31; he emailed asking for the webinar link and Dave sent the ShowTell link",
-      "lastModified": "2026-12-31",
+      "lastModified": "2027-01-01",
       "dateAdded": "2026-12-31",
       "addedAt": "2026-12-31T11:39:23.328Z",
       "muse": {
         "createdAt": "2026-12-31T11:39:23.328Z",
         "idempotencyKey": "40dcdda7-d7c5-4bb5-bbdb-ea2c3f8e2619",
-        "createdBy": "muse"
+        "createdBy": "muse",
+        "edits": [
+          {
+            "idempotencyKey": "dc09f14a-60d6-44ef-92d5-1e5c9c163569",
+            "editedAt": "2027-01-01T12:51:51.095Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          }
+        ]
       }
     },
     {
@@ -55151,5 +55160,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T12:51:36.239Z"
+  "lastUpdated": "2027-01-01T12:51:51.095Z"
 }
