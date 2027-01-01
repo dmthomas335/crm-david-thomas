@@ -54647,7 +54647,30 @@
       "addedAt": "2026-12-31T11:41:14.878Z",
       "prospectSourceId": "prospect-mybhtraa-y93txs",
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
+    },
+    {
+      "id": "muse-mycz9gjq-ry18w3",
+      "name": "Luke Madsen",
+      "email": "lm5585@sbcglobal.net",
+      "phone": "4698343864",
+      "social": "",
+      "source": "Muse",
+      "status": "Customer",
+      "videoSent": false,
+      "temperature": "Cold",
+      "lastAction": "Initial Contact",
+      "lastContact": "2027-01-01",
+      "nextFollowUp": "2027-01-05",
+      "notes": "Jifu 518799, enroller David Thomas 503614, active, next autoship Jan 28, 2027",
+      "lastModified": "2027-01-01",
+      "dateAdded": "2027-01-01",
+      "addedAt": "2027-01-01T12:37:11.531Z",
+      "muse": {
+        "createdAt": "2027-01-01T12:37:11.531Z",
+        "idempotencyKey": "6d75638c-e37f-4f23-aeac-4b091d509b8a",
+        "createdBy": "muse"
+      }
     }
   ],
-  "lastUpdated": "2027-01-01T12:34:03.462Z"
+  "lastUpdated": "2027-01-01T12:37:12.021Z"
 }
