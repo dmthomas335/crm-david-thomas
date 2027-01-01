@@ -21154,9 +21154,9 @@
       "temperature": "Cold",
       "lastAction": "Closed",
       "lastContact": "2026-11-11",
-      "nextFollowUp": "2027-01-01",
+      "nextFollowUp": "2027-01-26",
       "notes": "513133 Stephen Thomas ",
-      "lastModified": "2026-11-25",
+      "lastModified": "2027-01-01",
       "customerSince": "2026-08-06",
       "dateAdded": "2026-08-06",
       "addedAt": "2026-08-06T12:21:51.587Z",
@@ -21165,6 +21165,13 @@
           {
             "idempotencyKey": "5354548b-342e-4ff4-89f9-42f06e00c3f1",
             "editedAt": "2026-11-25T11:16:28.848Z",
+            "fields": [
+              "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "f23f009c-d975-4c1d-842c-72374d5be36a",
+            "editedAt": "2027-01-01T12:51:36.239Z",
             "fields": [
               "nextFollowUp"
             ]
@@ -55144,5 +55151,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T12:51:33.047Z"
+  "lastUpdated": "2027-01-01T12:51:36.239Z"
 }
