@@ -54517,7 +54517,7 @@
       "lastAction": "Initial Contact",
       "lastContact": "2026-12-31",
       "nextFollowUp": "2027-01-04",
-      "notes": "Webinar sent by email, 2026-12-31; he emailed asking for the webinar link and Dave sent the ShowTell link",
+      "notes": "Webinar sent by email, 2026-12-31; he emailed asking for the webinar link and Dave sent the ShowTell link; also on personal Messenger",
       "lastModified": "2027-01-01",
       "dateAdded": "2026-12-31",
       "addedAt": "2026-12-31T11:39:23.328Z",
@@ -54531,6 +54531,13 @@
             "editedAt": "2027-01-01T12:51:51.095Z",
             "fields": [
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "728edc62-3f3d-4a15-b80b-abdf5a432bc2",
+            "editedAt": "2027-01-01T12:53:59.484Z",
+            "fields": [
+              "notes"
             ]
           }
         ]
@@ -55160,5 +55167,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T12:51:51.095Z"
+  "lastUpdated": "2027-01-01T12:53:59.484Z"
 }
