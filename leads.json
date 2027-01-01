@@ -2520,17 +2520,17 @@
     {
       "id": "mpianwpi1i7ur8dmd8m",
       "name": "Paul Mat Bebout",
-      "email": "",
-      "phone": "",
+      "email": "bebout74@gmail.com",
+      "phone": "6187130184",
       "social": "https://www.facebook.com/bebout",
       "source": "Facebook",
-      "status": "Sent Video",
+      "status": "Customer",
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-09-30",
-      "nextFollowUp": "2027-01-20",
-      "notes": "Personal ",
-      "lastModified": "2026-12-19",
+      "nextFollowUp": "2027-01-04",
+      "notes": "Personal Jifu 527517, enroller Neil Harte 509297, active, next autoship Jan 28, 2027",
+      "lastModified": "2027-01-01",
       "dateAdded": "2026-05-23",
       "addedAt": "2026-05-23T11:57:51.318Z",
       "videoSent": true,
@@ -2542,6 +2542,17 @@
             "fields": [
               "status",
               "nextFollowUp"
+            ]
+          },
+          {
+            "idempotencyKey": "a12a9a92-284e-49a5-b502-bee819b2a226",
+            "editedAt": "2027-01-01T12:34:03.462Z",
+            "fields": [
+              "status",
+              "email",
+              "phone",
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -54638,5 +54649,5 @@
       "prospectUploadedAt": "2026-12-31T11:41:14.878Z"
     }
   ],
-  "lastUpdated": "2026-12-31T11:59:21.631Z"
+  "lastUpdated": "2027-01-01T12:34:03.462Z"
 }
