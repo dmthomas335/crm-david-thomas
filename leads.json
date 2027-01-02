@@ -27255,7 +27255,7 @@
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-15",
-      "nextFollowUp": "2027-02-03",
+      "nextFollowUp": "2027-02-01",
       "notes": "Personal Jifu 517973, enroller Linda Estelle 507575, active, next autoship Jan 28 2027, Discord approved Jan 2 2027",
       "lastModified": "2027-01-02",
       "dateAdded": "2026-09-03",
@@ -27270,6 +27270,13 @@
               "email",
               "phone",
               "notes"
+            ]
+          },
+          {
+            "idempotencyKey": "677478fd-0cf7-4352-b199-c7c62bccaefa",
+            "editedAt": "2027-01-02T12:02:22.132Z",
+            "fields": [
+              "nextFollowUp"
             ]
           }
         ]
@@ -55195,5 +55202,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-02T12:02:12.993Z"
+  "lastUpdated": "2027-01-02T12:02:22.132Z"
 }
