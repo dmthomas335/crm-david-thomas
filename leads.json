@@ -7030,13 +7030,13 @@
       "phone": "",
       "social": "https://www.facebook.com/share/1BLwFy49Rt/?mibextid=wwXIfr",
       "source": "Facebook",
-      "status": "Not Interested",
+      "status": "Sent Video",
       "videoSent": true,
       "temperature": "Warm",
       "lastAction": "Nurture",
       "lastContact": "2026-07-21",
-      "nextFollowUp": null,
-      "notes": "Personal ",
+      "nextFollowUp": "2027-01-11",
+      "notes": "Personal GUIDE: typed his email in the Dave Thomas Page GUIDE flow Jan 2, 2027; guide PDF emailed to him Jan 2, 2027.",
       "lastModified": "2027-01-02",
       "dateAdded": "2026-06-04",
       "addedAt": "2026-06-04T09:03:44.036Z",
@@ -7047,6 +7047,15 @@
             "editedAt": "2027-01-02T17:09:35.689Z",
             "fields": [
               "email"
+            ]
+          },
+          {
+            "idempotencyKey": "cd9ced51-cb01-475a-b9eb-d50323621c5e",
+            "editedAt": "2027-01-02T17:19:35.869Z",
+            "fields": [
+              "status",
+              "nextFollowUp",
+              "notes"
             ]
           }
         ]
@@ -55213,5 +55222,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-02T17:09:35.689Z"
+  "lastUpdated": "2027-01-02T17:19:35.869Z"
 }
