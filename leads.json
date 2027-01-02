@@ -27246,20 +27246,34 @@
     {
       "id": "mtlg1d7anotmshk3e3",
       "name": "TJ Morris",
-      "email": "",
-      "phone": "",
+      "email": "tjmorris265@gmail.com",
+      "phone": "8175759857",
       "social": "https://www.facebook.com/t.j.morris.487472",
       "source": "Facebook",
-      "status": "New Lead",
+      "status": "Customer",
       "videoSent": false,
       "temperature": "Cold",
       "lastAction": "Initial Contact",
       "lastContact": "2026-10-15",
       "nextFollowUp": "2027-02-03",
-      "notes": "Personal ",
-      "lastModified": "2026-11-12",
+      "notes": "Personal Jifu 517973, enroller Linda Estelle 507575, active, next autoship Jan 28 2027, Discord approved Jan 2 2027",
+      "lastModified": "2027-01-02",
       "dateAdded": "2026-09-03",
-      "addedAt": "2026-09-03T11:30:25.174Z"
+      "addedAt": "2026-09-03T11:30:25.174Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "85b67f16-95d8-4e03-bb08-2ce4ef239a06",
+            "editedAt": "2027-01-02T12:02:12.993Z",
+            "fields": [
+              "status",
+              "email",
+              "phone",
+              "notes"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mtlg2m2f6l6fsbvw61a",
@@ -55181,5 +55195,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-01T13:05:54.219Z"
+  "lastUpdated": "2027-01-02T12:02:12.993Z"
 }
