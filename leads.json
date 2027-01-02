@@ -7026,7 +7026,7 @@
     {
       "id": "mpz9q7j8244v76fnk4x",
       "name": "Jason Wolhaupter",
-      "email": "",
+      "email": "jwviking1@gmail.com",
       "phone": "",
       "social": "https://www.facebook.com/share/1BLwFy49Rt/?mibextid=wwXIfr",
       "source": "Facebook",
@@ -7037,9 +7037,20 @@
       "lastContact": "2026-07-21",
       "nextFollowUp": null,
       "notes": "Personal ",
-      "lastModified": "2026-10-06",
+      "lastModified": "2027-01-02",
       "dateAdded": "2026-06-04",
-      "addedAt": "2026-06-04T09:03:44.036Z"
+      "addedAt": "2026-06-04T09:03:44.036Z",
+      "muse": {
+        "edits": [
+          {
+            "idempotencyKey": "23dc1638-c310-44d6-9aca-95c3dc2c499c",
+            "editedAt": "2027-01-02T17:09:35.689Z",
+            "fields": [
+              "email"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "mpz9ulm1zvtwfe69wen",
@@ -55202,5 +55213,5 @@
       "prospectUploadedAt": "2027-01-01T12:46:02.835Z"
     }
   ],
-  "lastUpdated": "2027-01-02T12:02:22.132Z"
+  "lastUpdated": "2027-01-02T17:09:35.689Z"
 }
